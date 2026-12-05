@@ -80,6 +80,21 @@ const Chip = ({frame, f, children, left, top, color = '#ffd76a'}) => {
     <div style={{position: 'absolute', left, top, zIndex: 6, background: 'rgba(10,22,16,0.93)', color, fontFamily: FONT, fontWeight: 800, fontSize: 25, padding: '9px 17px', borderRadius: 10, border: '2px solid rgba(220,190,120,0.75)', opacity: Math.min(1, p), transform: `scale(${0.6 + 0.4 * p})`, whiteSpace: 'nowrap'}}>{children}</div>
   );
 };
+// large-area light play — the demo's proven motion carrier for smooth
+// plates: three broad drifting light pools (pulsing) + one slow
+// rotating sweep band. Particles alone do NOT carry a beat (audit
+// lesson, Ep16 run 1: seabed beats measured under the frozen gate).
+const LightPlay = ({frame, tint = '150,215,245', top = 300}) => (
+  <div style={{position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 2}}>
+    {[0, 1, 2].map((i) => {
+      const cx = 130 + i * 220 + Math.sin(frame / 23 + i * 2.2) * 52;
+      const cy = top + 120 + i * 190 + Math.cos(frame / 29 + i * 1.6) * 36;
+      const o = 0.16 + 0.13 * (0.5 + 0.5 * Math.sin(frame / 12 + i * 2.7));
+      return <div key={i} style={{position: 'absolute', left: cx - 280, top: cy - 210, width: 560, height: 420, borderRadius: '50%', background: `radial-gradient(circle, rgba(${tint},0.34) 0%, rgba(${tint},0) 68%)`, opacity: o / 0.29}} />;
+    })}
+    <div style={{position: 'absolute', left: -160, top: 200, width: 1040, height: 900, background: `linear-gradient(100deg, rgba(${tint},0) 30%, rgba(${tint},0.16) 50%, rgba(${tint},0) 70%)`, transform: `rotate(${Math.sin(frame / 23) * 6}deg)`, transformOrigin: '50% 0%'}} />
+  </div>
+);
 // light shafts slanting from the surface (seabed beats) — sway + breathe
 const Shafts = ({frame}) => (
   <div style={{position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 2}}>
@@ -158,11 +173,12 @@ const BeatB1 = ({frame}) => {
     <Stage frame={frame} dur={dur} from={1.30} to={1.15} origin="50% 40%"
       scene={<Bg src="bgimg-ep16/plate-seabed.jpg" />}>
       <Shafts frame={frame} />
+      <LightPlay frame={frame} top={420} />
       {/* warm glint flaring inside the crack on 'gears' (plate coords
           ~ (452, 512): the painted gear in the lump's crack) */}
       <div style={{position: 'absolute', left: 452 - 90, top: 512 - 90, width: 180, height: 180, borderRadius: '50%', background: 'radial-gradient(circle, rgba(255,190,90,0.85) 0%, rgba(255,150,50,0.25) 45%, rgba(255,150,50,0) 72%)', opacity: 0.25 + 0.75 * glintPulse, zIndex: 2, pointerEvents: 'none'}} />
-      <Particles frame={frame} count={18} mode="snow" area={[30, 690, 150, 1150]} speed={0.7} />
-      <Particles frame={frame} count={10} mode="bubbles" area={[380, 560, 700, 1200]} speed={1.1} />
+      <Particles frame={frame} count={26} mode="snow" area={[30, 690, 150, 1150]} speed={1.0} />
+      <Particles frame={frame} count={16} mode="bubbles" area={[380, 560, 700, 1200]} speed={1.6} />
       <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(120,200,230,0.08) 0%, rgba(0,0,0,0) 40%)', zIndex: 2, pointerEvents: 'none'}} />
     </Stage>
   );
@@ -179,11 +195,12 @@ const BeatB2 = ({frame}) => {
   const after = f - splitF;
   if (after < 0) {
     return (
-      <Stage frame={f} dur={dur} from={1.04} to={1.13} origin="50% 44%"
+      <Stage frame={f} dur={dur} from={1.02} to={1.18} origin="50% 44%"
         scene={<Bg src="bgimg-ep16/plate-seabed.jpg" />}>
         <Shafts frame={f} />
-        <Particles frame={f} count={16} mode="snow" area={[30, 690, 150, 1150]} speed={0.7} />
-        <Particles frame={f} count={8} mode="bubbles" area={[380, 560, 700, 1200]} speed={1.0} />
+        <LightPlay frame={f} top={420} />
+        <Particles frame={f} count={24} mode="snow" area={[30, 690, 150, 1150]} speed={1.0} />
+        <Particles frame={f} count={14} mode="bubbles" area={[380, 560, 700, 1200]} speed={1.5} />
       </Stage>
     );
   }
@@ -311,6 +328,7 @@ const BeatB5 = ({frame}) => {
         </>
       )}>
       <Chip frame={f} f={chipF} left={424} top={168}>223 MONTHS</Chip>
+      <LightPlay frame={f} tint="255,190,110" top={200} />
       <Haze frame={f} cold={false} />
     </Stage>
   );
@@ -333,8 +351,9 @@ const BeatB6 = ({frame}) => {
         <line x1="535" y1={822} x2="535" y2={854} stroke="#ffd76a" strokeWidth="4" opacity={bracket} />
       </svg>
       <Chip frame={f} f={boxF} left={452} top={726} color="#ffd76a">SHOEBOX-SIZED</Chip>
+      <LightPlay frame={f} tint="255,180,100" top={520} />
       <Haze frame={f} cold={false} />
-      <Particles frame={f} count={10} mode="snow" area={[60, 660, 200, 900]} speed={0.4} />
+      <Particles frame={f} count={16} mode="snow" area={[60, 660, 200, 900]} speed={0.8} />
     </Stage>
   );
 };
@@ -360,10 +379,12 @@ const BeatB7 = ({frame}) => {
           </svg>
           {/* scan band */}
           <div style={{position: 'absolute', left: 0, top: -120 + band * 1420, width: 720, height: 130, background: 'linear-gradient(180deg, rgba(140,225,255,0) 0%, rgba(140,225,255,0.28) 55%, rgba(190,245,255,0.5) 100%)', pointerEvents: 'none'}} />
+          {/* breathing core glow at the gear heart — the scan never rests */}
+          <div style={{position: 'absolute', left: 360 - 190, top: 585 - 190, width: 380, height: 380, borderRadius: '50%', background: 'radial-gradient(circle, rgba(150,225,255,0.5) 0%, rgba(120,200,255,0) 65%)', opacity: 0.45 + 0.4 * Math.abs(Math.sin(f / 7)), pointerEvents: 'none'}} />
         </>
       )}>
       <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(40,110,190,0.10) 0%, rgba(0,0,0,0) 45%, rgba(2,8,20,0.4) 100%)', zIndex: 2, pointerEvents: 'none'}} />
-      <Particles frame={f} count={10} mode="snow" area={[60, 660, 200, 1100]} speed={0.45} />
+      <Particles frame={f} count={18} mode="snow" area={[60, 660, 200, 1100]} speed={0.9} />
     </Stage>
   );
 };
@@ -381,9 +402,10 @@ const BeatB8 = ({frame}) => {
     <Stage frame={f} dur={dur} from={1.13} to={1.30} origin="50% 40%"
       scene={<Bg src="bgimg-ep16/plate-seabed.jpg" />}>
       <Shafts frame={f} />
+      <LightPlay frame={f} top={420} />
       <div style={{position: 'absolute', left: 452 - 150, top: 512 - 150, width: 300, height: 300, borderRadius: '50%', background: 'radial-gradient(circle, rgba(255,180,80,0.8) 0%, rgba(255,150,50,0.22) 48%, rgba(255,150,50,0) 74%)', opacity: Math.max(0, glow) * (0.8 + 0.2 * Math.sin(f / 5)), zIndex: 2, pointerEvents: 'none'}} />
-      <Particles frame={f} count={18} mode="snow" area={[30, 690, 150, 1150]} speed={0.7} />
-      <Particles frame={f} count={12} mode="bubbles" area={[380, 560, 700, 1200]} speed={1.2} />
+      <Particles frame={f} count={26} mode="snow" area={[30, 690, 150, 1150]} speed={1.0} />
+      <Particles frame={f} count={16} mode="bubbles" area={[380, 560, 700, 1200]} speed={1.6} />
       <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(120,200,230,0.08) 0%, rgba(0,0,0,0) 40%)', zIndex: 2, pointerEvents: 'none'}} />
     </Stage>
   );
