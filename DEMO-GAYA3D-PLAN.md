@@ -123,3 +123,24 @@ dibaca untuk beat kunci; frame 1 vs frame terakhir dibandingkan (loop).
   (retakan) WAJIB hidup di bidang scene agar menempel ke pelat saat
   kamera bergerak — HUD hanya untuk grafis ukur; (3) kamera easeInOut
   menciptakan jendela sub-gerbang — perjalanan kecepatan konstan menang.
+
+## Revisi caption v2 (perintah Ricky 2026-12-05, spec final didelegasikan ke Farland)
+
+- Font: Montserrat ExtraBold 46 → 34 px (−26%; efektif di layar 69 → 51 px
+  karena stage 720×1280 diskalakan 1,5×).
+- Pill: abu-abu asap GELAP rgba(28,28,32,0.58) di belakang seluruh frasa,
+  radius 12, padding 7×16, boxShadow 0 2px 12px rgba(0,0,0,0.45).
+- Teks putih #FFFFFF TANPA outline; penekanan kata yang diucapkan lewat
+  luminansi: lapisan frost rgba(255,255,255,0.20) pada kata aktif, kata
+  yang belum diucapkan pada opasitas 82%. Pop spring dipertahankan.
+- Teks caption = teks chunk kanonis; timing per kata dari TOKENS.words
+  dengan alignment sekuensial (memperbaiki token '200' whisper yang
+  menggabungkan "two hundred" + drift lintas batas chunk).
+- Render: GitHub Actions run 47515582541 (chunk 8, CRF 18), mix-comp
+  dipakai ulang persis. Verifikasi file final: 624 frame 1080×1920;
+  offset kata kunci identik v1 (lying 1,20 / tenth 5,28 / sinks 8,54 /
+  ship 12,98 / hiding 19,16 — Δ 0,00 dtk); gerbang beku lulus (median
+  rolling-1s minimum 1,02 ≥ 1,0; v1 = 1,00); audit teks 16/16 chunk
+  bersih, nol tumpang-tindih dengan anotasi L2.
+- Deliverable: ~/workspace/your_files/demo-beyond-gaya-3d-v2.mp4 +
+  demo-beyond-gaya-3d-v2-ringan.mp4 (720p).
