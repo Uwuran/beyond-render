@@ -1,0 +1,133 @@
+{
+ "sentences": [
+  {
+   "sentence": 1,
+   "text": "This iceberg is lying about its size.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 3.68,
+     "raw_wpm": 114.13043478260869,
+     "f0_range_st": 16.11,
+     "rms_dyn_db": 5.49,
+     "longest_pause_s": 0.12,
+     "liveliness": 20.26
+    },
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 3.28,
+     "raw_wpm": 128.0487804878049,
+     "f0_range_st": 21.05,
+     "rms_dyn_db": 5.56,
+     "longest_pause_s": 0.08,
+     "liveliness": 25.34
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.21,
+   "start_sec": 0.0,
+   "dur_sec": 2.714,
+   "final_wpm": 155
+  },
+  {
+   "sentence": 2,
+   "text": "Above the water floats just one tenth of it.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 3.72,
+     "raw_wpm": 145.16129032258064,
+     "f0_range_st": 15.28,
+     "rms_dyn_db": 6.75,
+     "longest_pause_s": 0.28,
+     "liveliness": 20.12
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.068,
+   "start_sec": 3.014,
+   "dur_sec": 3.464,
+   "final_wpm": 156
+  },
+  {
+   "sentence": 3,
+   "text": "Below, a frozen wall sinks two hundred feet into the dark.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 4.8,
+     "raw_wpm": 137.5,
+     "f0_range_st": 16.6,
+     "rms_dyn_db": 7.1,
+     "longest_pause_s": 0.23,
+     "liveliness": 21.82
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.127,
+   "start_sec": 6.779,
+   "dur_sec": 4.266,
+   "final_wpm": 155
+  },
+  {
+   "sentence": 4,
+   "text": "And beside it, a cruise ship shrinks into a toy.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 4.36,
+     "raw_wpm": 137.61467889908255,
+     "f0_range_st": 16.76,
+     "rms_dyn_db": 5.72,
+     "longest_pause_s": 0.45,
+     "liveliness": 20.43
+    },
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 3.96,
+     "raw_wpm": 151.5151515151515,
+     "f0_range_st": 15.58,
+     "rms_dyn_db": 5.62,
+     "longest_pause_s": 0.32,
+     "liveliness": 19.44
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.023,
+   "start_sec": 11.344,
+   "dur_sec": 3.88,
+   "final_wpm": 155
+  },
+  {
+   "sentence": 5,
+   "text": "The tip was never the iceberg. The iceberg is what's hiding.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 5.32,
+     "raw_wpm": 124.06015037593984,
+     "f0_range_st": 18.53,
+     "rms_dyn_db": 6.03,
+     "longest_pause_s": 0.48,
+     "liveliness": 22.39
+    },
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 4.88,
+     "raw_wpm": 135.24590163934428,
+     "f0_range_st": 17.29,
+     "rms_dyn_db": 6.27,
+     "longest_pause_s": 0.5,
+     "liveliness": 21.3
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.22,
+   "start_sec": 15.524,
+   "dur_sec": 4.347,
+   "final_wpm": 152
+  }
+ ],
+ "gap_sec": 0.3,
+ "total_sec": 19.871
+}

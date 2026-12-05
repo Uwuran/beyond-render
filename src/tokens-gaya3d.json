@@ -1,0 +1,361 @@
+{
+ "totalSec": 19.871,
+ "transcript": "This iceberg is lying about its size. Above the water floats just one tenth of it. Below, a frozen wall sinks 200 feet into the dark. And beside it, a cruise ship shrinks into a toy. The tip was never the iceberg. The iceberg is what's hiding.",
+ "words": [
+  {
+   "word": "This",
+   "start": 0.0,
+   "end": 0.34
+  },
+  {
+   "word": "iceberg",
+   "start": 0.34,
+   "end": 0.64
+  },
+  {
+   "word": "is",
+   "start": 0.64,
+   "end": 1.18
+  },
+  {
+   "word": "lying",
+   "start": 1.18,
+   "end": 1.52
+  },
+  {
+   "word": "about",
+   "start": 1.52,
+   "end": 1.82
+  },
+  {
+   "word": "its",
+   "start": 1.82,
+   "end": 1.96
+  },
+  {
+   "word": "size.",
+   "start": 1.96,
+   "end": 2.22
+  },
+  {
+   "word": "Above",
+   "start": 3.24,
+   "end": 3.48
+  },
+  {
+   "word": "the",
+   "start": 3.48,
+   "end": 3.74
+  },
+  {
+   "word": "water",
+   "start": 3.74,
+   "end": 4.0
+  },
+  {
+   "word": "floats",
+   "start": 4.0,
+   "end": 4.48
+  },
+  {
+   "word": "just",
+   "start": 4.48,
+   "end": 4.9
+  },
+  {
+   "word": "one",
+   "start": 4.9,
+   "end": 5.28
+  },
+  {
+   "word": "tenth",
+   "start": 5.28,
+   "end": 5.66
+  },
+  {
+   "word": "of",
+   "start": 5.66,
+   "end": 5.92
+  },
+  {
+   "word": "it.",
+   "start": 5.92,
+   "end": 6.06
+  },
+  {
+   "word": "Below,",
+   "start": 6.82,
+   "end": 7.26
+  },
+  {
+   "word": "a",
+   "start": 7.6,
+   "end": 7.74
+  },
+  {
+   "word": "frozen",
+   "start": 7.74,
+   "end": 8.04
+  },
+  {
+   "word": "wall",
+   "start": 8.04,
+   "end": 8.48
+  },
+  {
+   "word": "sinks",
+   "start": 8.48,
+   "end": 8.86
+  },
+  {
+   "word": "200",
+   "start": 8.86,
+   "end": 9.52
+  },
+  {
+   "word": "feet",
+   "start": 9.52,
+   "end": 9.92
+  },
+  {
+   "word": "into",
+   "start": 9.92,
+   "end": 10.24
+  },
+  {
+   "word": "the",
+   "start": 10.24,
+   "end": 10.38
+  },
+  {
+   "word": "dark.",
+   "start": 10.38,
+   "end": 10.58
+  },
+  {
+   "word": "And",
+   "start": 11.6,
+   "end": 11.7
+  },
+  {
+   "word": "beside",
+   "start": 11.7,
+   "end": 11.98
+  },
+  {
+   "word": "it,",
+   "start": 11.98,
+   "end": 12.3
+  },
+  {
+   "word": "a",
+   "start": 12.48,
+   "end": 12.68
+  },
+  {
+   "word": "cruise",
+   "start": 12.68,
+   "end": 12.94
+  },
+  {
+   "word": "ship",
+   "start": 12.94,
+   "end": 13.38
+  },
+  {
+   "word": "shrinks",
+   "start": 13.38,
+   "end": 13.88
+  },
+  {
+   "word": "into",
+   "start": 13.88,
+   "end": 14.22
+  },
+  {
+   "word": "a",
+   "start": 14.22,
+   "end": 14.34
+  },
+  {
+   "word": "toy.",
+   "start": 14.34,
+   "end": 14.58
+  },
+  {
+   "word": "The",
+   "start": 15.72,
+   "end": 15.84
+  },
+  {
+   "word": "tip",
+   "start": 15.84,
+   "end": 16.1
+  },
+  {
+   "word": "was",
+   "start": 16.1,
+   "end": 16.52
+  },
+  {
+   "word": "never",
+   "start": 16.52,
+   "end": 16.9
+  },
+  {
+   "word": "the",
+   "start": 16.9,
+   "end": 17.14
+  },
+  {
+   "word": "iceberg.",
+   "start": 17.14,
+   "end": 17.4
+  },
+  {
+   "word": "The",
+   "start": 18.04,
+   "end": 18.1
+  },
+  {
+   "word": "iceberg",
+   "start": 18.1,
+   "end": 18.34
+  },
+  {
+   "word": "is",
+   "start": 18.34,
+   "end": 18.86
+  },
+  {
+   "word": "what's",
+   "start": 18.86,
+   "end": 19.12
+  },
+  {
+   "word": "hiding.",
+   "start": 19.12,
+   "end": 19.4
+  }
+ ],
+ "chunks": [
+  {
+   "text": "This iceberg",
+   "sentence": 1,
+   "startMs": 0,
+   "endMs": 640
+  },
+  {
+   "text": "is lying about its size.",
+   "sentence": 1,
+   "startMs": 640,
+   "endMs": 2220
+  },
+  {
+   "text": "Above the water",
+   "sentence": 2,
+   "startMs": 3240,
+   "endMs": 4000
+  },
+  {
+   "text": "floats just one",
+   "sentence": 2,
+   "startMs": 4000,
+   "endMs": 5280
+  },
+  {
+   "text": "tenth of it.",
+   "sentence": 2,
+   "startMs": 5280,
+   "endMs": 6060
+  },
+  {
+   "text": "Below, a frozen",
+   "sentence": 3,
+   "startMs": 6820,
+   "endMs": 8040
+  },
+  {
+   "text": "wall sinks two",
+   "sentence": 3,
+   "startMs": 8040,
+   "endMs": 9520
+  },
+  {
+   "text": "hundred feet into",
+   "sentence": 3,
+   "startMs": 9520,
+   "endMs": 10380
+  },
+  {
+   "text": "the dark.",
+   "sentence": 3,
+   "startMs": 10380,
+   "endMs": 11700
+  },
+  {
+   "text": "And beside",
+   "sentence": 4,
+   "startMs": 11700,
+   "endMs": 12300
+  },
+  {
+   "text": "it, a cruise ship",
+   "sentence": 4,
+   "startMs": 12480,
+   "endMs": 13880
+  },
+  {
+   "text": "shrinks into a toy.",
+   "sentence": 4,
+   "startMs": 13880,
+   "endMs": 15840
+  },
+  {
+   "text": "The tip",
+   "sentence": 5,
+   "startMs": 15840,
+   "endMs": 16520
+  },
+  {
+   "text": "was never the iceberg.",
+   "sentence": 5,
+   "startMs": 16520,
+   "endMs": 18100
+  },
+  {
+   "text": "The iceberg",
+   "sentence": 5,
+   "startMs": 18100,
+   "endMs": 18860
+  },
+  {
+   "text": "is what's hiding.",
+   "sentence": 5,
+   "startMs": 18860,
+   "endMs": 19600
+  }
+ ],
+ "sentenceBounds": [
+  [
+   0.0,
+   2.22
+  ],
+  [
+   3.24,
+   6.06
+  ],
+  [
+   6.82,
+   11.7
+  ],
+  [
+   11.7,
+   15.84
+  ],
+  [
+   15.84,
+   19.4
+  ]
+ ]
+}

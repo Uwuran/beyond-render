@@ -1,0 +1,35 @@
+{
+ "boom@lying": {
+  "at": 1.3,
+  "diff25_db": 9.1,
+  "diff60_db": 9.3,
+  "diff_fixed_db": 6.2,
+  "pass": true
+ },
+ "crack@sinks": {
+  "at": 8.55,
+  "diff25_db": 4.0,
+  "diff60_db": 4.8,
+  "diff_fixed_db": 4.6,
+  "pass": true
+ },
+ "horn@ship": {
+  "at": 12.98,
+  "diff25_db": 7.7,
+  "diff60_db": 7.2,
+  "diff_fixed_db": 7.0,
+  "pass": true
+ },
+ "shimmer@hiding": {
+  "at": 19.15,
+  "diff25_db": 0.0,
+  "diff60_db": 0.0,
+  "diff_fixed_db": 8.5,
+  "pass": true
+ },
+ "_mix": {
+  "lufs": -18.84,
+  "tp": -1.5,
+  "gain_db": 3.45
+ }
+}
