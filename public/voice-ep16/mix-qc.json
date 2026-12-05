@@ -1,0 +1,35 @@
+{
+ "boom@gears": {
+  "at": 0.68,
+  "diff25_db": 12.6,
+  "diff60_db": 13.3,
+  "diff_fixed_db": 10.7,
+  "pass": true
+ },
+ "crack@split": {
+  "at": 11.68,
+  "diff25_db": 8.7,
+  "diff60_db": 8.3,
+  "diff_fixed_db": 7.2,
+  "pass": true
+ },
+ "bell@eclipses": {
+  "at": 33.84,
+  "diff25_db": 1.1,
+  "diff60_db": 3.9,
+  "diff_fixed_db": 4.3,
+  "pass": true
+ },
+ "shimmer@planetarium": {
+  "at": 48.1,
+  "diff25_db": 8.5,
+  "diff60_db": 11.8,
+  "diff_fixed_db": 10.3,
+  "pass": true
+ },
+ "_mix": {
+  "lufs": -20.79,
+  "tp": -1.5,
+  "gain_db": 2.04
+ }
+}

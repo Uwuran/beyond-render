@@ -1,0 +1,318 @@
+{
+ "sentences": [
+  {
+   "sentence": 1,
+   "text": "Divers found gears in a lump of bronze, on a ship two thousand years old.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 5.3116666666666665,
+     "raw_wpm": 158.1424537182303,
+     "f0_range_st": 18.29,
+     "rms_dyn_db": 6.01,
+     "longest_pause_s": 0.43,
+     "liveliness": 22.24
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 5.321666666666666,
+     "raw_wpm": 157.84528656435955,
+     "f0_range_st": 14.17,
+     "rms_dyn_db": 6.68,
+     "longest_pause_s": 0.47,
+     "liveliness": 18.58
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.98,
+   "start_sec": 0.0,
+   "dur_sec": 5.407,
+   "final_wpm": 155
+  },
+  {
+   "sentence": 2,
+   "text": "They pulled it up in 1901, off the Greek island of Antikythera.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.071666666666666,
+     "raw_wpm": 176.83176422431438,
+     "f0_range_st": 19.23,
+     "rms_dyn_db": 6.88,
+     "longest_pause_s": 0.34,
+     "liveliness": 24.06
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.92,
+   "start_sec": 5.707,
+   "dur_sec": 4.415,
+   "final_wpm": 163
+  },
+  {
+   "sentence": 3,
+   "text": "It looked like rock until it split open \u2014 toothed wheels inside.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.691666666666666,
+     "raw_wpm": 140.67495559502666,
+     "f0_range_st": 14.67,
+     "rms_dyn_db": 6.64,
+     "longest_pause_s": 0.44,
+     "liveliness": 19.1
+    },
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 6.32,
+     "raw_wpm": 104.43037974683544,
+     "f0_range_st": 21.08,
+     "rms_dyn_db": 7.02,
+     "longest_pause_s": 0.67,
+     "liveliness": 25.36
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.102,
+   "start_sec": 10.421,
+   "dur_sec": 4.27,
+   "final_wpm": 155
+  },
+  {
+   "sentence": 4,
+   "text": "Thirty bronze gears survive, cut by hand, meshing like a clock.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 5.6,
+     "raw_wpm": 117.85714285714288,
+     "f0_range_st": 16.87,
+     "rms_dyn_db": 5.53,
+     "longest_pause_s": 0.54,
+     "liveliness": 20.21
+    },
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 5.6,
+     "raw_wpm": 117.85714285714288,
+     "f0_range_st": 15.26,
+     "rms_dyn_db": 6.26,
+     "longest_pause_s": 0.54,
+     "liveliness": 19.18
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.22,
+   "start_sec": 14.991,
+   "dur_sec": 4.577,
+   "final_wpm": 144
+  },
+  {
+   "sentence": 5,
+   "text": "One crank-turn, and every gear moves at once.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 3.5316666666666667,
+     "raw_wpm": 135.9131665880132,
+     "f0_range_st": 18.81,
+     "rms_dyn_db": 6.69,
+     "longest_pause_s": 0.29,
+     "liveliness": 23.57
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.14,
+   "start_sec": 19.868,
+   "dur_sec": 3.113,
+   "final_wpm": 154
+  },
+  {
+   "sentence": 6,
+   "text": "The front dial tracked the sun, the moon, and a 365-day calendar.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 6.24,
+     "raw_wpm": 115.38461538461537,
+     "f0_range_st": 13.44,
+     "rms_dyn_db": 5.59,
+     "longest_pause_s": 0.28,
+     "liveliness": 17.35
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.22,
+   "start_sec": 23.281,
+   "dur_sec": 5.124,
+   "final_wpm": 141
+  },
+  {
+   "sentence": 7,
+   "text": "The back dial did something stranger: a spiral of 223 months, engraved with eclipses and the hour they'd strike.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 7.551666666666667,
+     "raw_wpm": 150.96005296843964,
+     "f0_range_st": 17.46,
+     "rms_dyn_db": 6.55,
+     "longest_pause_s": 0.44,
+     "liveliness": 21.82
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 8.881666666666666,
+     "raw_wpm": 128.35428785888536,
+     "f0_range_st": 12.21,
+     "rms_dyn_db": 5.99,
+     "longest_pause_s": 0.56,
+     "liveliness": 15.87
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.027,
+   "start_sec": 28.705,
+   "dur_sec": 7.362,
+   "final_wpm": 155
+  },
+  {
+   "sentence": 8,
+   "text": "All of it inside a box no bigger than a shoebox.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 3.3309583333333332,
+     "raw_wpm": 198.14117558760617,
+     "f0_range_st": 13.34,
+     "rms_dyn_db": 5.28,
+     "longest_pause_s": 0.17,
+     "liveliness": 17.23
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 0.92,
+   "start_sec": 36.367,
+   "dur_sec": 3.607,
+   "final_wpm": 183
+  },
+  {
+   "sentence": 9,
+   "text": "Modern scans found thousands of Greek letters inside it \u2014 a manual for the machine.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 5.330958333333333,
+     "raw_wpm": 157.57016796542212,
+     "f0_range_st": 23.48,
+     "rms_dyn_db": 5.6,
+     "longest_pause_s": 0.43,
+     "liveliness": 27.1
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 5.211666666666667,
+     "raw_wpm": 161.17684681803647,
+     "f0_range_st": 17.12,
+     "rms_dyn_db": 5.99,
+     "longest_pause_s": 0.58,
+     "liveliness": 20.75
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 0.984,
+   "start_sec": 40.273,
+   "dur_sec": 5.41,
+   "final_wpm": 155
+  },
+  {
+   "sentence": 10,
+   "text": "This wasn't a toy. This was a planetarium you could carry in two hands.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 5.351666666666667,
+     "raw_wpm": 156.96044845842417,
+     "f0_range_st": 12.64,
+     "rms_dyn_db": 6.32,
+     "longest_pause_s": 0.59,
+     "liveliness": 16.52
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 5.131666666666667,
+     "raw_wpm": 163.68950958103278,
+     "f0_range_st": 19.33,
+     "rms_dyn_db": 6.42,
+     "longest_pause_s": 0.71,
+     "liveliness": 23.05
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.947,
+   "start_sec": 45.983,
+   "dur_sec": 5.409,
+   "final_wpm": 155
+  },
+  {
+   "sentence": 11,
+   "text": "But the manual never names the hands that built it.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 3.3116666666666665,
+     "raw_wpm": 181.17765475591344,
+     "f0_range_st": 12.92,
+     "rms_dyn_db": 5.21,
+     "longest_pause_s": 0.43,
+     "liveliness": 16.23
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 3.2016666666666667,
+     "raw_wpm": 187.40239458615306,
+     "f0_range_st": 13.25,
+     "rms_dyn_db": 5.49,
+     "longest_pause_s": 0.44,
+     "liveliness": 16.76
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.92,
+   "start_sec": 51.693,
+   "dur_sec": 3.594,
+   "final_wpm": 167
+  },
+  {
+   "sentence": 12,
+   "text": "Nothing like it appears again for a thousand years: one lost genius, or a forgotten school of machine-makers?",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 8.08,
+     "raw_wpm": 133.6633663366337,
+     "f0_range_st": 16.2,
+     "rms_dyn_db": 5.53,
+     "longest_pause_s": 0.47,
+     "liveliness": 19.69
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 6.541666666666667,
+     "raw_wpm": 165.0955414012739,
+     "f0_range_st": 20.03,
+     "rms_dyn_db": 6.76,
+     "longest_pause_s": 0.7,
+     "liveliness": 24.05
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.16,
+   "start_sec": 55.587,
+   "dur_sec": 6.961,
+   "final_wpm": 155
+  }
+ ],
+ "gap_sec": 0.3,
+ "total_sec": 62.548
+}

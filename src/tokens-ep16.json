@@ -1,0 +1,1167 @@
+{
+ "totalSec": 62.548,
+ "transcript": "Divers found gears in a lump of bronze on a ship 2000 years old. They pulled it up in 1901 off the Greek island of Antikythera. It looked like rock until it split open, toothed wheels inside. 30 bronze gears survive, cut by hand, meshing like a clock. One crank turn and every gear moves at once. The front dial tracked the sun, the moon and a 365 day calendar. The back dial did something stranger, a spiral of 223 months engraved with eclipses and the hour they'd strike. All of it inside a box, no bigger than a shoebox. Modern scans found thousands of Greek letters inside it, a manual for the machine. This wasn't a toy. This was a planetarium you could carry in two hands. But the manual never names the hands that built it. Nothing like it appears again for a thousand years. One lost genius or a forgotten school of machine makers?",
+ "words": [
+  {
+   "word": "Divers",
+   "start": 0.0,
+   "end": 0.34
+  },
+  {
+   "word": "found",
+   "start": 0.34,
+   "end": 0.68
+  },
+  {
+   "word": "gears",
+   "start": 0.68,
+   "end": 1.02
+  },
+  {
+   "word": "in",
+   "start": 1.02,
+   "end": 1.5
+  },
+  {
+   "word": "a",
+   "start": 1.5,
+   "end": 1.56
+  },
+  {
+   "word": "lump",
+   "start": 1.56,
+   "end": 1.78
+  },
+  {
+   "word": "of",
+   "start": 1.78,
+   "end": 1.96
+  },
+  {
+   "word": "bronze",
+   "start": 1.96,
+   "end": 2.24
+  },
+  {
+   "word": "on",
+   "start": 2.61,
+   "end": 2.92
+  },
+  {
+   "word": "a",
+   "start": 2.92,
+   "end": 3.02
+  },
+  {
+   "word": "ship",
+   "start": 3.02,
+   "end": 3.3
+  },
+  {
+   "word": "2000",
+   "start": 3.3,
+   "end": 3.74
+  },
+  {
+   "word": "years",
+   "start": 3.74,
+   "end": 4.42
+  },
+  {
+   "word": "old.",
+   "start": 4.42,
+   "end": 4.78
+  },
+  {
+   "word": "They",
+   "start": 5.45,
+   "end": 5.76
+  },
+  {
+   "word": "pulled",
+   "start": 5.76,
+   "end": 5.98
+  },
+  {
+   "word": "it",
+   "start": 5.98,
+   "end": 6.14
+  },
+  {
+   "word": "up",
+   "start": 6.14,
+   "end": 6.26
+  },
+  {
+   "word": "in",
+   "start": 6.26,
+   "end": 6.44
+  },
+  {
+   "word": "1901",
+   "start": 6.44,
+   "end": 7.24
+  },
+  {
+   "word": "off",
+   "start": 7.24,
+   "end": 7.88
+  },
+  {
+   "word": "the",
+   "start": 7.88,
+   "end": 8.04
+  },
+  {
+   "word": "Greek",
+   "start": 8.04,
+   "end": 8.22
+  },
+  {
+   "word": "island",
+   "start": 8.22,
+   "end": 8.58
+  },
+  {
+   "word": "of",
+   "start": 8.58,
+   "end": 8.82
+  },
+  {
+   "word": "Antikythera.",
+   "start": 8.82,
+   "end": 9.6
+  },
+  {
+   "word": "It",
+   "start": 10.2,
+   "end": 10.46
+  },
+  {
+   "word": "looked",
+   "start": 10.46,
+   "end": 10.64
+  },
+  {
+   "word": "like",
+   "start": 10.64,
+   "end": 10.82
+  },
+  {
+   "word": "rock",
+   "start": 10.82,
+   "end": 11.1
+  },
+  {
+   "word": "until",
+   "start": 11.1,
+   "end": 11.48
+  },
+  {
+   "word": "it",
+   "start": 11.48,
+   "end": 11.68
+  },
+  {
+   "word": "split",
+   "start": 11.68,
+   "end": 12.02
+  },
+  {
+   "word": "open,",
+   "start": 12.02,
+   "end": 12.36
+  },
+  {
+   "word": "toothed",
+   "start": 12.76,
+   "end": 13.16
+  },
+  {
+   "word": "wheels",
+   "start": 13.16,
+   "end": 13.42
+  },
+  {
+   "word": "inside.",
+   "start": 13.42,
+   "end": 13.86
+  },
+  {
+   "word": "30",
+   "start": 15.16,
+   "end": 15.42
+  },
+  {
+   "word": "bronze",
+   "start": 15.42,
+   "end": 15.86
+  },
+  {
+   "word": "gears",
+   "start": 15.86,
+   "end": 16.24
+  },
+  {
+   "word": "survive,",
+   "start": 16.24,
+   "end": 16.66
+  },
+  {
+   "word": "cut",
+   "start": 17.16,
+   "end": 17.32
+  },
+  {
+   "word": "by",
+   "start": 17.32,
+   "end": 17.52
+  },
+  {
+   "word": "hand,",
+   "start": 17.52,
+   "end": 17.78
+  },
+  {
+   "word": "meshing",
+   "start": 18.22,
+   "end": 18.52
+  },
+  {
+   "word": "like",
+   "start": 18.52,
+   "end": 18.78
+  },
+  {
+   "word": "a",
+   "start": 18.78,
+   "end": 18.9
+  },
+  {
+   "word": "clock.",
+   "start": 18.9,
+   "end": 19.08
+  },
+  {
+   "word": "One",
+   "start": 19.9,
+   "end": 20.06
+  },
+  {
+   "word": "crank",
+   "start": 20.06,
+   "end": 20.28
+  },
+  {
+   "word": "turn",
+   "start": 20.28,
+   "end": 20.6
+  },
+  {
+   "word": "and",
+   "start": 20.6,
+   "end": 21.06
+  },
+  {
+   "word": "every",
+   "start": 21.06,
+   "end": 21.42
+  },
+  {
+   "word": "gear",
+   "start": 21.42,
+   "end": 21.68
+  },
+  {
+   "word": "moves",
+   "start": 21.68,
+   "end": 22.0
+  },
+  {
+   "word": "at",
+   "start": 22.0,
+   "end": 22.16
+  },
+  {
+   "word": "once.",
+   "start": 22.16,
+   "end": 22.36
+  },
+  {
+   "word": "The",
+   "start": 23.4,
+   "end": 23.6
+  },
+  {
+   "word": "front",
+   "start": 23.6,
+   "end": 23.82
+  },
+  {
+   "word": "dial",
+   "start": 23.82,
+   "end": 24.08
+  },
+  {
+   "word": "tracked",
+   "start": 24.08,
+   "end": 24.4
+  },
+  {
+   "word": "the",
+   "start": 24.4,
+   "end": 24.68
+  },
+  {
+   "word": "sun,",
+   "start": 24.68,
+   "end": 24.92
+  },
+  {
+   "word": "the",
+   "start": 25.32,
+   "end": 25.44
+  },
+  {
+   "word": "moon",
+   "start": 25.44,
+   "end": 25.64
+  },
+  {
+   "word": "and",
+   "start": 25.64,
+   "end": 26.14
+  },
+  {
+   "word": "a",
+   "start": 26.14,
+   "end": 26.22
+  },
+  {
+   "word": "365",
+   "start": 26.22,
+   "end": 27.04
+  },
+  {
+   "word": "day",
+   "start": 27.04,
+   "end": 27.58
+  },
+  {
+   "word": "calendar.",
+   "start": 27.58,
+   "end": 27.9
+  },
+  {
+   "word": "The",
+   "start": 28.54,
+   "end": 28.82
+  },
+  {
+   "word": "back",
+   "start": 28.82,
+   "end": 29.1
+  },
+  {
+   "word": "dial",
+   "start": 29.1,
+   "end": 29.36
+  },
+  {
+   "word": "did",
+   "start": 29.36,
+   "end": 29.64
+  },
+  {
+   "word": "something",
+   "start": 29.64,
+   "end": 29.86
+  },
+  {
+   "word": "stranger,",
+   "start": 29.86,
+   "end": 30.3
+  },
+  {
+   "word": "a",
+   "start": 31.06,
+   "end": 31.14
+  },
+  {
+   "word": "spiral",
+   "start": 31.14,
+   "end": 31.46
+  },
+  {
+   "word": "of",
+   "start": 31.46,
+   "end": 31.64
+  },
+  {
+   "word": "223",
+   "start": 31.64,
+   "end": 32.38
+  },
+  {
+   "word": "months",
+   "start": 32.38,
+   "end": 32.96
+  },
+  {
+   "word": "engraved",
+   "start": 32.96,
+   "end": 33.48
+  },
+  {
+   "word": "with",
+   "start": 33.48,
+   "end": 33.84
+  },
+  {
+   "word": "eclipses",
+   "start": 33.84,
+   "end": 34.42
+  },
+  {
+   "word": "and",
+   "start": 34.42,
+   "end": 34.58
+  },
+  {
+   "word": "the",
+   "start": 34.58,
+   "end": 34.66
+  },
+  {
+   "word": "hour",
+   "start": 34.66,
+   "end": 34.92
+  },
+  {
+   "word": "they'd",
+   "start": 34.92,
+   "end": 35.24
+  },
+  {
+   "word": "strike.",
+   "start": 35.24,
+   "end": 35.44
+  },
+  {
+   "word": "All",
+   "start": 36.56,
+   "end": 36.68
+  },
+  {
+   "word": "of",
+   "start": 36.68,
+   "end": 36.9
+  },
+  {
+   "word": "it",
+   "start": 36.9,
+   "end": 37.02
+  },
+  {
+   "word": "inside",
+   "start": 37.02,
+   "end": 37.34
+  },
+  {
+   "word": "a",
+   "start": 37.34,
+   "end": 37.66
+  },
+  {
+   "word": "box,",
+   "start": 37.66,
+   "end": 37.9
+  },
+  {
+   "word": "no",
+   "start": 38.14,
+   "end": 38.28
+  },
+  {
+   "word": "bigger",
+   "start": 38.28,
+   "end": 38.56
+  },
+  {
+   "word": "than",
+   "start": 38.56,
+   "end": 38.8
+  },
+  {
+   "word": "a",
+   "start": 38.8,
+   "end": 38.9
+  },
+  {
+   "word": "shoebox.",
+   "start": 38.9,
+   "end": 39.36
+  },
+  {
+   "word": "Modern",
+   "start": 40.36,
+   "end": 40.72
+  },
+  {
+   "word": "scans",
+   "start": 40.72,
+   "end": 41.04
+  },
+  {
+   "word": "found",
+   "start": 41.04,
+   "end": 41.6
+  },
+  {
+   "word": "thousands",
+   "start": 41.6,
+   "end": 42.14
+  },
+  {
+   "word": "of",
+   "start": 42.14,
+   "end": 42.42
+  },
+  {
+   "word": "Greek",
+   "start": 42.42,
+   "end": 42.6
+  },
+  {
+   "word": "letters",
+   "start": 42.6,
+   "end": 42.98
+  },
+  {
+   "word": "inside",
+   "start": 42.98,
+   "end": 43.46
+  },
+  {
+   "word": "it,",
+   "start": 43.46,
+   "end": 43.64
+  },
+  {
+   "word": "a",
+   "start": 44.04,
+   "end": 44.14
+  },
+  {
+   "word": "manual",
+   "start": 44.14,
+   "end": 44.46
+  },
+  {
+   "word": "for",
+   "start": 44.46,
+   "end": 44.78
+  },
+  {
+   "word": "the",
+   "start": 44.78,
+   "end": 44.9
+  },
+  {
+   "word": "machine.",
+   "start": 44.9,
+   "end": 45.16
+  },
+  {
+   "word": "This",
+   "start": 45.82,
+   "end": 46.08
+  },
+  {
+   "word": "wasn't",
+   "start": 46.08,
+   "end": 46.38
+  },
+  {
+   "word": "a",
+   "start": 46.38,
+   "end": 46.46
+  },
+  {
+   "word": "toy.",
+   "start": 46.46,
+   "end": 46.72
+  },
+  {
+   "word": "This",
+   "start": 47.62,
+   "end": 47.8
+  },
+  {
+   "word": "was",
+   "start": 47.8,
+   "end": 47.94
+  },
+  {
+   "word": "a",
+   "start": 47.94,
+   "end": 48.1
+  },
+  {
+   "word": "planetarium",
+   "start": 48.1,
+   "end": 49.08
+  },
+  {
+   "word": "you",
+   "start": 49.08,
+   "end": 49.38
+  },
+  {
+   "word": "could",
+   "start": 49.38,
+   "end": 49.5
+  },
+  {
+   "word": "carry",
+   "start": 49.5,
+   "end": 49.8
+  },
+  {
+   "word": "in",
+   "start": 49.8,
+   "end": 50.02
+  },
+  {
+   "word": "two",
+   "start": 50.02,
+   "end": 50.2
+  },
+  {
+   "word": "hands.",
+   "start": 50.2,
+   "end": 50.6
+  },
+  {
+   "word": "But",
+   "start": 51.66,
+   "end": 51.76
+  },
+  {
+   "word": "the",
+   "start": 51.76,
+   "end": 51.88
+  },
+  {
+   "word": "manual",
+   "start": 51.88,
+   "end": 52.32
+  },
+  {
+   "word": "never",
+   "start": 52.32,
+   "end": 52.74
+  },
+  {
+   "word": "names",
+   "start": 52.74,
+   "end": 53.16
+  },
+  {
+   "word": "the",
+   "start": 53.16,
+   "end": 53.4
+  },
+  {
+   "word": "hands",
+   "start": 53.4,
+   "end": 53.72
+  },
+  {
+   "word": "that",
+   "start": 53.72,
+   "end": 54.16
+  },
+  {
+   "word": "built",
+   "start": 54.16,
+   "end": 54.38
+  },
+  {
+   "word": "it.",
+   "start": 54.38,
+   "end": 54.64
+  },
+  {
+   "word": "Nothing",
+   "start": 55.36,
+   "end": 55.96
+  },
+  {
+   "word": "like",
+   "start": 55.96,
+   "end": 56.38
+  },
+  {
+   "word": "it",
+   "start": 56.38,
+   "end": 56.58
+  },
+  {
+   "word": "appears",
+   "start": 56.58,
+   "end": 56.84
+  },
+  {
+   "word": "again",
+   "start": 56.84,
+   "end": 57.24
+  },
+  {
+   "word": "for",
+   "start": 57.24,
+   "end": 57.52
+  },
+  {
+   "word": "a",
+   "start": 57.52,
+   "end": 57.62
+  },
+  {
+   "word": "thousand",
+   "start": 57.62,
+   "end": 57.98
+  },
+  {
+   "word": "years.",
+   "start": 57.98,
+   "end": 58.46
+  },
+  {
+   "word": "One",
+   "start": 59.2,
+   "end": 59.22
+  },
+  {
+   "word": "lost",
+   "start": 59.22,
+   "end": 59.48
+  },
+  {
+   "word": "genius",
+   "start": 59.48,
+   "end": 59.9
+  },
+  {
+   "word": "or",
+   "start": 59.9,
+   "end": 60.52
+  },
+  {
+   "word": "a",
+   "start": 60.52,
+   "end": 60.62
+  },
+  {
+   "word": "forgotten",
+   "start": 60.62,
+   "end": 60.9
+  },
+  {
+   "word": "school",
+   "start": 60.9,
+   "end": 61.2
+  },
+  {
+   "word": "of",
+   "start": 61.2,
+   "end": 61.46
+  },
+  {
+   "word": "machine",
+   "start": 61.46,
+   "end": 61.68
+  },
+  {
+   "word": "makers?",
+   "start": 61.68,
+   "end": 62.06
+  }
+ ],
+ "chunks": [
+  {
+   "text": "Divers found gears",
+   "sentence": 1,
+   "startMs": 0,
+   "endMs": 1020
+  },
+  {
+   "text": "in a lump",
+   "sentence": 1,
+   "startMs": 1020,
+   "endMs": 1780
+  },
+  {
+   "text": "of bronze,",
+   "sentence": 1,
+   "startMs": 1780,
+   "endMs": 2240
+  },
+  {
+   "text": "on a ship",
+   "sentence": 1,
+   "startMs": 2610,
+   "endMs": 3300
+  },
+  {
+   "text": "two thousand years old.",
+   "sentence": 1,
+   "startMs": 3300,
+   "endMs": 5760
+  },
+  {
+   "text": "They pulled",
+   "sentence": 2,
+   "startMs": 5760,
+   "endMs": 6140
+  },
+  {
+   "text": "it up in 1901,",
+   "sentence": 2,
+   "startMs": 6140,
+   "endMs": 7880
+  },
+  {
+   "text": "off the Greek",
+   "sentence": 2,
+   "startMs": 7880,
+   "endMs": 8580
+  },
+  {
+   "text": "island of Antikythera.",
+   "sentence": 2,
+   "startMs": 8580,
+   "endMs": 10460
+  },
+  {
+   "text": "It looked like",
+   "sentence": 3,
+   "startMs": 10460,
+   "endMs": 11100
+  },
+  {
+   "text": "rock until",
+   "sentence": 3,
+   "startMs": 11100,
+   "endMs": 11680
+  },
+  {
+   "text": "it split open toothed",
+   "sentence": 3,
+   "startMs": 11680,
+   "endMs": 13420
+  },
+  {
+   "text": "wheels inside.",
+   "sentence": 3,
+   "startMs": 13420,
+   "endMs": 15420
+  },
+  {
+   "text": "Thirty bronze gears",
+   "sentence": 4,
+   "startMs": 15420,
+   "endMs": 16660
+  },
+  {
+   "text": "survive, cut",
+   "sentence": 4,
+   "startMs": 17160,
+   "endMs": 17520
+  },
+  {
+   "text": "by hand, meshing like",
+   "sentence": 4,
+   "startMs": 17520,
+   "endMs": 18900
+  },
+  {
+   "text": "a clock.",
+   "sentence": 4,
+   "startMs": 18900,
+   "endMs": 20060
+  },
+  {
+   "text": "One crank-turn,",
+   "sentence": 5,
+   "startMs": 20060,
+   "endMs": 20600
+  },
+  {
+   "text": "and every gear",
+   "sentence": 5,
+   "startMs": 20600,
+   "endMs": 21680
+  },
+  {
+   "text": "moves at once.",
+   "sentence": 5,
+   "startMs": 21680,
+   "endMs": 22360
+  },
+  {
+   "text": "The front dial",
+   "sentence": 6,
+   "startMs": 23400,
+   "endMs": 24080
+  },
+  {
+   "text": "tracked the sun,",
+   "sentence": 6,
+   "startMs": 24080,
+   "endMs": 24920
+  },
+  {
+   "text": "the moon,",
+   "sentence": 6,
+   "startMs": 25320,
+   "endMs": 25640
+  },
+  {
+   "text": "and a 365-day calendar.",
+   "sentence": 6,
+   "startMs": 25640,
+   "endMs": 27580
+  },
+  {
+   "text": "The back dial",
+   "sentence": 7,
+   "startMs": 27580,
+   "endMs": 29100
+  },
+  {
+   "text": "did something stranger:",
+   "sentence": 7,
+   "startMs": 29100,
+   "endMs": 29860
+  },
+  {
+   "text": "a spiral",
+   "sentence": 7,
+   "startMs": 29860,
+   "endMs": 31140
+  },
+  {
+   "text": "of 223 months,",
+   "sentence": 7,
+   "startMs": 31140,
+   "endMs": 32380
+  },
+  {
+   "text": "engraved with eclipses",
+   "sentence": 7,
+   "startMs": 32380,
+   "endMs": 33840
+  },
+  {
+   "text": "and the hour",
+   "sentence": 7,
+   "startMs": 33840,
+   "endMs": 34660
+  },
+  {
+   "text": "they'd strike.",
+   "sentence": 7,
+   "startMs": 34660,
+   "endMs": 35240
+  },
+  {
+   "text": "All of",
+   "sentence": 8,
+   "startMs": 35240,
+   "endMs": 36680
+  },
+  {
+   "text": "it inside a box",
+   "sentence": 8,
+   "startMs": 36680,
+   "endMs": 37660
+  },
+  {
+   "text": "no bigger than",
+   "sentence": 8,
+   "startMs": 37660,
+   "endMs": 38560
+  },
+  {
+   "text": "a shoebox.",
+   "sentence": 8,
+   "startMs": 38560,
+   "endMs": 38900
+  },
+  {
+   "text": "Modern scans found",
+   "sentence": 9,
+   "startMs": 38900,
+   "endMs": 41040
+  },
+  {
+   "text": "thousands of Greek",
+   "sentence": 9,
+   "startMs": 41040,
+   "endMs": 42420
+  },
+  {
+   "text": "letters inside",
+   "sentence": 9,
+   "startMs": 42420,
+   "endMs": 42980
+  },
+  {
+   "text": "it a manual",
+   "sentence": 9,
+   "startMs": 42980,
+   "endMs": 44140
+  },
+  {
+   "text": "for the machine.",
+   "sentence": 9,
+   "startMs": 44140,
+   "endMs": 44900
+  },
+  {
+   "text": "This wasn't",
+   "sentence": 10,
+   "startMs": 44900,
+   "endMs": 46080
+  },
+  {
+   "text": "a toy. This",
+   "sentence": 10,
+   "startMs": 46080,
+   "endMs": 46720
+  },
+  {
+   "text": "was a planetarium you",
+   "sentence": 10,
+   "startMs": 47620,
+   "endMs": 49080
+  },
+  {
+   "text": "could carry",
+   "sentence": 10,
+   "startMs": 49080,
+   "endMs": 49500
+  },
+  {
+   "text": "in two hands.",
+   "sentence": 10,
+   "startMs": 49500,
+   "endMs": 50200
+  },
+  {
+   "text": "But the manual",
+   "sentence": 11,
+   "startMs": 50200,
+   "endMs": 51880
+  },
+  {
+   "text": "never names",
+   "sentence": 11,
+   "startMs": 51880,
+   "endMs": 52740
+  },
+  {
+   "text": "the hands that built it.",
+   "sentence": 11,
+   "startMs": 52740,
+   "endMs": 54380
+  },
+  {
+   "text": "Nothing like",
+   "sentence": 12,
+   "startMs": 54380,
+   "endMs": 55960
+  },
+  {
+   "text": "it appears again",
+   "sentence": 12,
+   "startMs": 55960,
+   "endMs": 56840
+  },
+  {
+   "text": "for a thousand years:",
+   "sentence": 12,
+   "startMs": 56840,
+   "endMs": 57980
+  },
+  {
+   "text": "one lost genius,",
+   "sentence": 12,
+   "startMs": 57980,
+   "endMs": 59480
+  },
+  {
+   "text": "or a forgotten",
+   "sentence": 12,
+   "startMs": 59480,
+   "endMs": 60620
+  },
+  {
+   "text": "school of machine-makers?",
+   "sentence": 12,
+   "startMs": 60620,
+   "endMs": 61460
+  }
+ ],
+ "sentenceBounds": [
+  [
+   0.0,
+   5.76
+  ],
+  [
+   5.76,
+   10.46
+  ],
+  [
+   10.46,
+   15.42
+  ],
+  [
+   15.42,
+   20.06
+  ],
+  [
+   20.06,
+   22.36
+  ],
+  [
+   23.4,
+   27.58
+  ],
+  [
+   27.58,
+   35.24
+  ],
+  [
+   35.24,
+   38.9
+  ],
+  [
+   38.9,
+   44.9
+  ],
+  [
+   44.9,
+   50.2
+  ],
+  [
+   50.2,
+   54.38
+  ],
+  [
+   54.38,
+   61.46
+  ]
+ ]
+}

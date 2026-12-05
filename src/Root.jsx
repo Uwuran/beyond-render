@@ -3,6 +3,7 @@ import {Composition} from 'remotion';
 import {Video, TOTAL_FRAMES} from './Video';
 import {Rebuild, REBUILD_FRAMES} from './Rebuild';
 import {Iceberg, ICEBERG_FRAMES} from './Iceberg';
+import {Antikythera, EP16_FRAMES} from './Antikythera';
 
 export const Root = () => {
   return (
@@ -27,6 +28,14 @@ export const Root = () => {
       id="IcebergCrossSection"
       component={Iceberg}
       durationInFrames={ICEBERG_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Ep16Antikythera"
+      component={Antikythera}
+      durationInFrames={EP16_FRAMES}
       fps={30}
       width={1080}
       height={1920}
