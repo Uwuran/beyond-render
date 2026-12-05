@@ -393,19 +393,79 @@ const BeatB5Surface = ({frame}) => {
   );
 };
 
-// ---------- captions: ONE system (house standard) — yellow pill,
-// phrase text, pop spring; built from the shipped whisper tokens.
+// ---------- captions: ONE system (Ricky 2026-12-05 final spec) —
+// Montserrat ExtraBold 34px (was 46, −25%), white text on a DARK
+// smoked-gray pill rgba(28,28,32,0.58); spoken-word emphasis by
+// luminance (frost layer rgba(255,255,255,0.20) on the word being
+// spoken, upcoming words at 82% white); pop spring; no text outline —
+// the pill carries the contrast. Built from the shipped whisper tokens
+// (word-level timings in TOKENS.words).
+const normWord = (s) => s.toLowerCase().replace(/[^a-z0-9']/g, '');
+// Display words come from the chunk texts (canonical caption text);
+// timings come from TOKENS.words (whisper). Sequential alignment —
+// needed because whisper merges "two hundred" into one token '200'
+// and its stream drifts across chunk boundaries late in the file.
+const DISPLAY_WORDS = (() => {
+  const disp = [];
+  TOKENS.chunks.forEach((c, ci) => {
+    c.text.split(' ').forEach((w) => disp.push({text: w, chunk: ci, start: 0, end: 0}));
+  });
+  const ww = TOKENS.words;
+  let i = 0, j = 0;
+  while (i < disp.length && j < ww.length) {
+    const d = normWord(disp[i].text), w = normWord(ww[j].word);
+    if (d === w) {
+      disp[i].start = ww[j].start; disp[i].end = ww[j].end; i++; j++;
+    } else if (/^\d+$/.test(ww[j].word.trim())) {
+      // digit token covers the display words up to the next whisper
+      // match; split its span among them by character length
+      let k = i;
+      while (k < disp.length && (j + 1 >= ww.length || normWord(disp[k].text) !== normWord(ww[j + 1].word))) k++;
+      const group = disp.slice(i, k);
+      const totalChars = group.reduce((s, g) => s + g.text.length, 0) || 1;
+      let cursor = ww[j].start;
+      group.forEach((g) => {
+        const dur = (ww[j].end - ww[j].start) * (g.text.length / totalChars);
+        g.start = cursor; g.end = cursor + dur; cursor += dur;
+      });
+      i = k; j++;
+    } else if (j + 1 < ww.length && d === normWord(ww[j + 1].word)) {
+      j++;
+    } else if (i + 1 < disp.length && normWord(disp[i + 1].text) === w) {
+      disp[i].start = ww[j].start; disp[i].end = ww[j].start; i++;
+    } else {
+      disp[i].start = ww[j].start; disp[i].end = ww[j].end; i++; j++;
+    }
+  }
+  const lastEnd = ww.length ? ww[ww.length - 1].end : 0;
+  for (; i < disp.length; i++) { disp[i].start = lastEnd; disp[i].end = lastEnd; }
+  return disp;
+})();
+
 const Captions = () => {
   const frame = useCurrentFrame();
+  const tSec = frame / 30;
   const chunks = TOKENS.chunks.map((c) => ({
-    text: c.text, a: (c.startMs / 1000) * 30, b: (c.endMs / 1000) * 30,
+    a: (c.startMs / 1000) * 30, b: (c.endMs / 1000) * 30,
   }));
   const idx = chunks.findIndex(({a, b}) => frame >= a && frame < b);
   if (idx < 0) return null;
+  const words = DISPLAY_WORDS.filter((w) => w.chunk === idx);
   const p = spring({frame: frame - chunks[idx].a, fps: 30, config: {damping: 12, stiffness: 200, mass: 0.6}});
   return (
     <div style={{position: 'absolute', left: 0, right: 0, top: '81.5%', display: 'flex', justifyContent: 'center', pointerEvents: 'none', zIndex: 9}}>
-      <div style={{fontFamily: FONT, fontWeight: 800, fontSize: 46, color: '#14181d', textAlign: 'center', padding: '6px 18px', backgroundColor: '#ffd500', borderRadius: 10, boxShadow: '0 3px 12px rgba(0,0,0,0.55)', maxWidth: 640, transform: `scale(${0.85 + 0.21 * Math.min(1, p)})`}}>{chunks[idx].text}</div>
+      <div style={{fontFamily: FONT, fontWeight: 800, fontSize: 34, color: '#ffffff', textAlign: 'center', padding: '7px 16px', backgroundColor: 'rgba(28,28,32,0.58)', borderRadius: 12, boxShadow: '0 2px 12px rgba(0,0,0,0.45)', maxWidth: 560, transform: `scale(${0.85 + 0.21 * Math.min(1, p)})`}}>
+        {words.map((w, i) => {
+          const isCurrent = tSec >= w.start && tSec < w.end;
+          const isUpcoming = tSec < w.start;
+          return (
+            <span key={i}>
+              {i > 0 ? ' ' : ''}
+              <span style={{padding: '0 5px', borderRadius: 6, backgroundColor: isCurrent ? 'rgba(255,255,255,0.20)' : 'transparent', color: isUpcoming ? 'rgba(255,255,255,0.82)' : '#ffffff'}}>{w.text}</span>
+            </span>
+          );
+        })}
+      </div>
     </div>
   );
 };
