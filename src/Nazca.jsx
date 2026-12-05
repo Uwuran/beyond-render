@@ -12,7 +12,16 @@ import TOKENS from './tokens-ep17.json';
 // Antikythera.jsx). Beat boundaries derive from the shipped whisper
 // tokens (TOKENS.sentenceBounds), never hand-shifted. Three 2 s TEBAK
 // DULU pauses live in the gaps after S3, S5, S7.
-// Stage is 720x1280, scaled 1.5 -> 1080x1920 (house convention).
+// Camera modes per beat (playbook 2026-12-05: no two consecutive beats
+// share mode + speed class; >=4 modes): B1 push-in slow | B2 lateral
+// pan (const scale) -> hard cut -> push-in | B3 pull-back | B4 vertical
+// travel (const scale) | B5 push-in fast | B6 pull-back fast |
+// B7 push-in slow | B8 pull-back. Modes used: push-in, pull-back,
+// lateral pan, vertical travel, hard cut = 5.
+// Camera follows the VO (playbook 2026-12-05): on every keyword the
+// camera is already on the spoken subject (see->monkey, 500->altitude,
+// thirteen->lines, seventy->the line, ten->trench, speck->human,
+// prayer->dusk sky, aliens->sky, water->geoglyphs).
 // NO acting characters — objects and landscape only (same as Ep16).
 // Lighting passport (sampled from the plates with PIL before drawing):
 // low warm sun from the LEFT on every plate (bright warm top-left,
@@ -156,8 +165,9 @@ const WUNBROKEN = wordAtS(7, 'unbroken');  // S7 chime
 const WTEN = wordAtS(9, 'ten');            // S9 mechanism
 const WSPECK = wordAtS(10, 'speck');       // S10 scale
 const WPRAYER = wordAtS(11, 'prayer');     // S11 reframe
-const WALIENS = wordAtS(12, 'aliens');     // S12 myth
-const WEVIDENCE = wordAtS(12, 'evidence'); // S12 stamp
+const W110TEN = wordAtS(2, 'ten');       // S2: 110 m (annotated when spoken)
+const W2000 = wordAtS(5, 'thousand');    // S5: 2,000 years (annotated when spoken)
+const WWATER = wordAtS(13, 'water');     // S13: water rituals (annotated when spoken)
 const WRITUALS = wordAtS(13, 'rituals');   // S13 payoff glow
 const WMESSAGE = wordAtS(13, 'message');   // S13 binary chip
 // pause windows (2 s silence after S3, S5, S7)
@@ -166,10 +176,16 @@ const P2 = [F(SB[4][1]), F(SB[5][0])];
 const P3 = [F(SB[6][1]), F(SB[7][0])];
 
 // ---------- B1 HOOK (S1-S2): aerial descent, the monkey resolving.
-// Camera: scale 1.08 -> 1.30, origin 50% 42% (B8 must END here).
+// Camera: push-in, scale 1.08 -> 1.30, origin 50% 42% (B8 must END here).
+// ANNOTATION (L2 density, playbook 2026-12-05): every number/name in the
+// script gets a graphic annotation WHEN SPOKEN — 110 M here (S2), 2,000
+// years in B3, 500 M altitude in B2, 1,300 KM in B3, 370 M in B4,
+// 10-15 CM in B5, Nazca Desert/Peru here, Clue 1/2/3 per beat,
+// aliens in B7, water rituals in B8.
 const BeatB1 = ({frame}) => {
   const dur = BS[2];
   const seeF = WSEE != null ? F(WSEE) : 60;
+  const ten2F = W110TEN != null ? F(W110TEN) : 9999;
   const glow = ramp(frame, seeF - 4, 12) - ramp(frame, seeF + 40, 26) * 0.85;
   const resolve = 1 - ramp(frame, 0, Math.max(12, dur - 10)); // sand haze lifts
   return (
@@ -184,6 +200,7 @@ const BeatB1 = ({frame}) => {
         </>
       )}>
       <Chip frame={frame} f={6} left={36} top={140}>NAZCA DESERT, PERU</Chip>
+      <Chip frame={frame} f={ten2F} left={470} top={140}>110 M LONG</Chip>
       <Sand frame={frame} count={24} speed={1.0} />
       <LightPlay frame={frame} top={300} />
       <Shimmer frame={frame} top={520} />
@@ -194,6 +211,9 @@ const BeatB1 = ({frame}) => {
 
 // ---------- B2 CLUE 1 (S3-S4): altitude countdown on the aerial plate,
 // then a hard drop to ground level where the lines are just pale paths.
+// Camera: LATERAL PAN at constant scale 1.30 on the aerial (NOT a
+// push-in — B1 already pushed in; no two consecutive beats share a
+// mode), then a hard cut to a ground push-in 1.12 -> 1.28.
 // Pause P1: countdown over the frozen monkey.
 const BeatB2 = ({frame}) => {
   const start = BS[2];
@@ -205,8 +225,9 @@ const BeatB2 = ({frame}) => {
     const prog = Math.min(1, f / Math.max(1, groundAt));
     const alt = Math.round(500 - 420 * prog);
     return (
-      <Stage frame={f} dur={dur} from={1.30} to={1.38} origin="50% 42%"
+      <Stage frame={f} dur={dur} from={1.30} to={1.30} origin="50% 42%" panX={80}
         scene={<Bg src="bgimg-ep17/plate-aerial.jpg" />}>
+        <Chip frame={f} f={4} left={36} top={140}>CLUE 1</Chip>
         <Chip frame={f} f={4} left={470} top={140}>{alt} M UP</Chip>
         <PauseCountdown frame={frame} startF={P1[0]} endF={P1[1]} />
         <Sand frame={f} count={24} speed={1.0} />
@@ -244,6 +265,8 @@ const BeatB3 = ({frame}) => {
   const f = frame - start;
   const dur = BS[6] - start;
   const drawF = WTHIRTEEN != null ? F(WTHIRTEEN) - start : Math.round(dur * 0.6);
+  const y2000F = W2000 != null ? F(W2000) - start : 9999;
+  const kmF = WTHIRTEEN != null ? F(WTHIRTEEN) - start : 9999;
   const prog = ramp(f, 10, Math.max(20, drawF));
   const stakes = [150, 300, 450, 600];
   return (
@@ -272,6 +295,9 @@ const BeatB3 = ({frame}) => {
           </svg>
         </>
       )}>
+      <Chip frame={f} f={4} left={36} top={140}>CLUE 2</Chip>
+      <Chip frame={f} f={y2000F} left={470} top={140}>2,000 YEARS</Chip>
+      <Chip frame={f} f={kmF} left={470} top={205}>1,300 KM</Chip>
       <PauseCountdown frame={frame} startF={P2[0]} endF={P2[1]} />
       <Sand frame={f} count={26} speed={1.2} />
       <LightPlay frame={f} top={420} />
@@ -307,6 +333,7 @@ const BeatB4 = ({frame}) => {
           </svg>
         </>
       )}>
+      <Chip frame={f} f={4} left={36} top={140}>CLUE 3</Chip>
       <Chip frame={f} f={sevF} left={430} top={150}>370 M</Chip>
       <PauseCountdown frame={frame} startF={P3[0]} endF={P3[1]} />
       <Sand frame={f} count={22} speed={1.1} />
@@ -428,6 +455,7 @@ const BeatB8 = ({frame}) => {
   const dur = TOTAL - start;
   const ritF = WRITUALS != null ? F(WRITUALS) - start : 20;
   const msgF = WMESSAGE != null ? F(WMESSAGE) - start : 50;
+  const waterF = WWATER != null ? F(WWATER) - start : 9999;
   const rainGlow = ramp(f, ritF - 4, 18) - ramp(f, ritF + 50, 34) * 0.75;
   return (
     <Stage frame={f} dur={dur} from={1.30} to={1.08} origin="50% 42%"
@@ -439,6 +467,7 @@ const BeatB8 = ({frame}) => {
         </>
       )}>
       <CenterChip frame={f} f={msgF} top={150}>PRAYER FOR RAIN — OR A MESSAGE FOR THE SKY?</CenterChip>
+      <Chip frame={f} f={waterF} left={440} top={250}>WATER RITUALS?</Chip>
       <Sand frame={f} count={24} speed={1.0} />
       <LightPlay frame={f} top={300} />
       <Shimmer frame={f} top={520} />
