@@ -360,15 +360,18 @@ const BeatB6 = ({frame}) => {
   const start = BS[7];
   const f = frame - start;
   const dur = BS[8] - start;
-  const boxF = WBOX != null ? F(WBOX) - start : Math.round(dur * 0.5);
+  // WBOX lands at the beat cut (tokens put "shoebox." at 38.9s = BS[8]),
+  // so the unclamped trigger never fired: the chip never appeared and the
+  // bracket only drew ~57%. Clamp so both finish well before the cut.
+  const boxF = Math.min(WBOX != null ? F(WBOX) - start : Math.round(dur * 0.5), dur - 36);
   const bracket = ramp(f, boxF - 14, 22);
   return (
     <Stage frame={f} dur={dur} from={1.55} to={1.04} origin="46% 66%"
       scene={<Bg src="bgimg-ep16/plate-scale.jpg" />}>
       <svg width="720" height="1280" viewBox="0 0 720 1280" style={{position: 'absolute', left: 0, top: 0, zIndex: 5}}>
-        <line x1="205" y1={838} x2={205 + 330 * bracket} y2={838} stroke="#ffd76a" strokeWidth="4" strokeDasharray="12 9" opacity={bracket} />
-        <line x1="205" y1={822} x2="205" y2={854} stroke="#ffd76a" strokeWidth="4" opacity={bracket} />
-        <line x1="535" y1={822} x2="535" y2={854} stroke="#ffd76a" strokeWidth="4" opacity={bracket} />
+        <line x1="40" y1={838} x2={40 + 660 * bracket} y2={838} stroke="#ffd76a" strokeWidth="4" strokeDasharray="12 9" opacity={bracket} />
+        <line x1="40" y1={822} x2="40" y2={854} stroke="#ffd76a" strokeWidth="4" opacity={bracket} />
+        <line x1="700" y1={822} x2="700" y2={854} stroke="#ffd76a" strokeWidth="4" opacity={bracket} />
       </svg>
       <Chip frame={f} f={boxF} left={452} top={726} color="#ffd76a">SHOEBOX-SIZED</Chip>
       <LightPlay frame={f} tint="255,180,100" top={520} />
