@@ -408,9 +408,9 @@ const BeatB7 = ({frame}) => {
   const start = BS[8];
   const f = frame - start;
   const dur = BS[9] - start;
-  const band = ramp(f, 6, Math.max(10, dur - 30));
+  const band = (f % Math.ceil(dur / 2)) / (dur / 2); // two constant-speed passes, never parks
   return (
-    <Stage frame={f} dur={dur} from={1.08} to={1.22} origin="50% 44%"
+    <Stage frame={f} dur={dur} from={1.08} to={1.22} origin="50% 44%" ease={(t) => t}
       scene={(
         <>
           <Bg src="bgimg-ep16/plate-xray.jpg" />
@@ -422,7 +422,7 @@ const BeatB7 = ({frame}) => {
             })}
           </svg>
           {/* scan band — two passes per beat so the plate never rests */}
-          <div style={{position: 'absolute', left: 0, top: -120 + (band % 0.5) * 2 * 1420, width: 720, height: 130, background: 'linear-gradient(180deg, rgba(140,225,255,0) 0%, rgba(140,225,255,0.28) 55%, rgba(190,245,255,0.5) 100%)', pointerEvents: 'none'}} />
+          <div style={{position: 'absolute', left: 0, top: -120 + band * 1420, width: 720, height: 130, background: 'linear-gradient(180deg, rgba(140,225,255,0) 0%, rgba(140,225,255,0.28) 55%, rgba(190,245,255,0.5) 100%)', pointerEvents: 'none'}} />
           {/* breathing core glow at the gear heart — the scan never rests */}
           <div style={{position: 'absolute', left: 360 - 190, top: 585 - 190, width: 380, height: 380, borderRadius: '50%', background: 'radial-gradient(circle, rgba(150,225,255,0.5) 0%, rgba(120,200,255,0) 65%)', opacity: 0.45 + 0.4 * Math.abs(Math.sin(f / 7)), pointerEvents: 'none'}} />
         </>
