@@ -90,7 +90,7 @@ const CurrentBands = ({frame, tint = '170,225,250'}) => (
       return <div key={i} style={{position: 'absolute', left: x, top: 240 + i * 300, width: 300, height: 560, background: `linear-gradient(96deg, rgba(${tint},0) 0%, rgba(${tint},0.20) 50%, rgba(${tint},0) 100%)`, transform: 'rotate(8deg)', opacity: 0.75}} />;
     })}
     {Array.from({length: 34}).map((_, i) => {
-      const sp = sr(i * 7 + 3);
+      const sp = ((i * 37 + 11) % 13) / 13;
       const x = ((frame * (1.4 + sp * 2.2) + sp * 900) % 760) - 20;
       const y = 260 + sp * 900 + Math.sin(frame / 9 + i) * 14;
       const s = 2.5 + sp * 4;
