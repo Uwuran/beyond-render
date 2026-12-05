@@ -1,0 +1,1876 @@
+{
+ "totalSec": 68.983,
+ "transcript": "What do you draw in the Nazca desert when no one on Earth can see it? A monkey a 110 meters long scratched in Peruvian sand 2,000 years ago. Clue 1, readable only from 500 meters up. From the ground, just pale paths in the dust. Clue 2, drawn by hand 2,000 years ago. No planes, no aerial view. 1,300 kilometers of lines all cleared by hand. Clue 3, the biggest is 370 meters long, one unbroken line. One line, no breaks, never seeing the whole picture. The trick, lift dark pebbles, 10 centimeters down, pale Earth shows. Beside the monkey, you shrink to a speck. This wasn't a runway, this was a prayer, written on the ground. Some say aliens, archaeologists found no evidence. Best guess, water rituals, prayer for rain, or a message for the sky, drawn for eyes never on Earth.",
+ "words": [
+  {
+   "word": "What",
+   "start": 0.0,
+   "end": 0.44
+  },
+  {
+   "word": "do",
+   "start": 0.44,
+   "end": 0.64
+  },
+  {
+   "word": "you",
+   "start": 0.64,
+   "end": 0.76
+  },
+  {
+   "word": "draw",
+   "start": 0.76,
+   "end": 1.14
+  },
+  {
+   "word": "in",
+   "start": 1.14,
+   "end": 1.5
+  },
+  {
+   "word": "the",
+   "start": 1.5,
+   "end": 1.62
+  },
+  {
+   "word": "Nazca",
+   "start": 1.62,
+   "end": 2.16
+  },
+  {
+   "word": "desert",
+   "start": 2.16,
+   "end": 2.64
+  },
+  {
+   "word": "when",
+   "start": 2.64,
+   "end": 3.28
+  },
+  {
+   "word": "no",
+   "start": 3.28,
+   "end": 3.66
+  },
+  {
+   "word": "one",
+   "start": 3.66,
+   "end": 3.94
+  },
+  {
+   "word": "on",
+   "start": 3.94,
+   "end": 4.18
+  },
+  {
+   "word": "Earth",
+   "start": 4.18,
+   "end": 4.62
+  },
+  {
+   "word": "can",
+   "start": 4.62,
+   "end": 5.0
+  },
+  {
+   "word": "see",
+   "start": 5.0,
+   "end": 5.34
+  },
+  {
+   "word": "it?",
+   "start": 5.34,
+   "end": 5.6
+  },
+  {
+   "word": "A",
+   "start": 6.48,
+   "end": 6.6
+  },
+  {
+   "word": "monkey",
+   "start": 6.6,
+   "end": 7.02
+  },
+  {
+   "word": "a",
+   "start": 7.02,
+   "end": 7.3
+  },
+  {
+   "word": "110",
+   "start": 7.3,
+   "end": 7.84
+  },
+  {
+   "word": "meters",
+   "start": 7.84,
+   "end": 8.56
+  },
+  {
+   "word": "long",
+   "start": 8.56,
+   "end": 8.92
+  },
+  {
+   "word": "scratched",
+   "start": 8.92,
+   "end": 9.5
+  },
+  {
+   "word": "in",
+   "start": 9.5,
+   "end": 9.88
+  },
+  {
+   "word": "Peruvian",
+   "start": 9.88,
+   "end": 10.26
+  },
+  {
+   "word": "sand",
+   "start": 10.26,
+   "end": 10.74
+  },
+  {
+   "word": "2",
+   "start": 10.74,
+   "end": 11.2
+  },
+  {
+   "word": ",000",
+   "start": 11.2,
+   "end": 11.74
+  },
+  {
+   "word": "years",
+   "start": 11.74,
+   "end": 11.94
+  },
+  {
+   "word": "ago.",
+   "start": 11.94,
+   "end": 12.26
+  },
+  {
+   "word": "Clue",
+   "start": 12.96,
+   "end": 13.32
+  },
+  {
+   "word": "1,",
+   "start": 13.32,
+   "end": 13.58
+  },
+  {
+   "word": "readable",
+   "start": 13.88,
+   "end": 14.28
+  },
+  {
+   "word": "only",
+   "start": 14.28,
+   "end": 14.84
+  },
+  {
+   "word": "from",
+   "start": 14.84,
+   "end": 15.0
+  },
+  {
+   "word": "500",
+   "start": 15.0,
+   "end": 15.3
+  },
+  {
+   "word": "meters",
+   "start": 15.3,
+   "end": 15.76
+  },
+  {
+   "word": "up.",
+   "start": 15.76,
+   "end": 16.0
+  },
+  {
+   "word": "From",
+   "start": 18.52,
+   "end": 18.76
+  },
+  {
+   "word": "the",
+   "start": 18.76,
+   "end": 18.92
+  },
+  {
+   "word": "ground,",
+   "start": 18.92,
+   "end": 19.22
+  },
+  {
+   "word": "just",
+   "start": 19.24,
+   "end": 19.88
+  },
+  {
+   "word": "pale",
+   "start": 19.88,
+   "end": 20.16
+  },
+  {
+   "word": "paths",
+   "start": 20.16,
+   "end": 20.7
+  },
+  {
+   "word": "in",
+   "start": 20.7,
+   "end": 21.02
+  },
+  {
+   "word": "the",
+   "start": 21.02,
+   "end": 21.12
+  },
+  {
+   "word": "dust.",
+   "start": 21.12,
+   "end": 21.32
+  },
+  {
+   "word": "Clue",
+   "start": 22.44,
+   "end": 22.62
+  },
+  {
+   "word": "2,",
+   "start": 22.62,
+   "end": 22.78
+  },
+  {
+   "word": "drawn",
+   "start": 23.2,
+   "end": 23.44
+  },
+  {
+   "word": "by",
+   "start": 23.44,
+   "end": 23.72
+  },
+  {
+   "word": "hand",
+   "start": 23.72,
+   "end": 24.0
+  },
+  {
+   "word": "2",
+   "start": 24.0,
+   "end": 24.3
+  },
+  {
+   "word": ",000",
+   "start": 24.3,
+   "end": 24.74
+  },
+  {
+   "word": "years",
+   "start": 24.74,
+   "end": 24.94
+  },
+  {
+   "word": "ago.",
+   "start": 24.94,
+   "end": 25.16
+  },
+  {
+   "word": "No",
+   "start": 25.66,
+   "end": 25.72
+  },
+  {
+   "word": "planes,",
+   "start": 25.72,
+   "end": 25.94
+  },
+  {
+   "word": "no",
+   "start": 26.54,
+   "end": 26.66
+  },
+  {
+   "word": "aerial",
+   "start": 26.66,
+   "end": 26.94
+  },
+  {
+   "word": "view.",
+   "start": 26.94,
+   "end": 27.22
+  },
+  {
+   "word": "1",
+   "start": 29.3,
+   "end": 29.94
+  },
+  {
+   "word": ",300",
+   "start": 29.94,
+   "end": 30.58
+  },
+  {
+   "word": "kilometers",
+   "start": 30.58,
+   "end": 30.88
+  },
+  {
+   "word": "of",
+   "start": 30.88,
+   "end": 31.3
+  },
+  {
+   "word": "lines",
+   "start": 31.3,
+   "end": 31.56
+  },
+  {
+   "word": "all",
+   "start": 31.56,
+   "end": 32.02
+  },
+  {
+   "word": "cleared",
+   "start": 32.02,
+   "end": 32.38
+  },
+  {
+   "word": "by",
+   "start": 32.38,
+   "end": 32.66
+  },
+  {
+   "word": "hand.",
+   "start": 32.66,
+   "end": 32.94
+  },
+  {
+   "word": "Clue",
+   "start": 33.76,
+   "end": 34.02
+  },
+  {
+   "word": "3,",
+   "start": 34.02,
+   "end": 34.24
+  },
+  {
+   "word": "the",
+   "start": 34.6,
+   "end": 34.8
+  },
+  {
+   "word": "biggest",
+   "start": 34.8,
+   "end": 35.08
+  },
+  {
+   "word": "is",
+   "start": 35.08,
+   "end": 35.42
+  },
+  {
+   "word": "370",
+   "start": 35.42,
+   "end": 35.72
+  },
+  {
+   "word": "meters",
+   "start": 35.72,
+   "end": 36.86
+  },
+  {
+   "word": "long,",
+   "start": 36.86,
+   "end": 37.12
+  },
+  {
+   "word": "one",
+   "start": 37.58,
+   "end": 37.74
+  },
+  {
+   "word": "unbroken",
+   "start": 37.74,
+   "end": 38.3
+  },
+  {
+   "word": "line.",
+   "start": 38.3,
+   "end": 38.64
+  },
+  {
+   "word": "One",
+   "start": 40.94,
+   "end": 41.58
+  },
+  {
+   "word": "line,",
+   "start": 41.58,
+   "end": 41.86
+  },
+  {
+   "word": "no",
+   "start": 42.06,
+   "end": 42.22
+  },
+  {
+   "word": "breaks,",
+   "start": 42.22,
+   "end": 42.48
+  },
+  {
+   "word": "never",
+   "start": 42.94,
+   "end": 43.08
+  },
+  {
+   "word": "seeing",
+   "start": 43.08,
+   "end": 43.42
+  },
+  {
+   "word": "the",
+   "start": 43.42,
+   "end": 43.6
+  },
+  {
+   "word": "whole",
+   "start": 43.6,
+   "end": 43.74
+  },
+  {
+   "word": "picture.",
+   "start": 43.74,
+   "end": 44.08
+  },
+  {
+   "word": "The",
+   "start": 44.94,
+   "end": 45.04
+  },
+  {
+   "word": "trick,",
+   "start": 45.04,
+   "end": 45.26
+  },
+  {
+   "word": "lift",
+   "start": 45.68,
+   "end": 45.78
+  },
+  {
+   "word": "dark",
+   "start": 45.78,
+   "end": 46.12
+  },
+  {
+   "word": "pebbles,",
+   "start": 46.12,
+   "end": 46.54
+  },
+  {
+   "word": "10",
+   "start": 46.98,
+   "end": 47.12
+  },
+  {
+   "word": "centimeters",
+   "start": 47.12,
+   "end": 47.5
+  },
+  {
+   "word": "down,",
+   "start": 47.5,
+   "end": 47.92
+  },
+  {
+   "word": "pale",
+   "start": 48.34,
+   "end": 48.44
+  },
+  {
+   "word": "Earth",
+   "start": 48.44,
+   "end": 48.76
+  },
+  {
+   "word": "shows.",
+   "start": 48.76,
+   "end": 49.04
+  },
+  {
+   "word": "Beside",
+   "start": 50.04,
+   "end": 50.48
+  },
+  {
+   "word": "the",
+   "start": 50.48,
+   "end": 50.66
+  },
+  {
+   "word": "monkey,",
+   "start": 50.66,
+   "end": 50.84
+  },
+  {
+   "word": "you",
+   "start": 51.4,
+   "end": 51.5
+  },
+  {
+   "word": "shrink",
+   "start": 51.5,
+   "end": 51.78
+  },
+  {
+   "word": "to",
+   "start": 51.78,
+   "end": 52.04
+  },
+  {
+   "word": "a",
+   "start": 52.04,
+   "end": 52.14
+  },
+  {
+   "word": "speck.",
+   "start": 52.14,
+   "end": 52.56
+  },
+  {
+   "word": "This",
+   "start": 52.56,
+   "end": 53.56
+  },
+  {
+   "word": "wasn't",
+   "start": 53.56,
+   "end": 54.02
+  },
+  {
+   "word": "a",
+   "start": 54.02,
+   "end": 54.12
+  },
+  {
+   "word": "runway,",
+   "start": 54.12,
+   "end": 54.34
+  },
+  {
+   "word": "this",
+   "start": 55.06,
+   "end": 55.26
+  },
+  {
+   "word": "was",
+   "start": 55.26,
+   "end": 55.5
+  },
+  {
+   "word": "a",
+   "start": 55.5,
+   "end": 55.62
+  },
+  {
+   "word": "prayer,",
+   "start": 55.62,
+   "end": 56.0
+  },
+  {
+   "word": "written",
+   "start": 56.4,
+   "end": 56.68
+  },
+  {
+   "word": "on",
+   "start": 56.68,
+   "end": 57.0
+  },
+  {
+   "word": "the",
+   "start": 57.0,
+   "end": 57.12
+  },
+  {
+   "word": "ground.",
+   "start": 57.12,
+   "end": 57.38
+  },
+  {
+   "word": "Some",
+   "start": 58.28,
+   "end": 58.56
+  },
+  {
+   "word": "say",
+   "start": 58.56,
+   "end": 58.72
+  },
+  {
+   "word": "aliens,",
+   "start": 58.72,
+   "end": 59.04
+  },
+  {
+   "word": "archaeologists",
+   "start": 60.0,
+   "end": 60.0
+  },
+  {
+   "word": "found",
+   "start": 60.0,
+   "end": 60.42
+  },
+  {
+   "word": "no",
+   "start": 60.42,
+   "end": 60.66
+  },
+  {
+   "word": "evidence.",
+   "start": 60.66,
+   "end": 60.88
+  },
+  {
+   "word": "Best",
+   "start": 61.78,
+   "end": 62.08
+  },
+  {
+   "word": "guess,",
+   "start": 62.08,
+   "end": 62.26
+  },
+  {
+   "word": "water",
+   "start": 62.7,
+   "end": 62.92
+  },
+  {
+   "word": "rituals,",
+   "start": 62.92,
+   "end": 63.26
+  },
+  {
+   "word": "prayer",
+   "start": 63.88,
+   "end": 64.12
+  },
+  {
+   "word": "for",
+   "start": 64.12,
+   "end": 64.42
+  },
+  {
+   "word": "rain,",
+   "start": 64.42,
+   "end": 64.64
+  },
+  {
+   "word": "or",
+   "start": 65.08,
+   "end": 65.3
+  },
+  {
+   "word": "a",
+   "start": 65.3,
+   "end": 65.42
+  },
+  {
+   "word": "message",
+   "start": 65.42,
+   "end": 65.66
+  },
+  {
+   "word": "for",
+   "start": 65.66,
+   "end": 65.96
+  },
+  {
+   "word": "the",
+   "start": 65.96,
+   "end": 66.06
+  },
+  {
+   "word": "sky,",
+   "start": 66.06,
+   "end": 66.24
+  },
+  {
+   "word": "drawn",
+   "start": 66.94,
+   "end": 67.08
+  },
+  {
+   "word": "for",
+   "start": 67.08,
+   "end": 67.42
+  },
+  {
+   "word": "eyes",
+   "start": 67.42,
+   "end": 67.74
+  },
+  {
+   "word": "never",
+   "start": 67.74,
+   "end": 68.14
+  },
+  {
+   "word": "on",
+   "start": 68.14,
+   "end": 68.36
+  },
+  {
+   "word": "Earth.",
+   "start": 68.36,
+   "end": 68.52
+  }
+ ],
+ "alignedWords": [
+  {
+   "word": "What",
+   "start": 0.0,
+   "end": 0.44
+  },
+  {
+   "word": "do",
+   "start": 0.44,
+   "end": 0.64
+  },
+  {
+   "word": "you",
+   "start": 0.64,
+   "end": 0.76
+  },
+  {
+   "word": "draw",
+   "start": 0.76,
+   "end": 1.14
+  },
+  {
+   "word": "in",
+   "start": 1.14,
+   "end": 1.5
+  },
+  {
+   "word": "the",
+   "start": 1.5,
+   "end": 1.62
+  },
+  {
+   "word": "Nazca",
+   "start": 1.62,
+   "end": 2.16
+  },
+  {
+   "word": "Desert",
+   "start": 2.16,
+   "end": 2.64
+  },
+  {
+   "word": "when",
+   "start": 2.64,
+   "end": 3.28
+  },
+  {
+   "word": "no",
+   "start": 3.28,
+   "end": 3.66
+  },
+  {
+   "word": "one",
+   "start": 3.66,
+   "end": 3.94
+  },
+  {
+   "word": "on",
+   "start": 3.94,
+   "end": 4.18
+  },
+  {
+   "word": "Earth",
+   "start": 4.18,
+   "end": 4.62
+  },
+  {
+   "word": "can",
+   "start": 4.62,
+   "end": 5.0
+  },
+  {
+   "word": "see",
+   "start": 5.0,
+   "end": 5.34
+  },
+  {
+   "word": "it?",
+   "start": 5.34,
+   "end": 5.6
+  },
+  {
+   "word": "A",
+   "start": 6.48,
+   "end": 6.6
+  },
+  {
+   "word": "monkey",
+   "start": 6.6,
+   "end": 7.02
+  },
+  {
+   "word": "a",
+   "start": 7.3,
+   "end": 7.339
+  },
+  {
+   "word": "hundred",
+   "start": 7.339,
+   "end": 7.609
+  },
+  {
+   "word": "and",
+   "start": 7.609,
+   "end": 7.724
+  },
+  {
+   "word": "ten",
+   "start": 7.724,
+   "end": 7.84
+  },
+  {
+   "word": "metres",
+   "start": 7.84,
+   "end": 8.56
+  },
+  {
+   "word": "long,",
+   "start": 8.56,
+   "end": 8.92
+  },
+  {
+   "word": "scratched",
+   "start": 8.92,
+   "end": 9.5
+  },
+  {
+   "word": "in",
+   "start": 9.5,
+   "end": 9.88
+  },
+  {
+   "word": "Peruvian",
+   "start": 9.88,
+   "end": 10.26
+  },
+  {
+   "word": "sand",
+   "start": 10.26,
+   "end": 10.74
+  },
+  {
+   "word": "two",
+   "start": 10.74,
+   "end": 11.013
+  },
+  {
+   "word": "thousand",
+   "start": 11.013,
+   "end": 11.74
+  },
+  {
+   "word": "years",
+   "start": 11.74,
+   "end": 11.94
+  },
+  {
+   "word": "ago.",
+   "start": 11.94,
+   "end": 12.26
+  },
+  {
+   "word": "Clue",
+   "start": 12.96,
+   "end": 13.32
+  },
+  {
+   "word": "one:",
+   "start": 13.32,
+   "end": 13.58
+  },
+  {
+   "word": "readable",
+   "start": 13.88,
+   "end": 14.28
+  },
+  {
+   "word": "only",
+   "start": 14.28,
+   "end": 14.84
+  },
+  {
+   "word": "from",
+   "start": 14.84,
+   "end": 15.0
+  },
+  {
+   "word": "five",
+   "start": 15.0,
+   "end": 15.109
+  },
+  {
+   "word": "hundred",
+   "start": 15.109,
+   "end": 15.3
+  },
+  {
+   "word": "metres",
+   "start": 15.3,
+   "end": 15.76
+  },
+  {
+   "word": "up.",
+   "start": 15.76,
+   "end": 16.0
+  },
+  {
+   "word": "From",
+   "start": 18.52,
+   "end": 18.76
+  },
+  {
+   "word": "the",
+   "start": 18.76,
+   "end": 18.92
+  },
+  {
+   "word": "ground,",
+   "start": 18.92,
+   "end": 19.22
+  },
+  {
+   "word": "just",
+   "start": 19.24,
+   "end": 19.88
+  },
+  {
+   "word": "pale",
+   "start": 19.88,
+   "end": 20.16
+  },
+  {
+   "word": "paths",
+   "start": 20.16,
+   "end": 20.7
+  },
+  {
+   "word": "in",
+   "start": 20.7,
+   "end": 21.02
+  },
+  {
+   "word": "the",
+   "start": 21.02,
+   "end": 21.12
+  },
+  {
+   "word": "dust.",
+   "start": 21.12,
+   "end": 21.32
+  },
+  {
+   "word": "Clue",
+   "start": 22.44,
+   "end": 22.62
+  },
+  {
+   "word": "two:",
+   "start": 22.62,
+   "end": 22.78
+  },
+  {
+   "word": "drawn",
+   "start": 23.2,
+   "end": 23.44
+  },
+  {
+   "word": "by",
+   "start": 23.44,
+   "end": 23.72
+  },
+  {
+   "word": "hand",
+   "start": 23.72,
+   "end": 24.0
+  },
+  {
+   "word": "two",
+   "start": 24.0,
+   "end": 24.202
+  },
+  {
+   "word": "thousand",
+   "start": 24.202,
+   "end": 24.74
+  },
+  {
+   "word": "years",
+   "start": 24.74,
+   "end": 24.94
+  },
+  {
+   "word": "ago",
+   "start": 24.94,
+   "end": 25.16
+  },
+  {
+   "word": "no",
+   "start": 25.66,
+   "end": 25.72
+  },
+  {
+   "word": "planes,",
+   "start": 25.72,
+   "end": 25.94
+  },
+  {
+   "word": "no",
+   "start": 26.54,
+   "end": 26.66
+  },
+  {
+   "word": "aerial",
+   "start": 26.66,
+   "end": 26.94
+  },
+  {
+   "word": "view.",
+   "start": 26.94,
+   "end": 27.22
+  },
+  {
+   "word": "Thirteen",
+   "start": 29.3,
+   "end": 29.983
+  },
+  {
+   "word": "hundred",
+   "start": 29.983,
+   "end": 30.58
+  },
+  {
+   "word": "kilometres",
+   "start": 30.58,
+   "end": 30.88
+  },
+  {
+   "word": "of",
+   "start": 30.88,
+   "end": 31.3
+  },
+  {
+   "word": "lines,",
+   "start": 31.3,
+   "end": 31.56
+  },
+  {
+   "word": "all",
+   "start": 31.56,
+   "end": 32.02
+  },
+  {
+   "word": "cleared",
+   "start": 32.02,
+   "end": 32.38
+  },
+  {
+   "word": "by",
+   "start": 32.38,
+   "end": 32.66
+  },
+  {
+   "word": "hand.",
+   "start": 32.66,
+   "end": 32.94
+  },
+  {
+   "word": "Clue",
+   "start": 33.76,
+   "end": 34.02
+  },
+  {
+   "word": "three:",
+   "start": 34.02,
+   "end": 34.24
+  },
+  {
+   "word": "the",
+   "start": 34.6,
+   "end": 34.8
+  },
+  {
+   "word": "biggest",
+   "start": 34.8,
+   "end": 35.08
+  },
+  {
+   "word": "is",
+   "start": 35.08,
+   "end": 35.42
+  },
+  {
+   "word": "three",
+   "start": 35.42,
+   "end": 35.488
+  },
+  {
+   "word": "hundred",
+   "start": 35.488,
+   "end": 35.584
+  },
+  {
+   "word": "and",
+   "start": 35.584,
+   "end": 35.625
+  },
+  {
+   "word": "seventy",
+   "start": 35.625,
+   "end": 35.72
+  },
+  {
+   "word": "metres",
+   "start": 35.72,
+   "end": 36.86
+  },
+  {
+   "word": "long",
+   "start": 36.86,
+   "end": 37.12
+  },
+  {
+   "word": "one",
+   "start": 37.58,
+   "end": 37.74
+  },
+  {
+   "word": "unbroken",
+   "start": 37.74,
+   "end": 38.3
+  },
+  {
+   "word": "line.",
+   "start": 38.3,
+   "end": 38.64
+  },
+  {
+   "word": "One",
+   "start": 40.94,
+   "end": 41.58
+  },
+  {
+   "word": "line,",
+   "start": 41.58,
+   "end": 41.86
+  },
+  {
+   "word": "no",
+   "start": 42.06,
+   "end": 42.22
+  },
+  {
+   "word": "breaks",
+   "start": 42.22,
+   "end": 42.48
+  },
+  {
+   "word": "never",
+   "start": 42.94,
+   "end": 43.08
+  },
+  {
+   "word": "seeing",
+   "start": 43.08,
+   "end": 43.42
+  },
+  {
+   "word": "the",
+   "start": 43.42,
+   "end": 43.6
+  },
+  {
+   "word": "whole",
+   "start": 43.6,
+   "end": 43.74
+  },
+  {
+   "word": "picture.",
+   "start": 43.74,
+   "end": 44.08
+  },
+  {
+   "word": "The",
+   "start": 44.94,
+   "end": 45.04
+  },
+  {
+   "word": "trick:",
+   "start": 45.04,
+   "end": 45.26
+  },
+  {
+   "word": "lift",
+   "start": 45.68,
+   "end": 45.78
+  },
+  {
+   "word": "dark",
+   "start": 45.78,
+   "end": 46.12
+  },
+  {
+   "word": "pebbles",
+   "start": 46.12,
+   "end": 46.54
+  },
+  {
+   "word": "ten",
+   "start": 46.98,
+   "end": 47.12
+  },
+  {
+   "word": "centimetres",
+   "start": 47.12,
+   "end": 47.5
+  },
+  {
+   "word": "down,",
+   "start": 47.5,
+   "end": 47.92
+  },
+  {
+   "word": "pale",
+   "start": 48.34,
+   "end": 48.44
+  },
+  {
+   "word": "earth",
+   "start": 48.44,
+   "end": 48.76
+  },
+  {
+   "word": "shows.",
+   "start": 48.76,
+   "end": 49.04
+  },
+  {
+   "word": "Beside",
+   "start": 50.04,
+   "end": 50.48
+  },
+  {
+   "word": "the",
+   "start": 50.48,
+   "end": 50.66
+  },
+  {
+   "word": "monkey,",
+   "start": 50.66,
+   "end": 50.84
+  },
+  {
+   "word": "you",
+   "start": 51.4,
+   "end": 51.5
+  },
+  {
+   "word": "shrink",
+   "start": 51.5,
+   "end": 51.78
+  },
+  {
+   "word": "to",
+   "start": 51.78,
+   "end": 52.04
+  },
+  {
+   "word": "a",
+   "start": 52.04,
+   "end": 52.14
+  },
+  {
+   "word": "speck.",
+   "start": 52.14,
+   "end": 52.56
+  },
+  {
+   "word": "This",
+   "start": 52.56,
+   "end": 53.56
+  },
+  {
+   "word": "wasn't",
+   "start": 53.56,
+   "end": 54.02
+  },
+  {
+   "word": "a",
+   "start": 54.02,
+   "end": 54.12
+  },
+  {
+   "word": "runway.",
+   "start": 54.12,
+   "end": 54.34
+  },
+  {
+   "word": "This",
+   "start": 55.06,
+   "end": 55.26
+  },
+  {
+   "word": "was",
+   "start": 55.26,
+   "end": 55.5
+  },
+  {
+   "word": "a",
+   "start": 55.5,
+   "end": 55.62
+  },
+  {
+   "word": "prayer,",
+   "start": 55.62,
+   "end": 56.0
+  },
+  {
+   "word": "written",
+   "start": 56.4,
+   "end": 56.68
+  },
+  {
+   "word": "on",
+   "start": 56.68,
+   "end": 57.0
+  },
+  {
+   "word": "the",
+   "start": 57.0,
+   "end": 57.12
+  },
+  {
+   "word": "ground.",
+   "start": 57.12,
+   "end": 57.38
+  },
+  {
+   "word": "Some",
+   "start": 58.28,
+   "end": 58.56
+  },
+  {
+   "word": "say",
+   "start": 58.56,
+   "end": 58.72
+  },
+  {
+   "word": "aliens.",
+   "start": 58.72,
+   "end": 59.04
+  },
+  {
+   "word": "Archaeologists",
+   "start": 59.04,
+   "end": 59.34
+  },
+  {
+   "word": "found",
+   "start": 60.0,
+   "end": 60.42
+  },
+  {
+   "word": "no",
+   "start": 60.42,
+   "end": 60.66
+  },
+  {
+   "word": "evidence.",
+   "start": 60.66,
+   "end": 60.88
+  },
+  {
+   "word": "Best",
+   "start": 61.78,
+   "end": 62.08
+  },
+  {
+   "word": "guess:",
+   "start": 62.08,
+   "end": 62.26
+  },
+  {
+   "word": "water",
+   "start": 62.7,
+   "end": 62.92
+  },
+  {
+   "word": "rituals",
+   "start": 62.92,
+   "end": 63.26
+  },
+  {
+   "word": "prayer",
+   "start": 63.88,
+   "end": 64.12
+  },
+  {
+   "word": "for",
+   "start": 64.12,
+   "end": 64.42
+  },
+  {
+   "word": "rain,",
+   "start": 64.42,
+   "end": 64.64
+  },
+  {
+   "word": "or",
+   "start": 65.08,
+   "end": 65.3
+  },
+  {
+   "word": "a",
+   "start": 65.3,
+   "end": 65.42
+  },
+  {
+   "word": "message",
+   "start": 65.42,
+   "end": 65.66
+  },
+  {
+   "word": "for",
+   "start": 65.66,
+   "end": 65.96
+  },
+  {
+   "word": "the",
+   "start": 65.96,
+   "end": 66.06
+  },
+  {
+   "word": "sky,",
+   "start": 66.06,
+   "end": 66.24
+  },
+  {
+   "word": "drawn",
+   "start": 66.94,
+   "end": 67.08
+  },
+  {
+   "word": "for",
+   "start": 67.08,
+   "end": 67.42
+  },
+  {
+   "word": "eyes",
+   "start": 67.42,
+   "end": 67.74
+  },
+  {
+   "word": "never",
+   "start": 67.74,
+   "end": 68.14
+  },
+  {
+   "word": "on",
+   "start": 68.14,
+   "end": 68.36
+  },
+  {
+   "word": "Earth?",
+   "start": 68.36,
+   "end": 68.52
+  }
+ ],
+ "chunks": [
+  {
+   "text": "What do you",
+   "sentence": 1,
+   "startMs": 0,
+   "endMs": 760
+  },
+  {
+   "text": "draw in",
+   "sentence": 1,
+   "startMs": 760,
+   "endMs": 1500
+  },
+  {
+   "text": "the Nazca Desert when",
+   "sentence": 1,
+   "startMs": 1500,
+   "endMs": 3280
+  },
+  {
+   "text": "no one",
+   "sentence": 1,
+   "startMs": 3280,
+   "endMs": 3940
+  },
+  {
+   "text": "on Earth can see it?",
+   "sentence": 1,
+   "startMs": 3940,
+   "endMs": 5600
+  },
+  {
+   "text": "A monkey",
+   "sentence": 2,
+   "startMs": 6480,
+   "endMs": 7020
+  },
+  {
+   "text": "a hundred and ten",
+   "sentence": 2,
+   "startMs": 7300,
+   "endMs": 7840
+  },
+  {
+   "text": "metres long,",
+   "sentence": 2,
+   "startMs": 7840,
+   "endMs": 8920
+  },
+  {
+   "text": "scratched in Peruvian",
+   "sentence": 2,
+   "startMs": 8920,
+   "endMs": 10260
+  },
+  {
+   "text": "sand two thousand",
+   "sentence": 2,
+   "startMs": 10260,
+   "endMs": 11740
+  },
+  {
+   "text": "years ago.",
+   "sentence": 2,
+   "startMs": 11740,
+   "endMs": 12260
+  },
+  {
+   "text": "Clue one: readable",
+   "sentence": 3,
+   "startMs": 12960,
+   "endMs": 14280
+  },
+  {
+   "text": "only from five",
+   "sentence": 3,
+   "startMs": 14280,
+   "endMs": 15109
+  },
+  {
+   "text": "hundred metres up.",
+   "sentence": 3,
+   "startMs": 15109,
+   "endMs": 16000
+  },
+  {
+   "text": "From the ground,",
+   "sentence": 4,
+   "startMs": 18520,
+   "endMs": 19220
+  },
+  {
+   "text": "just pale paths",
+   "sentence": 4,
+   "startMs": 19240,
+   "endMs": 20700
+  },
+  {
+   "text": "in the dust.",
+   "sentence": 4,
+   "startMs": 20700,
+   "endMs": 21320
+  },
+  {
+   "text": "Clue two: drawn",
+   "sentence": 5,
+   "startMs": 22440,
+   "endMs": 23440
+  },
+  {
+   "text": "by hand two",
+   "sentence": 5,
+   "startMs": 23440,
+   "endMs": 24202
+  },
+  {
+   "text": "thousand years ago",
+   "sentence": 5,
+   "startMs": 24202,
+   "endMs": 25160
+  },
+  {
+   "text": "no planes,",
+   "sentence": 5,
+   "startMs": 25660,
+   "endMs": 25940
+  },
+  {
+   "text": "no aerial view.",
+   "sentence": 5,
+   "startMs": 26540,
+   "endMs": 27220
+  },
+  {
+   "text": "Thirteen hundred kilometres",
+   "sentence": 6,
+   "startMs": 29300,
+   "endMs": 30880
+  },
+  {
+   "text": "of lines,",
+   "sentence": 6,
+   "startMs": 30880,
+   "endMs": 31560
+  },
+  {
+   "text": "all cleared by hand.",
+   "sentence": 6,
+   "startMs": 31560,
+   "endMs": 32940
+  },
+  {
+   "text": "Clue three:",
+   "sentence": 7,
+   "startMs": 33760,
+   "endMs": 34240
+  },
+  {
+   "text": "the biggest is three",
+   "sentence": 7,
+   "startMs": 34600,
+   "endMs": 35488
+  },
+  {
+   "text": "hundred and seventy",
+   "sentence": 7,
+   "startMs": 35488,
+   "endMs": 35720
+  },
+  {
+   "text": "metres long one",
+   "sentence": 7,
+   "startMs": 35720,
+   "endMs": 37740
+  },
+  {
+   "text": "unbroken line.",
+   "sentence": 7,
+   "startMs": 37740,
+   "endMs": 38640
+  },
+  {
+   "text": "One line,",
+   "sentence": 8,
+   "startMs": 40940,
+   "endMs": 41860
+  },
+  {
+   "text": "no breaks never",
+   "sentence": 8,
+   "startMs": 42060,
+   "endMs": 43080
+  },
+  {
+   "text": "seeing the whole picture.",
+   "sentence": 8,
+   "startMs": 43080,
+   "endMs": 44080
+  },
+  {
+   "text": "The trick: lift",
+   "sentence": 9,
+   "startMs": 44940,
+   "endMs": 45780
+  },
+  {
+   "text": "dark pebbles ten",
+   "sentence": 9,
+   "startMs": 45780,
+   "endMs": 47120
+  },
+  {
+   "text": "centimetres down,",
+   "sentence": 9,
+   "startMs": 47120,
+   "endMs": 47920
+  },
+  {
+   "text": "pale earth shows.",
+   "sentence": 9,
+   "startMs": 48340,
+   "endMs": 49040
+  },
+  {
+   "text": "Beside the monkey,",
+   "sentence": 10,
+   "startMs": 50040,
+   "endMs": 50840
+  },
+  {
+   "text": "you shrink",
+   "sentence": 10,
+   "startMs": 51400,
+   "endMs": 51780
+  },
+  {
+   "text": "to a speck.",
+   "sentence": 10,
+   "startMs": 51780,
+   "endMs": 52560
+  },
+  {
+   "text": "This wasn't",
+   "sentence": 11,
+   "startMs": 52560,
+   "endMs": 54020
+  },
+  {
+   "text": "a runway. This",
+   "sentence": 11,
+   "startMs": 54020,
+   "endMs": 55260
+  },
+  {
+   "text": "was a prayer,",
+   "sentence": 11,
+   "startMs": 55260,
+   "endMs": 56000
+  },
+  {
+   "text": "written on the ground.",
+   "sentence": 11,
+   "startMs": 56400,
+   "endMs": 57380
+  },
+  {
+   "text": "Some say aliens.",
+   "sentence": 12,
+   "startMs": 58280,
+   "endMs": 59040
+  },
+  {
+   "text": "Archaeologists found no evidence.",
+   "sentence": 12,
+   "startMs": 59040,
+   "endMs": 60880
+  },
+  {
+   "text": "Best guess: water",
+   "sentence": 13,
+   "startMs": 61780,
+   "endMs": 62920
+  },
+  {
+   "text": "rituals prayer",
+   "sentence": 13,
+   "startMs": 62920,
+   "endMs": 64120
+  },
+  {
+   "text": "for rain,",
+   "sentence": 13,
+   "startMs": 64120,
+   "endMs": 64640
+  },
+  {
+   "text": "or a message",
+   "sentence": 13,
+   "startMs": 65080,
+   "endMs": 65660
+  },
+  {
+   "text": "for the sky, drawn",
+   "sentence": 13,
+   "startMs": 65660,
+   "endMs": 67080
+  },
+  {
+   "text": "for eyes never on Earth?",
+   "sentence": 13,
+   "startMs": 67080,
+   "endMs": 68520
+  }
+ ],
+ "sentenceBounds": [
+  [
+   0.0,
+   5.6
+  ],
+  [
+   6.48,
+   12.26
+  ],
+  [
+   12.96,
+   16.0
+  ],
+  [
+   18.52,
+   21.32
+  ],
+  [
+   22.44,
+   27.22
+  ],
+  [
+   29.3,
+   32.94
+  ],
+  [
+   33.76,
+   38.64
+  ],
+  [
+   40.94,
+   44.08
+  ],
+  [
+   44.94,
+   49.04
+  ],
+  [
+   50.04,
+   52.56
+  ],
+  [
+   52.56,
+   57.38
+  ],
+  [
+   58.28,
+   60.88
+  ],
+  [
+   61.78,
+   68.52
+  ]
+ ]
+}

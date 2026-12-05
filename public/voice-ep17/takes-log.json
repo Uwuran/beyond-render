@@ -1,0 +1,348 @@
+{
+ "sentences": [
+  {
+   "sentence": 1,
+   "text": "What do you draw in the Nazca Desert when no one on Earth can see it?",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 5.32,
+     "raw_wpm": 180.45112781954887,
+     "f0_range_st": 13.78,
+     "rms_dyn_db": 5.09,
+     "longest_pause_s": 0.19,
+     "liveliness": 17.47
+    },
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 5.6,
+     "raw_wpm": 171.42857142857144,
+     "f0_range_st": 18.76,
+     "rms_dyn_db": 5.6,
+     "longest_pause_s": 0.4,
+     "liveliness": 22.44
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 0.92,
+   "start_sec": 0.0,
+   "dur_sec": 6.077,
+   "final_wpm": 158,
+   "gap_after_sec": 0.3
+  },
+  {
+   "sentence": 2,
+   "text": "A monkey a hundred and ten metres long, scratched in Peruvian sand two thousand years ago.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 6.5709583333333335,
+     "raw_wpm": 146.0974109560376,
+     "f0_range_st": 10.74,
+     "rms_dyn_db": 5.36,
+     "longest_pause_s": 0.21,
+     "liveliness": 14.61
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.061,
+   "start_sec": 6.377,
+   "dur_sec": 6.205,
+   "final_wpm": 155,
+   "gap_after_sec": 0.3
+  },
+  {
+   "sentence": 3,
+   "text": "Clue one: readable only from five hundred metres up.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 3.770958333333333,
+     "raw_wpm": 143.1996729390186,
+     "f0_range_st": 17.75,
+     "rms_dyn_db": 6.29,
+     "longest_pause_s": 0.38,
+     "liveliness": 22.02
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.082,
+   "start_sec": 12.882,
+   "dur_sec": 3.502,
+   "final_wpm": 154,
+   "gap_after_sec": 2.0
+  },
+  {
+   "sentence": 4,
+   "text": "From the ground, just pale paths in the dust.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 4.290958333333333,
+     "raw_wpm": 125.84601341969062,
+     "f0_range_st": 25.02,
+     "rms_dyn_db": 7.18,
+     "longest_pause_s": 0.46,
+     "liveliness": 29.84
+    },
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 3.6509583333333335,
+     "raw_wpm": 147.90637161475868,
+     "f0_range_st": 13.96,
+     "rms_dyn_db": 5.73,
+     "longest_pause_s": 0.27,
+     "liveliness": 18.0
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.048,
+   "start_sec": 18.384,
+   "dur_sec": 3.498,
+   "final_wpm": 154,
+   "gap_after_sec": 0.3
+  },
+  {
+   "sentence": 5,
+   "text": "Clue two: drawn by hand two thousand years ago \u2014 no planes, no aerial view.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 6.850958333333334,
+     "raw_wpm": 122.61058367746604,
+     "f0_range_st": 23.48,
+     "rms_dyn_db": 5.78,
+     "longest_pause_s": 0.44,
+     "liveliness": 27.22
+    },
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 5.930958333333334,
+     "raw_wpm": 141.62972538164854,
+     "f0_range_st": 17.94,
+     "rms_dyn_db": 6.05,
+     "longest_pause_s": 0.43,
+     "liveliness": 21.93
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.094,
+   "start_sec": 22.182,
+   "dur_sec": 5.386,
+   "final_wpm": 156,
+   "gap_after_sec": 2.0
+  },
+  {
+   "sentence": 6,
+   "text": "Thirteen hundred kilometres of lines, all cleared by hand.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 4.5709583333333335,
+     "raw_wpm": 118.13715212892993,
+     "f0_range_st": 12.89,
+     "rms_dyn_db": 6.75,
+     "longest_pause_s": 0.26,
+     "liveliness": 17.77
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.22,
+   "start_sec": 29.568,
+   "dur_sec": 3.735,
+   "final_wpm": 145,
+   "gap_after_sec": 0.3
+  },
+  {
+   "sentence": 7,
+   "text": "Clue three: the biggest is three hundred and seventy metres long \u2014 one unbroken line.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 5.850958333333334,
+     "raw_wpm": 143.56622490617633,
+     "f0_range_st": 20.25,
+     "rms_dyn_db": 6.36,
+     "longest_pause_s": 0.44,
+     "liveliness": 24.46
+    },
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 6.330958333333333,
+     "raw_wpm": 132.68133444778633,
+     "f0_range_st": 20.0,
+     "rms_dyn_db": 5.65,
+     "longest_pause_s": 0.47,
+     "liveliness": 23.58
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.08,
+   "start_sec": 33.603,
+   "dur_sec": 5.428,
+   "final_wpm": 155,
+   "gap_after_sec": 2.0
+  },
+  {
+   "sentence": 8,
+   "text": "One line, no breaks \u2014 never seeing the whole picture.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 4.210958333333333,
+     "raw_wpm": 128.2368423656531,
+     "f0_range_st": 22.26,
+     "rms_dyn_db": 5.68,
+     "longest_pause_s": 0.16,
+     "liveliness": 26.48
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.209,
+   "start_sec": 41.031,
+   "dur_sec": 3.464,
+   "final_wpm": 156,
+   "gap_after_sec": 0.3
+  },
+  {
+   "sentence": 9,
+   "text": "The trick: lift dark pebbles \u2014 ten centimetres down, pale earth shows.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 5.5709583333333335,
+     "raw_wpm": 118.47153766183257,
+     "f0_range_st": 20.72,
+     "rms_dyn_db": 7.36,
+     "longest_pause_s": 0.42,
+     "liveliness": 25.77
+    },
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 5.730958333333334,
+     "raw_wpm": 115.1639850810292,
+     "f0_range_st": 21.44,
+     "rms_dyn_db": 6.92,
+     "longest_pause_s": 0.38,
+     "liveliness": 26.21
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.22,
+   "start_sec": 44.795,
+   "dur_sec": 4.705,
+   "final_wpm": 140,
+   "gap_after_sec": 0.3
+  },
+  {
+   "sentence": 10,
+   "text": "Beside the monkey, you shrink to a speck.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 3.1309583333333335,
+     "raw_wpm": 153.3076933313815,
+     "f0_range_st": 13.18,
+     "rms_dyn_db": 6.25,
+     "longest_pause_s": 0.21,
+     "liveliness": 17.76
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.011,
+   "start_sec": 49.8,
+   "dur_sec": 3.099,
+   "final_wpm": 155,
+   "gap_after_sec": 0.3
+  },
+  {
+   "sentence": 11,
+   "text": "This wasn't a runway. This was a prayer, written on the ground.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 5.12,
+     "raw_wpm": 140.625,
+     "f0_range_st": 15.8,
+     "rms_dyn_db": 5.81,
+     "longest_pause_s": 0.57,
+     "liveliness": 19.31
+    },
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 5.64,
+     "raw_wpm": 127.65957446808511,
+     "f0_range_st": 17.93,
+     "rms_dyn_db": 5.79,
+     "longest_pause_s": 0.71,
+     "liveliness": 21.14
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.214,
+   "start_sec": 53.199,
+   "dur_sec": 4.657,
+   "final_wpm": 155,
+   "gap_after_sec": 0.3
+  },
+  {
+   "sentence": 12,
+   "text": "Some say aliens. Archaeologists found no evidence.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 3.8909583333333333,
+     "raw_wpm": 107.9425591381729,
+     "f0_range_st": 23.56,
+     "rms_dyn_db": 6.65,
+     "longest_pause_s": 0.47,
+     "liveliness": 27.94
+    },
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 5.0,
+     "raw_wpm": 84.0,
+     "f0_range_st": 18.28,
+     "rms_dyn_db": 5.73,
+     "longest_pause_s": 0.55,
+     "liveliness": 21.76
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.22,
+   "start_sec": 58.156,
+   "dur_sec": 3.188,
+   "final_wpm": 132,
+   "gap_after_sec": 0.3
+  },
+  {
+   "sentence": 13,
+   "text": "Best guess: water rituals \u2014 prayer for rain, or a message for the sky, drawn for eyes never on Earth?",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 8.050958333333334,
+     "raw_wpm": 141.59804992159317,
+     "f0_range_st": 24.01,
+     "rms_dyn_db": 6.39,
+     "longest_pause_s": 0.54,
+     "liveliness": 28.04
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.095,
+   "start_sec": 61.644,
+   "dur_sec": 7.339,
+   "final_wpm": 155,
+   "gap_after_sec": 0.3
+  }
+ ],
+ "total_sec": 68.983,
+ "gap_sec": 0.3,
+ "pause_sec": 2.0,
+ "pause_after_sentences": [
+  3,
+  5,
+  7
+ ]
+}
