@@ -58,7 +58,7 @@ const Particles = ({frame, count = 14, mode = 'snow', area = [40, 680, 200, 1200
   </div>
 );
 const Grain = ({frame}) => (
-  <div style={{position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 8, opacity: 0.55}}>
+  <div style={{position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 8, opacity: 0.75}}>
     {Array.from({length: 420}).map((_, i) => {
       const x = ((i * 373 + frame * 197) % 733) - 6;
       const y = ((i * 619 + frame * 311) % 1293) - 6;
@@ -78,6 +78,24 @@ const Chip = ({frame, f, children, left, top, color = '#ffd76a'}) => {
   if (p <= 0) return null;
   return (
     <div style={{position: 'absolute', left, top, zIndex: 6, background: 'rgba(10,22,16,0.93)', color, fontFamily: FONT, fontWeight: 800, fontSize: 25, padding: '9px 17px', borderRadius: 10, border: '2px solid rgba(220,190,120,0.75)', opacity: Math.min(1, p), transform: `scale(${0.6 + 0.4 * p})`, whiteSpace: 'nowrap'}}>{children}</div>
+  );
+};
+// scrolling caustic web — a bright arc pattern (screen blend) panning
+// diagonally over the seabed plates. Added after run 6: soft pools
+// and bands still left dark plates under the frozen gate; a moving
+// high-contrast texture is the carrier that actually registers.
+const CausticWeb = ({frame, opacity = 0.30}) => {
+  const off = (frame * 1.7) % 720;
+  const offX = (frame * 0.9) % 720;
+  return (
+    <div style={{position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 2, mixBlendMode: 'screen', opacity}}>
+      {[0, 1, 2].map((r) => (
+        [0, 1].map((c) => (
+          <img key={`${r}${c}`} src={staticFile('bgimg-ep16/caustic-tile.png')} alt=""
+            style={{position: 'absolute', left: -720 + c * 720 + offX, top: -720 + r * 720 + off, width: 720, height: 720}} />
+        ))
+      ))}
+    </div>
   );
 };
 // translating light bands + a dust current — high-contrast large-area
@@ -116,8 +134,9 @@ const LightPlay = ({frame, tint = '150,215,245', top = 300}) => (
 // light shafts slanting from the surface (seabed beats) — sway + breathe
 const Shafts = ({frame}) => (
   <div style={{position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 2}}>
-    <div style={{position: 'absolute', left: 60 + Math.sin(frame / 21) * 16, top: -40, width: 210, height: 760, background: 'linear-gradient(180deg, rgba(170,225,250,0.30) 0%, rgba(170,225,250,0) 88%)', clipPath: 'polygon(30% 0, 74% 0, 100% 100%, 0 100%)', opacity: 0.55 + 0.3 * Math.sin(frame / 11)}} />
-    <div style={{position: 'absolute', left: 330 + Math.cos(frame / 17) * 14, top: -40, width: 150, height: 700, background: 'linear-gradient(180deg, rgba(170,225,250,0.24) 0%, rgba(170,225,250,0) 88%)', clipPath: 'polygon(30% 0, 74% 0, 100% 100%, 0 100%)', opacity: 0.5 + 0.3 * Math.cos(frame / 13)}} />
+    <div style={{position: 'absolute', left: 60 + Math.sin(frame / 12) * 22, top: -40, width: 210, height: 760, background: 'linear-gradient(180deg, rgba(170,225,250,0.38) 0%, rgba(170,225,250,0) 88%)', clipPath: 'polygon(30% 0, 74% 0, 100% 100%, 0 100%)', opacity: 0.6 + 0.35 * Math.sin(frame / 7)}} />
+    <div style={{position: 'absolute', left: 330 + Math.cos(frame / 10) * 20, top: -40, width: 150, height: 700, background: 'linear-gradient(180deg, rgba(170,225,250,0.32) 0%, rgba(170,225,250,0) 88%)', clipPath: 'polygon(30% 0, 74% 0, 100% 100%, 0 100%)', opacity: 0.55 + 0.35 * Math.cos(frame / 8)}} />
+    <div style={{position: 'absolute', left: 480 + Math.sin(frame / 9 + 2) * 18, top: -40, width: 120, height: 640, background: 'linear-gradient(180deg, rgba(170,225,250,0.28) 0%, rgba(170,225,250,0) 88%)', clipPath: 'polygon(30% 0, 74% 0, 100% 100%, 0 100%)', opacity: 0.5 + 0.35 * Math.sin(frame / 6 + 1)}} />
   </div>
 );
 // an SVG gear: teeth as rotated rects around a spoked body. Styled to
@@ -191,6 +210,7 @@ const BeatB1 = ({frame}) => {
     <Stage frame={frame} dur={dur} from={1.30} to={1.15} origin="50% 40%"
       scene={<Bg src="bgimg-ep16/plate-seabed.jpg" />}>
       <Shafts frame={frame} />
+      <CausticWeb frame={frame} />
       <LightPlay frame={frame} top={420} />
       <CurrentBands frame={frame} />
       {/* warm glint flaring inside the crack on 'gears' (plate coords
@@ -217,6 +237,7 @@ const BeatB2 = ({frame}) => {
       <Stage frame={f} dur={dur} from={1.02} to={1.18} origin="50% 44%"
         scene={<Bg src="bgimg-ep16/plate-seabed.jpg" />}>
         <Shafts frame={f} />
+        <CausticWeb frame={f} />
         <LightPlay frame={f} top={420} />
         <CurrentBands frame={f} />
         <Particles frame={f} count={24} mode="snow" area={[30, 690, 150, 1150]} speed={1.0} />
@@ -425,6 +446,7 @@ const BeatB8 = ({frame}) => {
     <Stage frame={f} dur={dur} from={1.13} to={1.30} origin="50% 40%" ease={(t) => t}
       scene={<Bg src="bgimg-ep16/plate-seabed.jpg" />}>
       <Shafts frame={f} />
+      <CausticWeb frame={f} />
       <LightPlay frame={f} top={420} />
       <CurrentBands frame={f} />
       <div style={{position: 'absolute', left: 452 - 150, top: 512 - 150, width: 300, height: 300, borderRadius: '50%', background: 'radial-gradient(circle, rgba(255,180,80,0.8) 0%, rgba(255,150,50,0.22) 48%, rgba(255,150,50,0) 74%)', opacity: Math.max(0, glow) * (0.8 + 0.2 * Math.sin(f / 5)), zIndex: 2, pointerEvents: 'none'}} />
