@@ -1,0 +1,95 @@
+{
+ "sentences": [
+  {
+   "sentence": 1,
+   "text": "This light bulb has been burning since 1901.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 4.24,
+     "raw_wpm": 113.20754716981132,
+     "f0_range_st": 12.74,
+     "rms_dyn_db": 5.58,
+     "longest_pause_s": 0.23,
+     "liveliness": 16.75
+    },
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 3.92,
+     "raw_wpm": 122.44897959183675,
+     "f0_range_st": 13.13,
+     "rms_dyn_db": 5.58,
+     "longest_pause_s": 0.19,
+     "liveliness": 17.21
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.22,
+   "start_sec": 0.0,
+   "dur_sec": 3.193,
+   "final_wpm": 150
+  },
+  {
+   "sentence": 2,
+   "text": "A hundred and twenty-four years \u2014 longer than anyone alive today.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 5.4,
+     "raw_wpm": 111.1111111111111,
+     "f0_range_st": 10.02,
+     "rms_dyn_db": 5.45,
+     "longest_pause_s": 0.33,
+     "liveliness": 13.73
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.22,
+   "start_sec": 3.493,
+   "dur_sec": 4.438,
+   "final_wpm": 135
+  },
+  {
+   "sentence": 3,
+   "text": "It hangs in a fire station in Livermore, California.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 3.92,
+     "raw_wpm": 137.75510204081635,
+     "f0_range_st": 13.65,
+     "rms_dyn_db": 6.05,
+     "longest_pause_s": 0.17,
+     "liveliness": 18.15
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.125,
+   "start_sec": 8.232,
+   "dur_sec": 3.497,
+   "final_wpm": 154
+  },
+  {
+   "sentence": 4,
+   "text": "Donated in 1901, it has moved house four times.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 4.56,
+     "raw_wpm": 118.42105263157895,
+     "f0_range_st": 13.37,
+     "rms_dyn_db": 5.72,
+     "longest_pause_s": 0.38,
+     "liveliness": 17.19
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.22,
+   "start_sec": 12.028,
+   "dur_sec": 3.74,
+   "final_wpm": 144
+  }
+ ],
+ "gap_sec": 0.3,
+ "total_sec": 15.768
+}

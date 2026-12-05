@@ -1,0 +1,26 @@
+{
+ "sting@burning": {
+  "diff25_db": 3.4,
+  "diff60_db": 4.4,
+  "pass": false
+ },
+ "chime@years-lock": {
+  "diff25_db": 5.2,
+  "diff60_db": 5.1,
+  "pass": true
+ },
+ "snap@Livermore": {
+  "diff25_db": 2.9,
+  "diff60_db": 2.9,
+  "pass": false
+ },
+ "ping4@four": {
+  "diff25_db": 4.1,
+  "diff60_db": 4.3,
+  "pass": true
+ },
+ "_mix": {
+  "lufs": -16.05,
+  "tp": -1.43
+ }
+}

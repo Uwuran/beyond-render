@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "@remotion/bundler": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.547"
+  },
+  "name": "beyond-unexplained-ep15",
+  "private": true,
+  "scripts": {
+    "render": "remotion render src/index.js CentennialLightBulb /home/hatch/workspace/goals/beyond-unexplained-youtube-channel/files/beyond-unexplained-ep15-centennial-light-bulb.mp4 --codec=h264 --crf=23"
+  },
+  "version": "1.0.0"
+}
