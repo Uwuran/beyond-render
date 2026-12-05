@@ -80,6 +80,24 @@ const Chip = ({frame, f, children, left, top, color = '#ffd76a'}) => {
     <div style={{position: 'absolute', left, top, zIndex: 6, background: 'rgba(10,22,16,0.93)', color, fontFamily: FONT, fontWeight: 800, fontSize: 25, padding: '9px 17px', borderRadius: 10, border: '2px solid rgba(220,190,120,0.75)', opacity: Math.min(1, p), transform: `scale(${0.6 + 0.4 * p})`, whiteSpace: 'nowrap'}}>{children}</div>
   );
 };
+// translating light bands + a dust current — high-contrast large-area
+// carriers for dark smooth plates (Ep16 run-2 audit: soft pulsing
+// pools alone left the seabed beats under the frozen gate).
+const CurrentBands = ({frame, tint = '170,225,250'}) => (
+  <div style={{position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 2}}>
+    {[0, 1, 2].map((i) => {
+      const x = ((frame * (2.6 + i * 0.7) + i * 420) % 1240) - 260;
+      return <div key={i} style={{position: 'absolute', left: x, top: 240 + i * 300, width: 300, height: 560, background: `linear-gradient(96deg, rgba(${tint},0) 0%, rgba(${tint},0.20) 50%, rgba(${tint},0) 100%)`, transform: 'rotate(8deg)', opacity: 0.75}} />;
+    })}
+    {Array.from({length: 34}).map((_, i) => {
+      const sp = seeded(i * 7 + 3);
+      const x = ((frame * (1.4 + sp * 2.2) + sp * 900) % 760) - 20;
+      const y = 260 + sp * 900 + Math.sin(frame / 9 + i) * 14;
+      const s = 2.5 + sp * 4;
+      return <div key={i} style={{position: 'absolute', left: x, top: y, width: s * 2.6, height: s, borderRadius: '50%', background: `rgba(${tint},${0.25 + sp * 0.3})`}} />;
+    })}
+  </div>
+);
 // large-area light play — the demo's proven motion carrier for smooth
 // plates: three broad drifting light pools (pulsing) + one slow
 // rotating sweep band. Particles alone do NOT carry a beat (audit
@@ -89,8 +107,8 @@ const LightPlay = ({frame, tint = '150,215,245', top = 300}) => (
     {[0, 1, 2].map((i) => {
       const cx = 130 + i * 220 + Math.sin(frame / 23 + i * 2.2) * 52;
       const cy = top + 120 + i * 190 + Math.cos(frame / 29 + i * 1.6) * 36;
-      const o = 0.16 + 0.13 * (0.5 + 0.5 * Math.sin(frame / 12 + i * 2.7));
-      return <div key={i} style={{position: 'absolute', left: cx - 280, top: cy - 210, width: 560, height: 420, borderRadius: '50%', background: `radial-gradient(circle, rgba(${tint},0.34) 0%, rgba(${tint},0) 68%)`, opacity: o / 0.29}} />;
+      const o = 0.16 + 0.13 * (0.5 + 0.5 * Math.sin(frame / 8 + i * 2.7));
+      return <div key={i} style={{position: 'absolute', left: cx - 280, top: cy - 210, width: 560, height: 420, borderRadius: '50%', background: `radial-gradient(circle, rgba(${tint},0.5) 0%, rgba(${tint},0) 68%)`, opacity: o / 0.29}} />;
     })}
     <div style={{position: 'absolute', left: -160, top: 200, width: 1040, height: 900, background: `linear-gradient(100deg, rgba(${tint},0) 30%, rgba(${tint},0.16) 50%, rgba(${tint},0) 70%)`, transform: `rotate(${Math.sin(frame / 23) * 6}deg)`, transformOrigin: '50% 0%'}} />
   </div>
@@ -174,6 +192,7 @@ const BeatB1 = ({frame}) => {
       scene={<Bg src="bgimg-ep16/plate-seabed.jpg" />}>
       <Shafts frame={frame} />
       <LightPlay frame={frame} top={420} />
+      <CurrentBands frame={frame} />
       {/* warm glint flaring inside the crack on 'gears' (plate coords
           ~ (452, 512): the painted gear in the lump's crack) */}
       <div style={{position: 'absolute', left: 452 - 90, top: 512 - 90, width: 180, height: 180, borderRadius: '50%', background: 'radial-gradient(circle, rgba(255,190,90,0.85) 0%, rgba(255,150,50,0.25) 45%, rgba(255,150,50,0) 72%)', opacity: 0.25 + 0.75 * glintPulse, zIndex: 2, pointerEvents: 'none'}} />
@@ -199,6 +218,7 @@ const BeatB2 = ({frame}) => {
         scene={<Bg src="bgimg-ep16/plate-seabed.jpg" />}>
         <Shafts frame={f} />
         <LightPlay frame={f} top={420} />
+        <CurrentBands frame={f} />
         <Particles frame={f} count={24} mode="snow" area={[30, 690, 150, 1150]} speed={1.0} />
         <Particles frame={f} count={14} mode="bubbles" area={[380, 560, 700, 1200]} speed={1.5} />
       </Stage>
@@ -377,8 +397,8 @@ const BeatB7 = ({frame}) => {
               return <rect key={i} x={508} y={452 + i * 47} width={86 - (i % 3) * 14} height={15} rx={4} fill="rgba(160,235,255,0.95)" opacity={on * 0.9} style={{filter: 'blur(1px)'}} />;
             })}
           </svg>
-          {/* scan band */}
-          <div style={{position: 'absolute', left: 0, top: -120 + band * 1420, width: 720, height: 130, background: 'linear-gradient(180deg, rgba(140,225,255,0) 0%, rgba(140,225,255,0.28) 55%, rgba(190,245,255,0.5) 100%)', pointerEvents: 'none'}} />
+          {/* scan band — two passes per beat so the plate never rests */}
+          <div style={{position: 'absolute', left: 0, top: -120 + (band % 0.5) * 2 * 1420, width: 720, height: 130, background: 'linear-gradient(180deg, rgba(140,225,255,0) 0%, rgba(140,225,255,0.28) 55%, rgba(190,245,255,0.5) 100%)', pointerEvents: 'none'}} />
           {/* breathing core glow at the gear heart — the scan never rests */}
           <div style={{position: 'absolute', left: 360 - 190, top: 585 - 190, width: 380, height: 380, borderRadius: '50%', background: 'radial-gradient(circle, rgba(150,225,255,0.5) 0%, rgba(120,200,255,0) 65%)', opacity: 0.45 + 0.4 * Math.abs(Math.sin(f / 7)), pointerEvents: 'none'}} />
         </>
@@ -399,10 +419,11 @@ const BeatB8 = ({frame}) => {
   const planF = WPLAN != null ? F(WPLAN) - start : 40;
   const glow = ramp(f, planF - 4, 16) - ramp(f, planF + 44, 30) * 0.8;
   return (
-    <Stage frame={f} dur={dur} from={1.13} to={1.30} origin="50% 40%"
+    <Stage frame={f} dur={dur} from={1.13} to={1.30} origin="50% 40%" ease={(t) => t}
       scene={<Bg src="bgimg-ep16/plate-seabed.jpg" />}>
       <Shafts frame={f} />
       <LightPlay frame={f} top={420} />
+      <CurrentBands frame={f} />
       <div style={{position: 'absolute', left: 452 - 150, top: 512 - 150, width: 300, height: 300, borderRadius: '50%', background: 'radial-gradient(circle, rgba(255,180,80,0.8) 0%, rgba(255,150,50,0.22) 48%, rgba(255,150,50,0) 74%)', opacity: Math.max(0, glow) * (0.8 + 0.2 * Math.sin(f / 5)), zIndex: 2, pointerEvents: 'none'}} />
       <Particles frame={f} count={26} mode="snow" area={[30, 690, 150, 1150]} speed={1.0} />
       <Particles frame={f} count={16} mode="bubbles" area={[380, 560, 700, 1200]} speed={1.6} />
