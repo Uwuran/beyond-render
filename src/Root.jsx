@@ -5,6 +5,7 @@ import {Rebuild, REBUILD_FRAMES} from './Rebuild';
 import {Iceberg, ICEBERG_FRAMES} from './Iceberg';
 import {Antikythera, EP16_FRAMES} from './Antikythera';
 import {Nazca, EP17_FRAMES} from './Nazca';
+import {Dance, EP18_FRAMES} from './Dance';
 
 export const Root = () => {
   return (
@@ -45,6 +46,14 @@ export const Root = () => {
       id="Ep17Nazca"
       component={Nazca}
       durationInFrames={EP17_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Ep18Dance"
+      component={Dance}
+      durationInFrames={EP18_FRAMES}
       fps={30}
       width={1080}
       height={1920}
