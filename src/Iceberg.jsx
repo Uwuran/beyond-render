@@ -8,7 +8,7 @@ import TOKENS from './tokens-gaya3d.json';
 // macro hero wall, scale reveal with a ship, loop-back to frame 1.
 // Built to the 2026-12-05 audit fix list: one HERO ACTION per beat
 // (>=15% frame travel), constant-velocity cameras, per-take VO, word-
-// anchored accents (premix public/voice-gaya3d/mix.wav), blend pass,
+// anchored accents (premix public/voice-gaya3d/mix-comp.wav), blend pass,
 // one text system per zone.
 //
 // LIGHTING PASSPORT (PIL samples from the plates before staging):
@@ -426,7 +426,7 @@ export const Iceberg = () => {
         <Grain frame={frame} />
         <Captions />
       </div>
-      <Audio src={staticFile('voice-gaya3d/mix.wav')} volume={1} />
+      <Audio src={staticFile('voice-gaya3d/mix-comp.wav')} volume={1} />
     </AbsoluteFill>
   );
 };
