@@ -164,7 +164,9 @@ const Cracks = ({frame, f, pct = 50}) => {
 const BS = SB.map((s) => F(s[0])); // start frame of each sentence
 const TOTAL = EP19_FRAMES;
 const WWINNER = wordAtS(1, 'winner');
+const WFIFTEEN = wordAtS(1, 'fifteen');
 const WGEMMELL = wordAtS(2, 'Gemmell');
+const W2019 = wordAtS(2, '2019');
 const WBOTTLES = wordAtS(2, 'bottles');
 const WDNA = wordAtS(4, 'DNA');
 const WPHOTO = wordAtS(6, 'photograph');
@@ -186,6 +188,8 @@ const WGONE = wordAtS(13, 'gone');
 const BeatB1 = ({frame}) => {
   const dur = BS[2];
   const winF = WWINNER != null ? F(WWINNER) : 60;
+  const fifteenF = WFIFTEEN != null ? F(WFIFTEEN) : 9999;
+  const y2019F = W2019 != null ? F(W2019) : 9999;
   const gemF = WGEMMELL != null ? F(WGEMMELL) : 9999;
   const botF = WBOTTLES != null ? F(WBOTTLES) : 9999;
   const glow = ramp(frame, winF - 4, 12) - ramp(frame, winF + 40, 26) * 0.85;
@@ -201,6 +205,8 @@ const BeatB1 = ({frame}) => {
       <Divide pct={50} />
       <Chip frame={frame} f={6} left={24} top={140} color="#9fc4d4">TEAM MONSTER</Chip>
       <Chip frame={frame} f={10} left={470} top={140}>TEAM EEL</Chip>
+      <Chip frame={frame} f={fifteenF} left={24} top={335} color="#9fc4d4">1,500 YEARS</Chip>
+      <Chip frame={frame} f={y2019F} left={470} top={270}>2019 SURVEY</Chip>
       <Chip frame={frame} f={gemF} left={24} top={205} color="#9fc4d4">PROF NEIL GEMMELL</Chip>
       <Chip frame={frame} f={botF} left={470} top={205}>250 SAMPLES</Chip>
       <Chip frame={frame} f={gemF} left={24} top={270} color="#9fc4d4">LOCH NESS, SCOTLAND</Chip>
