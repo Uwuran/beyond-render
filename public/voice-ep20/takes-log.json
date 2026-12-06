@@ -1,0 +1,314 @@
+{
+ "sentences": [
+  {
+   "sentence": 1,
+   "text": "1,642 metres below Siberia, seals swim in a lake \u2014 1,600 kilometres from the nearest ocean.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 9.48,
+     "raw_wpm": 145.56962025316454,
+     "f0_range_st": 12.57,
+     "rms_dyn_db": 5.28,
+     "longest_pause_s": 0.54,
+     "liveliness": 15.72
+    },
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 9.88,
+     "raw_wpm": 139.67611336032388,
+     "f0_range_st": 13.36,
+     "rms_dyn_db": 5.82,
+     "longest_pause_s": 0.4,
+     "liveliness": 17.21
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.11,
+   "start_sec": 0.0,
+   "dur_sec": 8.91,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 2,
+   "text": "This is Lake Baikal, the deepest lake on Earth.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 3.8509583333333333,
+     "raw_wpm": 140.22483580926826,
+     "f0_range_st": 24.38,
+     "rms_dyn_db": 6.26,
+     "longest_pause_s": 0.36,
+     "liveliness": 28.67
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.105,
+   "start_sec": 9.09,
+   "dur_sec": 3.494,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 3,
+   "text": "Six hundred and thirty-six kilometres long \u2014 a fifth of the planet's fresh water.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 6.04,
+     "raw_wpm": 139.0728476821192,
+     "f0_range_st": 15.59,
+     "rms_dyn_db": 5.54,
+     "longest_pause_s": 0.48,
+     "liveliness": 19.06
+    },
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 4.850958333333334,
+     "raw_wpm": 173.16166049663727,
+     "f0_range_st": 24.24,
+     "rms_dyn_db": 6.91,
+     "longest_pause_s": 0.38,
+     "liveliness": 29.01
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 0.92,
+   "start_sec": 12.764,
+   "dur_sec": 5.264,
+   "final_wpm": 160,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 4,
+   "text": "More than all five Great Lakes combined.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 3.1709583333333335,
+     "raw_wpm": 132.45207153463068,
+     "f0_range_st": 20.33,
+     "rms_dyn_db": 7.26,
+     "longest_pause_s": 0.17,
+     "liveliness": 25.8
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.17,
+   "start_sec": 18.208,
+   "dur_sec": 2.717,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 5,
+   "text": "Twenty-five million years ago, the Earth's crust cracked open \u2014 and it is still widening.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 7.04,
+     "raw_wpm": 127.8409090909091,
+     "f0_range_st": 15.75,
+     "rms_dyn_db": 6.03,
+     "longest_pause_s": 0.54,
+     "liveliness": 19.49
+    },
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 6.72,
+     "raw_wpm": 133.92857142857142,
+     "f0_range_st": 14.35,
+     "rms_dyn_db": 6.48,
+     "longest_pause_s": 0.44,
+     "liveliness": 18.65
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.212,
+   "start_sec": 21.105,
+   "dur_sec": 5.817,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 6,
+   "text": "Dive a hundred metres: the light fades, but the water stays clear for forty metres.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 5.890958333333334,
+     "raw_wpm": 152.7765007108351,
+     "f0_range_st": 23.3,
+     "rms_dyn_db": 7.07,
+     "longest_pause_s": 0.36,
+     "liveliness": 28.23
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.015,
+   "start_sec": 27.101,
+   "dur_sec": 5.804,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 7,
+   "text": "At four hundred metres, a poppy-seed-sized creature filters the water clean.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 5.450958333333333,
+     "raw_wpm": 121.0796266711511,
+     "f0_range_st": 22.61,
+     "rms_dyn_db": 6.34,
+     "longest_pause_s": 0.26,
+     "liveliness": 27.16
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.22,
+   "start_sec": 33.085,
+   "dur_sec": 4.477,
+   "final_wpm": 147,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 8,
+   "text": "At a thousand metres, the golomyanka \u2014 a fish so clear you can almost see through it.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 7.64,
+     "raw_wpm": 109.9476439790576,
+     "f0_range_st": 16.32,
+     "rms_dyn_db": 5.39,
+     "longest_pause_s": 0.7,
+     "liveliness": 19.24
+    },
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 5.730958333333334,
+     "raw_wpm": 146.5723446485826,
+     "f0_range_st": 15.9,
+     "rms_dyn_db": 6.34,
+     "longest_pause_s": 0.37,
+     "liveliness": 20.24
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.057,
+   "start_sec": 37.743,
+   "dur_sec": 5.427,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 9,
+   "text": "A third of its body is oil \u2014 in the sun, it melts.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.09,
+     "raw_wpm": 176.03911980440097,
+     "f0_range_st": 20.75,
+     "rms_dyn_db": 5.28,
+     "longest_pause_s": 0.55,
+     "liveliness": 23.88
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 3.86,
+     "raw_wpm": 186.52849740932643,
+     "f0_range_st": 13.68,
+     "rms_dyn_db": 6.51,
+     "longest_pause_s": 0.53,
+     "liveliness": 17.83
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.92,
+   "start_sec": 43.35,
+   "dur_sec": 4.176,
+   "final_wpm": 172,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 10,
+   "text": "At the bottom \u2014 oxygen, all the way down, where other deep lakes go dead.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.77,
+     "raw_wpm": 163.52201257861637,
+     "f0_range_st": 15.98,
+     "rms_dyn_db": 6.26,
+     "longest_pause_s": 0.39,
+     "liveliness": 20.2
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.948,
+   "start_sec": 47.706,
+   "dur_sec": 5.017,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 11,
+   "text": "Twenty-five million years built a world found nowhere else.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.58,
+     "raw_wpm": 131.00436681222706,
+     "f0_range_st": 12.76,
+     "rms_dyn_db": 5.56,
+     "longest_pause_s": 0.17,
+     "liveliness": 16.87
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.183,
+   "start_sec": 52.903,
+   "dur_sec": 3.877,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 12,
+   "text": "The deepest lake on Earth. We have barely looked at its bottom \u2014 what else is down there?",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 5.62,
+     "raw_wpm": 170.8185053380783,
+     "f0_range_st": 17.84,
+     "rms_dyn_db": 6.64,
+     "longest_pause_s": 0.76,
+     "liveliness": 21.63
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 6.15,
+     "raw_wpm": 156.09756097560975,
+     "f0_range_st": 17.19,
+     "rms_dyn_db": 5.76,
+     "longest_pause_s": 0.8,
+     "liveliness": 20.19
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.92,
+   "start_sec": 56.96,
+   "dur_sec": 6.1,
+   "final_wpm": 157,
+   "gap_after_sec": 0.18
+  }
+ ],
+ "total_sec": 63.06,
+ "gap_sec": 0.18,
+ "pause_sec": 0.0,
+ "pause_after_sentences": []
+}

@@ -1,0 +1,1881 @@
+{
+ "totalSec": 63.06,
+ "transcript": "1,642 meters below Siberia seals swim in a lake 1,600 kilometers from the nearest ocean. This is Lake Baikal, the deepest lake on Earth. 636 kilometers long, a fifth of the planet's freshwater. More than all five Great Lakes combined. 25 million years ago, the Earth's crust cracked open, and it is still widening. Dive 100 meters, the light fades, but the water stays clear for 40 meters. At 400 meters, a poppy seed-sized creature filters the water clean. At 1,000 meters, the gallam yaka, a fish so clear you can almost see through it. A third of its body is oil. In the sun, it melts. At the bottom, oxygen all the way down, where other deep lakes go dead. 25 million years built a world found nowhere else. The deepest lake on Earth. We have barely looked at its bottom. What else is down there?",
+ "words": [
+  {
+   "word": "1",
+   "start": 0.0,
+   "end": 0.48
+  },
+  {
+   "word": ",642",
+   "start": 0.48,
+   "end": 1.88
+  },
+  {
+   "word": "meters",
+   "start": 1.88,
+   "end": 2.44
+  },
+  {
+   "word": "below",
+   "start": 2.44,
+   "end": 2.96
+  },
+  {
+   "word": "Siberia",
+   "start": 2.96,
+   "end": 3.5
+  },
+  {
+   "word": "seals",
+   "start": 3.5,
+   "end": 4.34
+  },
+  {
+   "word": "swim",
+   "start": 4.34,
+   "end": 4.9
+  },
+  {
+   "word": "in",
+   "start": 4.9,
+   "end": 5.08
+  },
+  {
+   "word": "a",
+   "start": 5.08,
+   "end": 5.14
+  },
+  {
+   "word": "lake",
+   "start": 5.14,
+   "end": 5.36
+  },
+  {
+   "word": "1",
+   "start": 5.36,
+   "end": 5.98
+  },
+  {
+   "word": ",600",
+   "start": 5.98,
+   "end": 6.8
+  },
+  {
+   "word": "kilometers",
+   "start": 6.8,
+   "end": 7.04
+  },
+  {
+   "word": "from",
+   "start": 7.04,
+   "end": 7.66
+  },
+  {
+   "word": "the",
+   "start": 7.66,
+   "end": 7.8
+  },
+  {
+   "word": "nearest",
+   "start": 7.8,
+   "end": 8.04
+  },
+  {
+   "word": "ocean.",
+   "start": 8.04,
+   "end": 8.54
+  },
+  {
+   "word": "This",
+   "start": 9.38,
+   "end": 9.52
+  },
+  {
+   "word": "is",
+   "start": 9.52,
+   "end": 9.86
+  },
+  {
+   "word": "Lake",
+   "start": 9.86,
+   "end": 10.12
+  },
+  {
+   "word": "Baikal,",
+   "start": 10.12,
+   "end": 10.66
+  },
+  {
+   "word": "the",
+   "start": 10.92,
+   "end": 11.16
+  },
+  {
+   "word": "deepest",
+   "start": 11.16,
+   "end": 11.48
+  },
+  {
+   "word": "lake",
+   "start": 11.48,
+   "end": 11.82
+  },
+  {
+   "word": "on",
+   "start": 11.82,
+   "end": 12.02
+  },
+  {
+   "word": "Earth.",
+   "start": 12.02,
+   "end": 12.22
+  },
+  {
+   "word": "636",
+   "start": 13.4,
+   "end": 14.08
+  },
+  {
+   "word": "kilometers",
+   "start": 14.08,
+   "end": 14.76
+  },
+  {
+   "word": "long,",
+   "start": 14.76,
+   "end": 15.22
+  },
+  {
+   "word": "a",
+   "start": 15.8,
+   "end": 15.88
+  },
+  {
+   "word": "fifth",
+   "start": 15.88,
+   "end": 16.16
+  },
+  {
+   "word": "of",
+   "start": 16.16,
+   "end": 16.5
+  },
+  {
+   "word": "the",
+   "start": 16.5,
+   "end": 16.6
+  },
+  {
+   "word": "planet's",
+   "start": 16.6,
+   "end": 17.06
+  },
+  {
+   "word": "freshwater.",
+   "start": 17.06,
+   "end": 17.42
+  },
+  {
+   "word": "More",
+   "start": 18.36,
+   "end": 18.58
+  },
+  {
+   "word": "than",
+   "start": 18.58,
+   "end": 18.76
+  },
+  {
+   "word": "all",
+   "start": 18.76,
+   "end": 19.04
+  },
+  {
+   "word": "five",
+   "start": 19.04,
+   "end": 19.6
+  },
+  {
+   "word": "Great",
+   "start": 19.6,
+   "end": 19.84
+  },
+  {
+   "word": "Lakes",
+   "start": 19.84,
+   "end": 20.06
+  },
+  {
+   "word": "combined.",
+   "start": 20.06,
+   "end": 20.34
+  },
+  {
+   "word": "25",
+   "start": 21.32,
+   "end": 21.7
+  },
+  {
+   "word": "million",
+   "start": 21.7,
+   "end": 22.26
+  },
+  {
+   "word": "years",
+   "start": 22.26,
+   "end": 22.72
+  },
+  {
+   "word": "ago,",
+   "start": 22.72,
+   "end": 23.02
+  },
+  {
+   "word": "the",
+   "start": 23.24,
+   "end": 23.4
+  },
+  {
+   "word": "Earth's",
+   "start": 23.4,
+   "end": 23.74
+  },
+  {
+   "word": "crust",
+   "start": 23.74,
+   "end": 23.98
+  },
+  {
+   "word": "cracked",
+   "start": 23.98,
+   "end": 24.44
+  },
+  {
+   "word": "open,",
+   "start": 24.44,
+   "end": 24.88
+  },
+  {
+   "word": "and",
+   "start": 25.18,
+   "end": 25.4
+  },
+  {
+   "word": "it",
+   "start": 25.4,
+   "end": 25.52
+  },
+  {
+   "word": "is",
+   "start": 25.52,
+   "end": 25.6
+  },
+  {
+   "word": "still",
+   "start": 25.6,
+   "end": 25.94
+  },
+  {
+   "word": "widening.",
+   "start": 25.94,
+   "end": 26.38
+  },
+  {
+   "word": "Dive",
+   "start": 26.98,
+   "end": 27.54
+  },
+  {
+   "word": "100",
+   "start": 27.54,
+   "end": 28.0
+  },
+  {
+   "word": "meters,",
+   "start": 28.0,
+   "end": 28.44
+  },
+  {
+   "word": "the",
+   "start": 28.96,
+   "end": 29.16
+  },
+  {
+   "word": "light",
+   "start": 29.16,
+   "end": 29.34
+  },
+  {
+   "word": "fades,",
+   "start": 29.34,
+   "end": 29.6
+  },
+  {
+   "word": "but",
+   "start": 30.2,
+   "end": 30.4
+  },
+  {
+   "word": "the",
+   "start": 30.4,
+   "end": 30.52
+  },
+  {
+   "word": "water",
+   "start": 30.52,
+   "end": 30.76
+  },
+  {
+   "word": "stays",
+   "start": 30.76,
+   "end": 31.1
+  },
+  {
+   "word": "clear",
+   "start": 31.1,
+   "end": 31.52
+  },
+  {
+   "word": "for",
+   "start": 31.52,
+   "end": 31.8
+  },
+  {
+   "word": "40",
+   "start": 31.8,
+   "end": 32.04
+  },
+  {
+   "word": "meters.",
+   "start": 32.04,
+   "end": 32.44
+  },
+  {
+   "word": "At",
+   "start": 33.26,
+   "end": 33.4
+  },
+  {
+   "word": "400",
+   "start": 33.4,
+   "end": 33.68
+  },
+  {
+   "word": "meters,",
+   "start": 33.68,
+   "end": 34.24
+  },
+  {
+   "word": "a",
+   "start": 34.52,
+   "end": 34.66
+  },
+  {
+   "word": "poppy",
+   "start": 34.66,
+   "end": 34.84
+  },
+  {
+   "word": "seed",
+   "start": 34.84,
+   "end": 35.16
+  },
+  {
+   "word": "-sized",
+   "start": 35.16,
+   "end": 35.44
+  },
+  {
+   "word": "creature",
+   "start": 35.44,
+   "end": 35.76
+  },
+  {
+   "word": "filters",
+   "start": 35.76,
+   "end": 36.3
+  },
+  {
+   "word": "the",
+   "start": 36.3,
+   "end": 36.64
+  },
+  {
+   "word": "water",
+   "start": 36.64,
+   "end": 36.86
+  },
+  {
+   "word": "clean.",
+   "start": 36.86,
+   "end": 37.18
+  },
+  {
+   "word": "At",
+   "start": 37.92,
+   "end": 38.02
+  },
+  {
+   "word": "1",
+   "start": 38.02,
+   "end": 38.18
+  },
+  {
+   "word": ",000",
+   "start": 38.18,
+   "end": 38.56
+  },
+  {
+   "word": "meters,",
+   "start": 38.56,
+   "end": 38.86
+  },
+  {
+   "word": "the",
+   "start": 39.2,
+   "end": 39.36
+  },
+  {
+   "word": "gallam",
+   "start": 39.36,
+   "end": 39.66
+  },
+  {
+   "word": "yaka,",
+   "start": 39.66,
+   "end": 39.96
+  },
+  {
+   "word": "a",
+   "start": 40.42,
+   "end": 40.48
+  },
+  {
+   "word": "fish",
+   "start": 40.48,
+   "end": 40.74
+  },
+  {
+   "word": "so",
+   "start": 40.74,
+   "end": 41.08
+  },
+  {
+   "word": "clear",
+   "start": 41.08,
+   "end": 41.46
+  },
+  {
+   "word": "you",
+   "start": 41.46,
+   "end": 41.74
+  },
+  {
+   "word": "can",
+   "start": 41.74,
+   "end": 41.88
+  },
+  {
+   "word": "almost",
+   "start": 41.88,
+   "end": 42.18
+  },
+  {
+   "word": "see",
+   "start": 42.18,
+   "end": 42.42
+  },
+  {
+   "word": "through",
+   "start": 42.42,
+   "end": 42.66
+  },
+  {
+   "word": "it.",
+   "start": 42.66,
+   "end": 42.86
+  },
+  {
+   "word": "A",
+   "start": 43.32,
+   "end": 43.4
+  },
+  {
+   "word": "third",
+   "start": 43.4,
+   "end": 43.6
+  },
+  {
+   "word": "of",
+   "start": 43.6,
+   "end": 43.84
+  },
+  {
+   "word": "its",
+   "start": 43.84,
+   "end": 43.96
+  },
+  {
+   "word": "body",
+   "start": 43.96,
+   "end": 44.22
+  },
+  {
+   "word": "is",
+   "start": 44.22,
+   "end": 44.58
+  },
+  {
+   "word": "oil.",
+   "start": 44.58,
+   "end": 44.86
+  },
+  {
+   "word": "In",
+   "start": 45.58,
+   "end": 45.72
+  },
+  {
+   "word": "the",
+   "start": 45.72,
+   "end": 45.82
+  },
+  {
+   "word": "sun,",
+   "start": 45.82,
+   "end": 46.08
+  },
+  {
+   "word": "it",
+   "start": 46.42,
+   "end": 46.56
+  },
+  {
+   "word": "melts.",
+   "start": 46.56,
+   "end": 46.72
+  },
+  {
+   "word": "At",
+   "start": 47.72,
+   "end": 47.78
+  },
+  {
+   "word": "the",
+   "start": 47.78,
+   "end": 47.88
+  },
+  {
+   "word": "bottom,",
+   "start": 47.88,
+   "end": 48.16
+  },
+  {
+   "word": "oxygen",
+   "start": 49.04,
+   "end": 49.04
+  },
+  {
+   "word": "all",
+   "start": 49.04,
+   "end": 49.48
+  },
+  {
+   "word": "the",
+   "start": 49.48,
+   "end": 49.64
+  },
+  {
+   "word": "way",
+   "start": 49.64,
+   "end": 49.78
+  },
+  {
+   "word": "down,",
+   "start": 49.78,
+   "end": 50.14
+  },
+  {
+   "word": "where",
+   "start": 50.54,
+   "end": 50.68
+  },
+  {
+   "word": "other",
+   "start": 50.68,
+   "end": 51.0
+  },
+  {
+   "word": "deep",
+   "start": 51.0,
+   "end": 51.22
+  },
+  {
+   "word": "lakes",
+   "start": 51.22,
+   "end": 51.52
+  },
+  {
+   "word": "go",
+   "start": 51.52,
+   "end": 51.82
+  },
+  {
+   "word": "dead.",
+   "start": 51.82,
+   "end": 52.08
+  },
+  {
+   "word": "25",
+   "start": 52.68,
+   "end": 53.26
+  },
+  {
+   "word": "million",
+   "start": 53.26,
+   "end": 53.84
+  },
+  {
+   "word": "years",
+   "start": 53.84,
+   "end": 54.48
+  },
+  {
+   "word": "built",
+   "start": 54.48,
+   "end": 54.76
+  },
+  {
+   "word": "a",
+   "start": 54.76,
+   "end": 54.92
+  },
+  {
+   "word": "world",
+   "start": 54.92,
+   "end": 55.12
+  },
+  {
+   "word": "found",
+   "start": 55.12,
+   "end": 55.5
+  },
+  {
+   "word": "nowhere",
+   "start": 55.5,
+   "end": 56.0
+  },
+  {
+   "word": "else.",
+   "start": 56.0,
+   "end": 56.4
+  },
+  {
+   "word": "The",
+   "start": 57.0,
+   "end": 57.06
+  },
+  {
+   "word": "deepest",
+   "start": 57.06,
+   "end": 57.3
+  },
+  {
+   "word": "lake",
+   "start": 57.3,
+   "end": 57.76
+  },
+  {
+   "word": "on",
+   "start": 57.76,
+   "end": 58.02
+  },
+  {
+   "word": "Earth.",
+   "start": 58.02,
+   "end": 58.3
+  },
+  {
+   "word": "We",
+   "start": 59.1,
+   "end": 59.24
+  },
+  {
+   "word": "have",
+   "start": 59.24,
+   "end": 59.36
+  },
+  {
+   "word": "barely",
+   "start": 59.36,
+   "end": 59.66
+  },
+  {
+   "word": "looked",
+   "start": 59.66,
+   "end": 60.12
+  },
+  {
+   "word": "at",
+   "start": 60.12,
+   "end": 60.26
+  },
+  {
+   "word": "its",
+   "start": 60.26,
+   "end": 60.38
+  },
+  {
+   "word": "bottom.",
+   "start": 60.38,
+   "end": 60.62
+  },
+  {
+   "word": "What",
+   "start": 61.26,
+   "end": 61.7
+  },
+  {
+   "word": "else",
+   "start": 61.7,
+   "end": 61.88
+  },
+  {
+   "word": "is",
+   "start": 61.88,
+   "end": 62.08
+  },
+  {
+   "word": "down",
+   "start": 62.08,
+   "end": 62.3
+  },
+  {
+   "word": "there?",
+   "start": 62.3,
+   "end": 62.62
+  }
+ ],
+ "alignedWords": [
+  {
+   "word": "1,642",
+   "start": 0.0,
+   "end": 1.88
+  },
+  {
+   "word": "metres",
+   "start": 1.88,
+   "end": 2.44
+  },
+  {
+   "word": "below",
+   "start": 2.44,
+   "end": 2.96
+  },
+  {
+   "word": "Siberia,",
+   "start": 2.96,
+   "end": 3.5
+  },
+  {
+   "word": "seals",
+   "start": 3.5,
+   "end": 4.34
+  },
+  {
+   "word": "swim",
+   "start": 4.34,
+   "end": 4.9
+  },
+  {
+   "word": "in",
+   "start": 4.9,
+   "end": 5.08
+  },
+  {
+   "word": "a",
+   "start": 5.08,
+   "end": 5.14
+  },
+  {
+   "word": "lake",
+   "start": 5.14,
+   "end": 5.36
+  },
+  {
+   "word": "1,600",
+   "start": 5.36,
+   "end": 6.8
+  },
+  {
+   "word": "kilometres",
+   "start": 6.8,
+   "end": 7.04
+  },
+  {
+   "word": "from",
+   "start": 7.04,
+   "end": 7.66
+  },
+  {
+   "word": "the",
+   "start": 7.66,
+   "end": 7.8
+  },
+  {
+   "word": "nearest",
+   "start": 7.8,
+   "end": 8.04
+  },
+  {
+   "word": "ocean.",
+   "start": 8.04,
+   "end": 8.54
+  },
+  {
+   "word": "This",
+   "start": 9.38,
+   "end": 9.52
+  },
+  {
+   "word": "is",
+   "start": 9.52,
+   "end": 9.86
+  },
+  {
+   "word": "Lake",
+   "start": 9.86,
+   "end": 10.12
+  },
+  {
+   "word": "Baikal,",
+   "start": 10.12,
+   "end": 10.66
+  },
+  {
+   "word": "the",
+   "start": 10.92,
+   "end": 11.16
+  },
+  {
+   "word": "deepest",
+   "start": 11.16,
+   "end": 11.48
+  },
+  {
+   "word": "lake",
+   "start": 11.48,
+   "end": 11.82
+  },
+  {
+   "word": "on",
+   "start": 11.82,
+   "end": 12.02
+  },
+  {
+   "word": "Earth.",
+   "start": 12.02,
+   "end": 12.22
+  },
+  {
+   "word": "Six",
+   "start": 13.4,
+   "end": 13.489
+  },
+  {
+   "word": "hundred",
+   "start": 13.489,
+   "end": 13.696
+  },
+  {
+   "word": "and",
+   "start": 13.696,
+   "end": 13.784
+  },
+  {
+   "word": "thirty-six",
+   "start": 13.784,
+   "end": 14.08
+  },
+  {
+   "word": "kilometres",
+   "start": 14.08,
+   "end": 14.76
+  },
+  {
+   "word": "long",
+   "start": 14.76,
+   "end": 15.22
+  },
+  {
+   "word": "a",
+   "start": 15.8,
+   "end": 15.88
+  },
+  {
+   "word": "fifth",
+   "start": 15.88,
+   "end": 16.16
+  },
+  {
+   "word": "of",
+   "start": 16.16,
+   "end": 16.5
+  },
+  {
+   "word": "the",
+   "start": 16.5,
+   "end": 16.6
+  },
+  {
+   "word": "planet's",
+   "start": 16.6,
+   "end": 17.06
+  },
+  {
+   "word": "fresh",
+   "start": 17.06,
+   "end": 17.224
+  },
+  {
+   "word": "water.",
+   "start": 17.224,
+   "end": 17.42
+  },
+  {
+   "word": "More",
+   "start": 18.36,
+   "end": 18.58
+  },
+  {
+   "word": "than",
+   "start": 18.58,
+   "end": 18.76
+  },
+  {
+   "word": "all",
+   "start": 18.76,
+   "end": 19.04
+  },
+  {
+   "word": "five",
+   "start": 19.04,
+   "end": 19.6
+  },
+  {
+   "word": "Great",
+   "start": 19.6,
+   "end": 19.84
+  },
+  {
+   "word": "Lakes",
+   "start": 19.84,
+   "end": 20.06
+  },
+  {
+   "word": "combined.",
+   "start": 20.06,
+   "end": 20.34
+  },
+  {
+   "word": "Twenty-five",
+   "start": 21.32,
+   "end": 21.7
+  },
+  {
+   "word": "million",
+   "start": 21.7,
+   "end": 22.26
+  },
+  {
+   "word": "years",
+   "start": 22.26,
+   "end": 22.72
+  },
+  {
+   "word": "ago,",
+   "start": 22.72,
+   "end": 23.02
+  },
+  {
+   "word": "the",
+   "start": 23.24,
+   "end": 23.4
+  },
+  {
+   "word": "Earth's",
+   "start": 23.4,
+   "end": 23.74
+  },
+  {
+   "word": "crust",
+   "start": 23.74,
+   "end": 23.98
+  },
+  {
+   "word": "cracked",
+   "start": 23.98,
+   "end": 24.44
+  },
+  {
+   "word": "open",
+   "start": 24.44,
+   "end": 24.88
+  },
+  {
+   "word": "and",
+   "start": 25.18,
+   "end": 25.4
+  },
+  {
+   "word": "it",
+   "start": 25.4,
+   "end": 25.52
+  },
+  {
+   "word": "is",
+   "start": 25.52,
+   "end": 25.6
+  },
+  {
+   "word": "still",
+   "start": 25.6,
+   "end": 25.94
+  },
+  {
+   "word": "widening.",
+   "start": 25.94,
+   "end": 26.38
+  },
+  {
+   "word": "Dive",
+   "start": 26.98,
+   "end": 27.54
+  },
+  {
+   "word": "a",
+   "start": 27.54,
+   "end": 27.598
+  },
+  {
+   "word": "hundred",
+   "start": 27.598,
+   "end": 28.0
+  },
+  {
+   "word": "metres:",
+   "start": 28.0,
+   "end": 28.44
+  },
+  {
+   "word": "the",
+   "start": 28.96,
+   "end": 29.16
+  },
+  {
+   "word": "light",
+   "start": 29.16,
+   "end": 29.34
+  },
+  {
+   "word": "fades,",
+   "start": 29.34,
+   "end": 29.6
+  },
+  {
+   "word": "but",
+   "start": 30.2,
+   "end": 30.4
+  },
+  {
+   "word": "the",
+   "start": 30.4,
+   "end": 30.52
+  },
+  {
+   "word": "water",
+   "start": 30.52,
+   "end": 30.76
+  },
+  {
+   "word": "stays",
+   "start": 30.76,
+   "end": 31.1
+  },
+  {
+   "word": "clear",
+   "start": 31.1,
+   "end": 31.52
+  },
+  {
+   "word": "for",
+   "start": 31.52,
+   "end": 31.8
+  },
+  {
+   "word": "forty",
+   "start": 31.8,
+   "end": 32.04
+  },
+  {
+   "word": "metres.",
+   "start": 32.04,
+   "end": 32.44
+  },
+  {
+   "word": "At",
+   "start": 33.26,
+   "end": 33.4
+  },
+  {
+   "word": "four",
+   "start": 33.4,
+   "end": 33.502
+  },
+  {
+   "word": "hundred",
+   "start": 33.502,
+   "end": 33.68
+  },
+  {
+   "word": "metres,",
+   "start": 33.68,
+   "end": 34.24
+  },
+  {
+   "word": "a",
+   "start": 34.52,
+   "end": 34.66
+  },
+  {
+   "word": "poppy-seed-sized",
+   "start": 34.66,
+   "end": 35.44
+  },
+  {
+   "word": "creature",
+   "start": 35.44,
+   "end": 35.76
+  },
+  {
+   "word": "filters",
+   "start": 35.76,
+   "end": 36.3
+  },
+  {
+   "word": "the",
+   "start": 36.3,
+   "end": 36.64
+  },
+  {
+   "word": "water",
+   "start": 36.64,
+   "end": 36.86
+  },
+  {
+   "word": "clean.",
+   "start": 36.86,
+   "end": 37.18
+  },
+  {
+   "word": "At",
+   "start": 37.92,
+   "end": 38.02
+  },
+  {
+   "word": "a",
+   "start": 38.02,
+   "end": 38.08
+  },
+  {
+   "word": "thousand",
+   "start": 38.08,
+   "end": 38.56
+  },
+  {
+   "word": "metres,",
+   "start": 38.56,
+   "end": 38.86
+  },
+  {
+   "word": "the",
+   "start": 39.2,
+   "end": 39.36
+  },
+  {
+   "word": "golomyanka",
+   "start": 39.36,
+   "end": 39.96
+  },
+  {
+   "word": "a",
+   "start": 40.42,
+   "end": 40.48
+  },
+  {
+   "word": "fish",
+   "start": 40.48,
+   "end": 40.74
+  },
+  {
+   "word": "so",
+   "start": 40.74,
+   "end": 41.08
+  },
+  {
+   "word": "clear",
+   "start": 41.08,
+   "end": 41.46
+  },
+  {
+   "word": "you",
+   "start": 41.46,
+   "end": 41.74
+  },
+  {
+   "word": "can",
+   "start": 41.74,
+   "end": 41.88
+  },
+  {
+   "word": "almost",
+   "start": 41.88,
+   "end": 42.18
+  },
+  {
+   "word": "see",
+   "start": 42.18,
+   "end": 42.42
+  },
+  {
+   "word": "through",
+   "start": 42.42,
+   "end": 42.66
+  },
+  {
+   "word": "it.",
+   "start": 42.66,
+   "end": 42.86
+  },
+  {
+   "word": "A",
+   "start": 43.32,
+   "end": 43.4
+  },
+  {
+   "word": "third",
+   "start": 43.4,
+   "end": 43.6
+  },
+  {
+   "word": "of",
+   "start": 43.6,
+   "end": 43.84
+  },
+  {
+   "word": "its",
+   "start": 43.84,
+   "end": 43.96
+  },
+  {
+   "word": "body",
+   "start": 43.96,
+   "end": 44.22
+  },
+  {
+   "word": "is",
+   "start": 44.22,
+   "end": 44.58
+  },
+  {
+   "word": "oil",
+   "start": 44.58,
+   "end": 44.86
+  },
+  {
+   "word": "in",
+   "start": 45.58,
+   "end": 45.72
+  },
+  {
+   "word": "the",
+   "start": 45.72,
+   "end": 45.82
+  },
+  {
+   "word": "sun,",
+   "start": 45.82,
+   "end": 46.08
+  },
+  {
+   "word": "it",
+   "start": 46.42,
+   "end": 46.56
+  },
+  {
+   "word": "melts.",
+   "start": 46.56,
+   "end": 46.72
+  },
+  {
+   "word": "At",
+   "start": 47.72,
+   "end": 47.78
+  },
+  {
+   "word": "the",
+   "start": 47.78,
+   "end": 47.88
+  },
+  {
+   "word": "bottom",
+   "start": 47.88,
+   "end": 48.16
+  },
+  {
+   "word": "oxygen,",
+   "start": 48.16,
+   "end": 48.46
+  },
+  {
+   "word": "all",
+   "start": 49.04,
+   "end": 49.48
+  },
+  {
+   "word": "the",
+   "start": 49.48,
+   "end": 49.64
+  },
+  {
+   "word": "way",
+   "start": 49.64,
+   "end": 49.78
+  },
+  {
+   "word": "down,",
+   "start": 49.78,
+   "end": 50.14
+  },
+  {
+   "word": "where",
+   "start": 50.54,
+   "end": 50.68
+  },
+  {
+   "word": "other",
+   "start": 50.68,
+   "end": 51.0
+  },
+  {
+   "word": "deep",
+   "start": 51.0,
+   "end": 51.22
+  },
+  {
+   "word": "lakes",
+   "start": 51.22,
+   "end": 51.52
+  },
+  {
+   "word": "go",
+   "start": 51.52,
+   "end": 51.82
+  },
+  {
+   "word": "dead.",
+   "start": 51.82,
+   "end": 52.08
+  },
+  {
+   "word": "Twenty-five",
+   "start": 52.68,
+   "end": 53.26
+  },
+  {
+   "word": "million",
+   "start": 53.26,
+   "end": 53.84
+  },
+  {
+   "word": "years",
+   "start": 53.84,
+   "end": 54.48
+  },
+  {
+   "word": "built",
+   "start": 54.48,
+   "end": 54.76
+  },
+  {
+   "word": "a",
+   "start": 54.76,
+   "end": 54.92
+  },
+  {
+   "word": "world",
+   "start": 54.92,
+   "end": 55.12
+  },
+  {
+   "word": "found",
+   "start": 55.12,
+   "end": 55.5
+  },
+  {
+   "word": "nowhere",
+   "start": 55.5,
+   "end": 56.0
+  },
+  {
+   "word": "else.",
+   "start": 56.0,
+   "end": 56.4
+  },
+  {
+   "word": "The",
+   "start": 57.0,
+   "end": 57.06
+  },
+  {
+   "word": "deepest",
+   "start": 57.06,
+   "end": 57.3
+  },
+  {
+   "word": "lake",
+   "start": 57.3,
+   "end": 57.76
+  },
+  {
+   "word": "on",
+   "start": 57.76,
+   "end": 58.02
+  },
+  {
+   "word": "Earth.",
+   "start": 58.02,
+   "end": 58.3
+  },
+  {
+   "word": "We",
+   "start": 59.1,
+   "end": 59.24
+  },
+  {
+   "word": "have",
+   "start": 59.24,
+   "end": 59.36
+  },
+  {
+   "word": "barely",
+   "start": 59.36,
+   "end": 59.66
+  },
+  {
+   "word": "looked",
+   "start": 59.66,
+   "end": 60.12
+  },
+  {
+   "word": "at",
+   "start": 60.12,
+   "end": 60.26
+  },
+  {
+   "word": "its",
+   "start": 60.26,
+   "end": 60.38
+  },
+  {
+   "word": "bottom",
+   "start": 60.38,
+   "end": 60.62
+  },
+  {
+   "word": "what",
+   "start": 61.26,
+   "end": 61.7
+  },
+  {
+   "word": "else",
+   "start": 61.7,
+   "end": 61.88
+  },
+  {
+   "word": "is",
+   "start": 61.88,
+   "end": 62.08
+  },
+  {
+   "word": "down",
+   "start": 62.08,
+   "end": 62.3
+  },
+  {
+   "word": "there?",
+   "start": 62.3,
+   "end": 62.62
+  }
+ ],
+ "chunks": [
+  {
+   "text": "1,642 metres below",
+   "sentence": 1,
+   "startMs": 0,
+   "endMs": 2960
+  },
+  {
+   "text": "Siberia, seals swim",
+   "sentence": 1,
+   "startMs": 2960,
+   "endMs": 4900
+  },
+  {
+   "text": "in a lake",
+   "sentence": 1,
+   "startMs": 4900,
+   "endMs": 5360
+  },
+  {
+   "text": "1,600 kilometres",
+   "sentence": 1,
+   "startMs": 5360,
+   "endMs": 7040
+  },
+  {
+   "text": "from the nearest ocean.",
+   "sentence": 1,
+   "startMs": 7040,
+   "endMs": 8540
+  },
+  {
+   "text": "This is Lake",
+   "sentence": 2,
+   "startMs": 9380,
+   "endMs": 10120
+  },
+  {
+   "text": "Baikal, the deepest",
+   "sentence": 2,
+   "startMs": 10120,
+   "endMs": 11480
+  },
+  {
+   "text": "lake on Earth.",
+   "sentence": 2,
+   "startMs": 11480,
+   "endMs": 12220
+  },
+  {
+   "text": "Six hundred",
+   "sentence": 3,
+   "startMs": 13010,
+   "endMs": 13696
+  },
+  {
+   "text": "and thirty-six kilometres long",
+   "sentence": 3,
+   "startMs": 13696,
+   "endMs": 15220
+  },
+  {
+   "text": "a fifth",
+   "sentence": 3,
+   "startMs": 15800,
+   "endMs": 16160
+  },
+  {
+   "text": "of the planet's fresh water.",
+   "sentence": 3,
+   "startMs": 16160,
+   "endMs": 17420
+  },
+  {
+   "text": "More than all",
+   "sentence": 4,
+   "startMs": 18360,
+   "endMs": 19040
+  },
+  {
+   "text": "five Great Lakes combined.",
+   "sentence": 4,
+   "startMs": 19040,
+   "endMs": 20340
+  },
+  {
+   "text": "Twenty-five million years",
+   "sentence": 5,
+   "startMs": 21320,
+   "endMs": 22720
+  },
+  {
+   "text": "ago, the Earth's",
+   "sentence": 5,
+   "startMs": 22720,
+   "endMs": 23740
+  },
+  {
+   "text": "crust cracked open",
+   "sentence": 5,
+   "startMs": 23740,
+   "endMs": 24880
+  },
+  {
+   "text": "and it",
+   "sentence": 5,
+   "startMs": 25180,
+   "endMs": 25520
+  },
+  {
+   "text": "is still widening.",
+   "sentence": 5,
+   "startMs": 25520,
+   "endMs": 26380
+  },
+  {
+   "text": "Dive a hundred",
+   "sentence": 6,
+   "startMs": 27350,
+   "endMs": 28000
+  },
+  {
+   "text": "metres: the light",
+   "sentence": 6,
+   "startMs": 28000,
+   "endMs": 29340
+  },
+  {
+   "text": "fades, but",
+   "sentence": 6,
+   "startMs": 29340,
+   "endMs": 30400
+  },
+  {
+   "text": "the water stays clear",
+   "sentence": 6,
+   "startMs": 30400,
+   "endMs": 31520
+  },
+  {
+   "text": "for forty metres.",
+   "sentence": 6,
+   "startMs": 31520,
+   "endMs": 32440
+  },
+  {
+   "text": "At four hundred",
+   "sentence": 7,
+   "startMs": 33260,
+   "endMs": 33680
+  },
+  {
+   "text": "metres, a poppy-seed-sized",
+   "sentence": 7,
+   "startMs": 33680,
+   "endMs": 35440
+  },
+  {
+   "text": "creature filters",
+   "sentence": 7,
+   "startMs": 35440,
+   "endMs": 36300
+  },
+  {
+   "text": "the water clean.",
+   "sentence": 7,
+   "startMs": 36300,
+   "endMs": 37180
+  },
+  {
+   "text": "At a thousand",
+   "sentence": 8,
+   "startMs": 37920,
+   "endMs": 38560
+  },
+  {
+   "text": "metres, the golomyanka",
+   "sentence": 8,
+   "startMs": 38560,
+   "endMs": 39960
+  },
+  {
+   "text": "a fish so",
+   "sentence": 8,
+   "startMs": 40420,
+   "endMs": 41080
+  },
+  {
+   "text": "clear you can",
+   "sentence": 8,
+   "startMs": 41080,
+   "endMs": 41880
+  },
+  {
+   "text": "almost see through it.",
+   "sentence": 8,
+   "startMs": 41880,
+   "endMs": 42860
+  },
+  {
+   "text": "A third",
+   "sentence": 9,
+   "startMs": 43320,
+   "endMs": 43600
+  },
+  {
+   "text": "of its body",
+   "sentence": 9,
+   "startMs": 43600,
+   "endMs": 44220
+  },
+  {
+   "text": "is oil",
+   "sentence": 9,
+   "startMs": 44220,
+   "endMs": 44860
+  },
+  {
+   "text": "in the sun, it melts.",
+   "sentence": 9,
+   "startMs": 45580,
+   "endMs": 46720
+  },
+  {
+   "text": "At the bottom",
+   "sentence": 10,
+   "startMs": 47720,
+   "endMs": 48160
+  },
+  {
+   "text": "oxygen, all",
+   "sentence": 10,
+   "startMs": 48160,
+   "endMs": 49480
+  },
+  {
+   "text": "the way down,",
+   "sentence": 10,
+   "startMs": 49480,
+   "endMs": 50140
+  },
+  {
+   "text": "where other deep",
+   "sentence": 10,
+   "startMs": 50540,
+   "endMs": 51220
+  },
+  {
+   "text": "lakes go dead.",
+   "sentence": 10,
+   "startMs": 51220,
+   "endMs": 52080
+  },
+  {
+   "text": "Twenty-five million years",
+   "sentence": 11,
+   "startMs": 52910,
+   "endMs": 54480
+  },
+  {
+   "text": "built a world",
+   "sentence": 11,
+   "startMs": 54480,
+   "endMs": 55120
+  },
+  {
+   "text": "found nowhere else.",
+   "sentence": 11,
+   "startMs": 55120,
+   "endMs": 56400
+  },
+  {
+   "text": "The deepest lake",
+   "sentence": 12,
+   "startMs": 57000,
+   "endMs": 57760
+  },
+  {
+   "text": "on Earth.",
+   "sentence": 12,
+   "startMs": 57760,
+   "endMs": 58300
+  },
+  {
+   "text": "We have barely",
+   "sentence": 12,
+   "startMs": 59100,
+   "endMs": 59660
+  },
+  {
+   "text": "looked at its bottom.",
+   "sentence": 12,
+   "startMs": 59660,
+   "endMs": 60620
+  },
+  {
+   "text": "what else is",
+   "sentence": 12,
+   "startMs": 61260,
+   "endMs": 62080
+  },
+  {
+   "text": "down there?",
+   "sentence": 12,
+   "startMs": 62080,
+   "endMs": 62620
+  }
+ ],
+ "sentenceBounds": [
+  [
+   0.0,
+   8.54
+  ],
+  [
+   9.38,
+   12.22
+  ],
+  [
+   13.01,
+   17.42
+  ],
+  [
+   18.36,
+   20.34
+  ],
+  [
+   21.32,
+   26.38
+  ],
+  [
+   27.35,
+   32.44
+  ],
+  [
+   33.26,
+   37.18
+  ],
+  [
+   37.92,
+   42.86
+  ],
+  [
+   43.32,
+   46.72
+  ],
+  [
+   47.72,
+   52.08
+  ],
+  [
+   52.91,
+   56.4
+  ],
+  [
+   57.0,
+   62.62
+  ]
+ ]
+}

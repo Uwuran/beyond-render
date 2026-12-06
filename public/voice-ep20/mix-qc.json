@@ -1,0 +1,72 @@
+{
+ "boom@1642": {
+  "at": 0.0,
+  "diff25_db": 56.0,
+  "diff60_db": 56.3,
+  "diff_fixed_db": 52.6,
+  "pass": true
+ },
+ "splash@seals": {
+  "at": 3.5,
+  "diff25_db": 8.7,
+  "diff60_db": 7.4,
+  "diff_fixed_db": 4.2,
+  "pass": true
+ },
+ "chime@Great": {
+  "at": 19.6,
+  "diff25_db": 0.0,
+  "diff60_db": 0.0,
+  "diff_fixed_db": 9.4,
+  "pass": true
+ },
+ "boom@cracked": {
+  "at": 23.98,
+  "diff25_db": 13.3,
+  "diff60_db": 13.0,
+  "diff_fixed_db": 13.2,
+  "pass": true
+ },
+ "chime@forty": {
+  "at": 31.8,
+  "diff25_db": 0.0,
+  "diff60_db": 0.0,
+  "diff_fixed_db": 15.6,
+  "pass": true
+ },
+ "chime@filters": {
+  "at": 35.76,
+  "diff25_db": -0.0,
+  "diff60_db": 0.0,
+  "diff_fixed_db": 6.9,
+  "pass": true
+ },
+ "boom@melts": {
+  "at": 46.56,
+  "diff25_db": 9.4,
+  "diff60_db": 9.1,
+  "diff_fixed_db": 10.0,
+  "pass": true
+ },
+ "riser@oxygen": {
+  "at": 48.16,
+  "diff25_db": 7.1,
+  "diff60_db": 7.3,
+  "diff_fixed_db": 8.3,
+  "pass": true
+ },
+ "bell@there": {
+  "at": 62.3,
+  "diff25_db": 2.4,
+  "diff60_db": 2.3,
+  "diff_fixed_db": 5.7,
+  "pass": true
+ },
+ "_mix": {
+  "lufs": -20.1,
+  "tp": -1.5,
+  "gain_db": 2.52
+ },
+ "_frames": 1906,
+ "_dur": 63.533
+}

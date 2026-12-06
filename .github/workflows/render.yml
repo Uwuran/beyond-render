@@ -95,6 +95,7 @@ jobs:
           npx remotion render src/index.js "${{ inputs.composition }}" \
             "out/chunk-${{ matrix.chunk.index }}.ts" \
             --codec=h264-ts \
+            --gl=swangle \
             --crf="${{ inputs.crf }}" \
             --frames="${{ matrix.chunk.start }}-${{ matrix.chunk.end }}"
 
