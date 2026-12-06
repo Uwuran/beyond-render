@@ -6,6 +6,8 @@ import {Iceberg, ICEBERG_FRAMES} from './Iceberg';
 import {Antikythera, EP16_FRAMES} from './Antikythera';
 import {Nazca, EP17_FRAMES} from './Nazca';
 import {Dance, EP18_FRAMES} from './Dance';
+import {Baikal, EP20_FRAMES} from './Baikal';
+import {LochNess, EP19_FRAMES} from './LochNess';
 
 export const Root = () => {
   return (
@@ -54,6 +56,22 @@ export const Root = () => {
       id="Ep18Dance"
       component={Dance}
       durationInFrames={EP18_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Ep20Baikal"
+      component={Baikal}
+      durationInFrames={EP20_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Ep19LochNess"
+      component={LochNess}
+      durationInFrames={EP19_FRAMES}
       fps={30}
       width={1080}
       height={1920}

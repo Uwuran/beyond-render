@@ -1,0 +1,1717 @@
+{
+ "totalSec": 58.189,
+ "transcript": "For 1,500 years, two creatures have fought over one lake and science just picked a winner. In 2019, Professor Neil Gemmel took 250 bottles of lake water. One DNA test would settle the duel. Every animal leaves DNA in the water. Catch it, read it, and the lake tells you who lives there. Team Monster strikes first. In 1934, a photograph caught a long neck on camera. But in 1994, the truth surfaced, a toy submarine, 60 centimeters long. Point lost, the monster's best evidence was a bath toy. Team Eel answers back. Eel DNA turned up at nearly every sampling site. No reptile, no shark, no catfish, no sturgeon. Only one suspect left standing, the Eel. DNA can't prove the size or prove nothing is there. But the monster's best evidence is gone.",
+ "words": [
+  {
+   "word": "For",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "word": "1",
+   "start": 0.26,
+   "end": 0.5
+  },
+  {
+   "word": ",500",
+   "start": 0.5,
+   "end": 0.9
+  },
+  {
+   "word": "years,",
+   "start": 0.9,
+   "end": 1.74
+  },
+  {
+   "word": "two",
+   "start": 2.12,
+   "end": 2.22
+  },
+  {
+   "word": "creatures",
+   "start": 2.22,
+   "end": 2.7
+  },
+  {
+   "word": "have",
+   "start": 2.7,
+   "end": 2.96
+  },
+  {
+   "word": "fought",
+   "start": 2.96,
+   "end": 3.22
+  },
+  {
+   "word": "over",
+   "start": 3.22,
+   "end": 3.56
+  },
+  {
+   "word": "one",
+   "start": 3.56,
+   "end": 3.86
+  },
+  {
+   "word": "lake",
+   "start": 3.86,
+   "end": 4.18
+  },
+  {
+   "word": "and",
+   "start": 4.18,
+   "end": 4.72
+  },
+  {
+   "word": "science",
+   "start": 4.72,
+   "end": 5.02
+  },
+  {
+   "word": "just",
+   "start": 5.02,
+   "end": 5.52
+  },
+  {
+   "word": "picked",
+   "start": 5.52,
+   "end": 5.82
+  },
+  {
+   "word": "a",
+   "start": 5.82,
+   "end": 5.98
+  },
+  {
+   "word": "winner.",
+   "start": 5.98,
+   "end": 6.14
+  },
+  {
+   "word": "In",
+   "start": 7.0,
+   "end": 7.1
+  },
+  {
+   "word": "2019,",
+   "start": 7.1,
+   "end": 7.54
+  },
+  {
+   "word": "Professor",
+   "start": 8.18,
+   "end": 8.46
+  },
+  {
+   "word": "Neil",
+   "start": 8.46,
+   "end": 8.84
+  },
+  {
+   "word": "Gemmel",
+   "start": 8.84,
+   "end": 9.3
+  },
+  {
+   "word": "took",
+   "start": 9.3,
+   "end": 9.54
+  },
+  {
+   "word": "250",
+   "start": 9.54,
+   "end": 9.86
+  },
+  {
+   "word": "bottles",
+   "start": 9.86,
+   "end": 11.0
+  },
+  {
+   "word": "of",
+   "start": 11.0,
+   "end": 11.28
+  },
+  {
+   "word": "lake",
+   "start": 11.28,
+   "end": 11.46
+  },
+  {
+   "word": "water.",
+   "start": 11.46,
+   "end": 11.74
+  },
+  {
+   "word": "One",
+   "start": 12.56,
+   "end": 12.8
+  },
+  {
+   "word": "DNA",
+   "start": 12.8,
+   "end": 13.2
+  },
+  {
+   "word": "test",
+   "start": 13.2,
+   "end": 13.66
+  },
+  {
+   "word": "would",
+   "start": 13.66,
+   "end": 13.92
+  },
+  {
+   "word": "settle",
+   "start": 13.92,
+   "end": 14.2
+  },
+  {
+   "word": "the",
+   "start": 14.2,
+   "end": 14.48
+  },
+  {
+   "word": "duel.",
+   "start": 14.48,
+   "end": 14.66
+  },
+  {
+   "word": "Every",
+   "start": 15.56,
+   "end": 15.66
+  },
+  {
+   "word": "animal",
+   "start": 15.66,
+   "end": 16.16
+  },
+  {
+   "word": "leaves",
+   "start": 16.16,
+   "end": 16.78
+  },
+  {
+   "word": "DNA",
+   "start": 16.78,
+   "end": 17.04
+  },
+  {
+   "word": "in",
+   "start": 17.04,
+   "end": 17.54
+  },
+  {
+   "word": "the",
+   "start": 17.54,
+   "end": 17.64
+  },
+  {
+   "word": "water.",
+   "start": 17.64,
+   "end": 17.88
+  },
+  {
+   "word": "Catch",
+   "start": 18.64,
+   "end": 18.9
+  },
+  {
+   "word": "it,",
+   "start": 18.9,
+   "end": 19.16
+  },
+  {
+   "word": "read",
+   "start": 19.64,
+   "end": 19.8
+  },
+  {
+   "word": "it,",
+   "start": 19.8,
+   "end": 20.08
+  },
+  {
+   "word": "and",
+   "start": 20.44,
+   "end": 20.58
+  },
+  {
+   "word": "the",
+   "start": 20.58,
+   "end": 20.7
+  },
+  {
+   "word": "lake",
+   "start": 20.7,
+   "end": 20.96
+  },
+  {
+   "word": "tells",
+   "start": 20.96,
+   "end": 21.34
+  },
+  {
+   "word": "you",
+   "start": 21.34,
+   "end": 21.6
+  },
+  {
+   "word": "who",
+   "start": 21.6,
+   "end": 21.8
+  },
+  {
+   "word": "lives",
+   "start": 21.8,
+   "end": 22.06
+  },
+  {
+   "word": "there.",
+   "start": 22.06,
+   "end": 22.42
+  },
+  {
+   "word": "Team",
+   "start": 23.24,
+   "end": 23.44
+  },
+  {
+   "word": "Monster",
+   "start": 23.44,
+   "end": 23.66
+  },
+  {
+   "word": "strikes",
+   "start": 23.66,
+   "end": 24.08
+  },
+  {
+   "word": "first.",
+   "start": 24.08,
+   "end": 24.48
+  },
+  {
+   "word": "In",
+   "start": 24.96,
+   "end": 25.08
+  },
+  {
+   "word": "1934,",
+   "start": 25.08,
+   "end": 25.62
+  },
+  {
+   "word": "a",
+   "start": 25.72,
+   "end": 26.2
+  },
+  {
+   "word": "photograph",
+   "start": 26.2,
+   "end": 26.52
+  },
+  {
+   "word": "caught",
+   "start": 26.52,
+   "end": 26.96
+  },
+  {
+   "word": "a",
+   "start": 26.96,
+   "end": 27.06
+  },
+  {
+   "word": "long",
+   "start": 27.06,
+   "end": 27.3
+  },
+  {
+   "word": "neck",
+   "start": 27.3,
+   "end": 27.58
+  },
+  {
+   "word": "on",
+   "start": 27.58,
+   "end": 27.78
+  },
+  {
+   "word": "camera.",
+   "start": 27.78,
+   "end": 28.0
+  },
+  {
+   "word": "But",
+   "start": 28.0,
+   "end": 29.0
+  },
+  {
+   "word": "in",
+   "start": 29.0,
+   "end": 29.1
+  },
+  {
+   "word": "1994,",
+   "start": 29.1,
+   "end": 29.72
+  },
+  {
+   "word": "the",
+   "start": 30.38,
+   "end": 30.56
+  },
+  {
+   "word": "truth",
+   "start": 30.56,
+   "end": 30.8
+  },
+  {
+   "word": "surfaced,",
+   "start": 30.8,
+   "end": 31.38
+  },
+  {
+   "word": "a",
+   "start": 31.86,
+   "end": 31.94
+  },
+  {
+   "word": "toy",
+   "start": 31.94,
+   "end": 32.24
+  },
+  {
+   "word": "submarine,",
+   "start": 32.24,
+   "end": 32.82
+  },
+  {
+   "word": "60",
+   "start": 33.36,
+   "end": 33.68
+  },
+  {
+   "word": "centimeters",
+   "start": 33.68,
+   "end": 34.14
+  },
+  {
+   "word": "long.",
+   "start": 34.14,
+   "end": 34.52
+  },
+  {
+   "word": "Point",
+   "start": 35.3,
+   "end": 35.52
+  },
+  {
+   "word": "lost,",
+   "start": 35.52,
+   "end": 35.8
+  },
+  {
+   "word": "the",
+   "start": 36.38,
+   "end": 36.56
+  },
+  {
+   "word": "monster's",
+   "start": 36.56,
+   "end": 37.06
+  },
+  {
+   "word": "best",
+   "start": 37.06,
+   "end": 37.26
+  },
+  {
+   "word": "evidence",
+   "start": 37.26,
+   "end": 37.62
+  },
+  {
+   "word": "was",
+   "start": 37.62,
+   "end": 38.06
+  },
+  {
+   "word": "a",
+   "start": 38.06,
+   "end": 38.18
+  },
+  {
+   "word": "bath",
+   "start": 38.18,
+   "end": 38.42
+  },
+  {
+   "word": "toy.",
+   "start": 38.42,
+   "end": 38.8
+  },
+  {
+   "word": "Team",
+   "start": 39.56,
+   "end": 39.8
+  },
+  {
+   "word": "Eel",
+   "start": 39.8,
+   "end": 40.28
+  },
+  {
+   "word": "answers",
+   "start": 40.28,
+   "end": 40.64
+  },
+  {
+   "word": "back.",
+   "start": 40.64,
+   "end": 40.88
+  },
+  {
+   "word": "Eel",
+   "start": 41.48,
+   "end": 41.62
+  },
+  {
+   "word": "DNA",
+   "start": 41.62,
+   "end": 41.88
+  },
+  {
+   "word": "turned",
+   "start": 41.88,
+   "end": 42.3
+  },
+  {
+   "word": "up",
+   "start": 42.3,
+   "end": 42.5
+  },
+  {
+   "word": "at",
+   "start": 42.5,
+   "end": 42.68
+  },
+  {
+   "word": "nearly",
+   "start": 42.68,
+   "end": 42.9
+  },
+  {
+   "word": "every",
+   "start": 42.9,
+   "end": 43.36
+  },
+  {
+   "word": "sampling",
+   "start": 43.36,
+   "end": 43.74
+  },
+  {
+   "word": "site.",
+   "start": 43.74,
+   "end": 44.1
+  },
+  {
+   "word": "No",
+   "start": 44.76,
+   "end": 44.92
+  },
+  {
+   "word": "reptile,",
+   "start": 44.92,
+   "end": 45.34
+  },
+  {
+   "word": "no",
+   "start": 45.68,
+   "end": 45.76
+  },
+  {
+   "word": "shark,",
+   "start": 45.76,
+   "end": 45.96
+  },
+  {
+   "word": "no",
+   "start": 46.36,
+   "end": 46.44
+  },
+  {
+   "word": "catfish,",
+   "start": 46.44,
+   "end": 46.82
+  },
+  {
+   "word": "no",
+   "start": 47.22,
+   "end": 47.3
+  },
+  {
+   "word": "sturgeon.",
+   "start": 47.3,
+   "end": 47.64
+  },
+  {
+   "word": "Only",
+   "start": 48.16,
+   "end": 48.5
+  },
+  {
+   "word": "one",
+   "start": 48.5,
+   "end": 48.74
+  },
+  {
+   "word": "suspect",
+   "start": 48.74,
+   "end": 49.12
+  },
+  {
+   "word": "left",
+   "start": 49.12,
+   "end": 49.48
+  },
+  {
+   "word": "standing,",
+   "start": 49.48,
+   "end": 49.8
+  },
+  {
+   "word": "the",
+   "start": 50.4,
+   "end": 50.5
+  },
+  {
+   "word": "Eel.",
+   "start": 50.5,
+   "end": 50.98
+  },
+  {
+   "word": "DNA",
+   "start": 51.56,
+   "end": 51.94
+  },
+  {
+   "word": "can't",
+   "start": 51.94,
+   "end": 52.5
+  },
+  {
+   "word": "prove",
+   "start": 52.5,
+   "end": 52.72
+  },
+  {
+   "word": "the",
+   "start": 52.72,
+   "end": 52.9
+  },
+  {
+   "word": "size",
+   "start": 52.9,
+   "end": 53.24
+  },
+  {
+   "word": "or",
+   "start": 53.24,
+   "end": 53.72
+  },
+  {
+   "word": "prove",
+   "start": 53.72,
+   "end": 54.02
+  },
+  {
+   "word": "nothing",
+   "start": 54.02,
+   "end": 54.34
+  },
+  {
+   "word": "is",
+   "start": 54.34,
+   "end": 54.64
+  },
+  {
+   "word": "there.",
+   "start": 54.64,
+   "end": 54.9
+  },
+  {
+   "word": "But",
+   "start": 54.9,
+   "end": 55.86
+  },
+  {
+   "word": "the",
+   "start": 55.86,
+   "end": 56.12
+  },
+  {
+   "word": "monster's",
+   "start": 56.12,
+   "end": 56.66
+  },
+  {
+   "word": "best",
+   "start": 56.66,
+   "end": 56.82
+  },
+  {
+   "word": "evidence",
+   "start": 56.82,
+   "end": 57.12
+  },
+  {
+   "word": "is",
+   "start": 57.12,
+   "end": 57.52
+  },
+  {
+   "word": "gone.",
+   "start": 57.52,
+   "end": 57.78
+  }
+ ],
+ "alignedWords": [
+  {
+   "word": "For",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "word": "fifteen",
+   "start": 0.26,
+   "end": 0.58
+  },
+  {
+   "word": "hundred",
+   "start": 0.58,
+   "end": 0.9
+  },
+  {
+   "word": "years,",
+   "start": 0.9,
+   "end": 1.74
+  },
+  {
+   "word": "two",
+   "start": 2.12,
+   "end": 2.22
+  },
+  {
+   "word": "creatures",
+   "start": 2.22,
+   "end": 2.7
+  },
+  {
+   "word": "have",
+   "start": 2.7,
+   "end": 2.96
+  },
+  {
+   "word": "fought",
+   "start": 2.96,
+   "end": 3.22
+  },
+  {
+   "word": "over",
+   "start": 3.22,
+   "end": 3.56
+  },
+  {
+   "word": "one",
+   "start": 3.56,
+   "end": 3.86
+  },
+  {
+   "word": "lake",
+   "start": 3.86,
+   "end": 4.18
+  },
+  {
+   "word": "and",
+   "start": 4.18,
+   "end": 4.72
+  },
+  {
+   "word": "science",
+   "start": 4.72,
+   "end": 5.02
+  },
+  {
+   "word": "just",
+   "start": 5.02,
+   "end": 5.52
+  },
+  {
+   "word": "picked",
+   "start": 5.52,
+   "end": 5.82
+  },
+  {
+   "word": "a",
+   "start": 5.82,
+   "end": 5.98
+  },
+  {
+   "word": "winner.",
+   "start": 5.98,
+   "end": 6.14
+  },
+  {
+   "word": "In",
+   "start": 7.0,
+   "end": 7.1
+  },
+  {
+   "word": "2019,",
+   "start": 7.1,
+   "end": 7.54
+  },
+  {
+   "word": "Professor",
+   "start": 8.18,
+   "end": 8.46
+  },
+  {
+   "word": "Neil",
+   "start": 8.46,
+   "end": 8.84
+  },
+  {
+   "word": "Gemmell",
+   "start": 8.84,
+   "end": 9.3
+  },
+  {
+   "word": "took",
+   "start": 9.3,
+   "end": 9.54
+  },
+  {
+   "word": "two",
+   "start": 9.54,
+   "end": 9.593
+  },
+  {
+   "word": "hundred",
+   "start": 9.593,
+   "end": 9.718
+  },
+  {
+   "word": "and",
+   "start": 9.718,
+   "end": 9.771
+  },
+  {
+   "word": "fifty",
+   "start": 9.771,
+   "end": 9.86
+  },
+  {
+   "word": "bottles",
+   "start": 9.86,
+   "end": 11.0
+  },
+  {
+   "word": "of",
+   "start": 11.0,
+   "end": 11.28
+  },
+  {
+   "word": "lake",
+   "start": 11.28,
+   "end": 11.46
+  },
+  {
+   "word": "water.",
+   "start": 11.46,
+   "end": 11.74
+  },
+  {
+   "word": "One",
+   "start": 12.56,
+   "end": 12.8
+  },
+  {
+   "word": "DNA",
+   "start": 12.8,
+   "end": 13.2
+  },
+  {
+   "word": "test",
+   "start": 13.2,
+   "end": 13.66
+  },
+  {
+   "word": "would",
+   "start": 13.66,
+   "end": 13.92
+  },
+  {
+   "word": "settle",
+   "start": 13.92,
+   "end": 14.2
+  },
+  {
+   "word": "the",
+   "start": 14.2,
+   "end": 14.48
+  },
+  {
+   "word": "duel.",
+   "start": 14.48,
+   "end": 14.66
+  },
+  {
+   "word": "Every",
+   "start": 15.56,
+   "end": 15.66
+  },
+  {
+   "word": "animal",
+   "start": 15.66,
+   "end": 16.16
+  },
+  {
+   "word": "leaves",
+   "start": 16.16,
+   "end": 16.78
+  },
+  {
+   "word": "DNA",
+   "start": 16.78,
+   "end": 17.04
+  },
+  {
+   "word": "in",
+   "start": 17.04,
+   "end": 17.54
+  },
+  {
+   "word": "the",
+   "start": 17.54,
+   "end": 17.64
+  },
+  {
+   "word": "water.",
+   "start": 17.64,
+   "end": 17.88
+  },
+  {
+   "word": "Catch",
+   "start": 18.64,
+   "end": 18.9
+  },
+  {
+   "word": "it,",
+   "start": 18.9,
+   "end": 19.16
+  },
+  {
+   "word": "read",
+   "start": 19.64,
+   "end": 19.8
+  },
+  {
+   "word": "it,",
+   "start": 19.8,
+   "end": 20.08
+  },
+  {
+   "word": "and",
+   "start": 20.44,
+   "end": 20.58
+  },
+  {
+   "word": "the",
+   "start": 20.58,
+   "end": 20.7
+  },
+  {
+   "word": "lake",
+   "start": 20.7,
+   "end": 20.96
+  },
+  {
+   "word": "tells",
+   "start": 20.96,
+   "end": 21.34
+  },
+  {
+   "word": "you",
+   "start": 21.34,
+   "end": 21.6
+  },
+  {
+   "word": "who",
+   "start": 21.6,
+   "end": 21.8
+  },
+  {
+   "word": "lives",
+   "start": 21.8,
+   "end": 22.06
+  },
+  {
+   "word": "there.",
+   "start": 22.06,
+   "end": 22.42
+  },
+  {
+   "word": "Team",
+   "start": 23.24,
+   "end": 23.44
+  },
+  {
+   "word": "Monster",
+   "start": 23.44,
+   "end": 23.66
+  },
+  {
+   "word": "strikes",
+   "start": 23.66,
+   "end": 24.08
+  },
+  {
+   "word": "first:",
+   "start": 24.08,
+   "end": 24.48
+  },
+  {
+   "word": "in",
+   "start": 24.96,
+   "end": 25.08
+  },
+  {
+   "word": "1934,",
+   "start": 25.08,
+   "end": 25.62
+  },
+  {
+   "word": "a",
+   "start": 25.72,
+   "end": 26.2
+  },
+  {
+   "word": "photograph",
+   "start": 26.2,
+   "end": 26.52
+  },
+  {
+   "word": "caught",
+   "start": 26.52,
+   "end": 26.96
+  },
+  {
+   "word": "a",
+   "start": 26.96,
+   "end": 27.06
+  },
+  {
+   "word": "long",
+   "start": 27.06,
+   "end": 27.3
+  },
+  {
+   "word": "neck",
+   "start": 27.3,
+   "end": 27.58
+  },
+  {
+   "word": "on",
+   "start": 27.58,
+   "end": 27.78
+  },
+  {
+   "word": "camera.",
+   "start": 27.78,
+   "end": 28.0
+  },
+  {
+   "word": "But",
+   "start": 28.689,
+   "end": 28.989
+  },
+  {
+   "word": "in",
+   "start": 29.0,
+   "end": 29.1
+  },
+  {
+   "word": "1994,",
+   "start": 29.1,
+   "end": 29.72
+  },
+  {
+   "word": "the",
+   "start": 30.38,
+   "end": 30.56
+  },
+  {
+   "word": "truth",
+   "start": 30.56,
+   "end": 30.8
+  },
+  {
+   "word": "surfaced",
+   "start": 30.8,
+   "end": 31.38
+  },
+  {
+   "word": "a",
+   "start": 31.86,
+   "end": 31.94
+  },
+  {
+   "word": "toy",
+   "start": 31.94,
+   "end": 32.24
+  },
+  {
+   "word": "submarine,",
+   "start": 32.24,
+   "end": 32.82
+  },
+  {
+   "word": "sixty",
+   "start": 33.36,
+   "end": 33.68
+  },
+  {
+   "word": "centimetres",
+   "start": 33.68,
+   "end": 34.14
+  },
+  {
+   "word": "long.",
+   "start": 34.14,
+   "end": 34.52
+  },
+  {
+   "word": "Point",
+   "start": 35.3,
+   "end": 35.52
+  },
+  {
+   "word": "lost.",
+   "start": 35.52,
+   "end": 35.8
+  },
+  {
+   "word": "The",
+   "start": 36.38,
+   "end": 36.56
+  },
+  {
+   "word": "monster's",
+   "start": 36.56,
+   "end": 37.06
+  },
+  {
+   "word": "best",
+   "start": 37.06,
+   "end": 37.26
+  },
+  {
+   "word": "evidence",
+   "start": 37.26,
+   "end": 37.62
+  },
+  {
+   "word": "was",
+   "start": 37.62,
+   "end": 38.06
+  },
+  {
+   "word": "a",
+   "start": 38.06,
+   "end": 38.18
+  },
+  {
+   "word": "bath",
+   "start": 38.18,
+   "end": 38.42
+  },
+  {
+   "word": "toy.",
+   "start": 38.42,
+   "end": 38.8
+  },
+  {
+   "word": "Team",
+   "start": 39.56,
+   "end": 39.8
+  },
+  {
+   "word": "Eel",
+   "start": 39.8,
+   "end": 40.28
+  },
+  {
+   "word": "answers",
+   "start": 40.28,
+   "end": 40.64
+  },
+  {
+   "word": "back:",
+   "start": 40.64,
+   "end": 40.88
+  },
+  {
+   "word": "eel",
+   "start": 41.48,
+   "end": 41.62
+  },
+  {
+   "word": "DNA",
+   "start": 41.62,
+   "end": 41.88
+  },
+  {
+   "word": "turned",
+   "start": 41.88,
+   "end": 42.3
+  },
+  {
+   "word": "up",
+   "start": 42.3,
+   "end": 42.5
+  },
+  {
+   "word": "at",
+   "start": 42.5,
+   "end": 42.68
+  },
+  {
+   "word": "nearly",
+   "start": 42.68,
+   "end": 42.9
+  },
+  {
+   "word": "every",
+   "start": 42.9,
+   "end": 43.36
+  },
+  {
+   "word": "sampling",
+   "start": 43.36,
+   "end": 43.74
+  },
+  {
+   "word": "site.",
+   "start": 43.74,
+   "end": 44.1
+  },
+  {
+   "word": "No",
+   "start": 44.76,
+   "end": 44.92
+  },
+  {
+   "word": "reptile.",
+   "start": 44.92,
+   "end": 45.34
+  },
+  {
+   "word": "No",
+   "start": 45.68,
+   "end": 45.76
+  },
+  {
+   "word": "shark.",
+   "start": 45.76,
+   "end": 45.96
+  },
+  {
+   "word": "No",
+   "start": 46.36,
+   "end": 46.44
+  },
+  {
+   "word": "catfish.",
+   "start": 46.44,
+   "end": 46.82
+  },
+  {
+   "word": "No",
+   "start": 47.22,
+   "end": 47.3
+  },
+  {
+   "word": "sturgeon.",
+   "start": 47.3,
+   "end": 47.64
+  },
+  {
+   "word": "Only",
+   "start": 48.16,
+   "end": 48.5
+  },
+  {
+   "word": "one",
+   "start": 48.5,
+   "end": 48.74
+  },
+  {
+   "word": "suspect",
+   "start": 48.74,
+   "end": 49.12
+  },
+  {
+   "word": "left",
+   "start": 49.12,
+   "end": 49.48
+  },
+  {
+   "word": "standing:",
+   "start": 49.48,
+   "end": 49.8
+  },
+  {
+   "word": "the",
+   "start": 50.4,
+   "end": 50.5
+  },
+  {
+   "word": "eel.",
+   "start": 50.5,
+   "end": 50.98
+  },
+  {
+   "word": "DNA",
+   "start": 51.56,
+   "end": 51.94
+  },
+  {
+   "word": "can't",
+   "start": 51.94,
+   "end": 52.5
+  },
+  {
+   "word": "prove",
+   "start": 52.5,
+   "end": 52.72
+  },
+  {
+   "word": "the",
+   "start": 52.72,
+   "end": 52.9
+  },
+  {
+   "word": "size",
+   "start": 52.9,
+   "end": 53.24
+  },
+  {
+   "word": "or",
+   "start": 53.24,
+   "end": 53.72
+  },
+  {
+   "word": "prove",
+   "start": 53.72,
+   "end": 54.02
+  },
+  {
+   "word": "nothing",
+   "start": 54.02,
+   "end": 54.34
+  },
+  {
+   "word": "is",
+   "start": 54.34,
+   "end": 54.64
+  },
+  {
+   "word": "there.",
+   "start": 54.64,
+   "end": 54.9
+  },
+  {
+   "word": "But",
+   "start": 55.469,
+   "end": 55.769
+  },
+  {
+   "word": "the",
+   "start": 55.86,
+   "end": 56.12
+  },
+  {
+   "word": "monster's",
+   "start": 56.12,
+   "end": 56.66
+  },
+  {
+   "word": "best",
+   "start": 56.66,
+   "end": 56.82
+  },
+  {
+   "word": "evidence",
+   "start": 56.82,
+   "end": 57.12
+  },
+  {
+   "word": "is",
+   "start": 57.12,
+   "end": 57.52
+  },
+  {
+   "word": "gone.",
+   "start": 57.52,
+   "end": 57.78
+  }
+ ],
+ "chunks": [
+  {
+   "text": "For fifteen hundred",
+   "sentence": 1,
+   "startMs": 0,
+   "endMs": 900
+  },
+  {
+   "text": "years, two creatures",
+   "sentence": 1,
+   "startMs": 900,
+   "endMs": 2700
+  },
+  {
+   "text": "have fought over",
+   "sentence": 1,
+   "startMs": 2700,
+   "endMs": 3560
+  },
+  {
+   "text": "one lake",
+   "sentence": 1,
+   "startMs": 3560,
+   "endMs": 4180
+  },
+  {
+   "text": "and science just picked",
+   "sentence": 1,
+   "startMs": 4180,
+   "endMs": 5820
+  },
+  {
+   "text": "a winner.",
+   "sentence": 1,
+   "startMs": 5820,
+   "endMs": 6140
+  },
+  {
+   "text": "In 2019,",
+   "sentence": 2,
+   "startMs": 7000,
+   "endMs": 7540
+  },
+  {
+   "text": "Professor Neil Gemmell",
+   "sentence": 2,
+   "startMs": 8180,
+   "endMs": 9300
+  },
+  {
+   "text": "took two hundred",
+   "sentence": 2,
+   "startMs": 9300,
+   "endMs": 9718
+  },
+  {
+   "text": "and fifty bottles",
+   "sentence": 2,
+   "startMs": 9718,
+   "endMs": 11000
+  },
+  {
+   "text": "of lake water.",
+   "sentence": 2,
+   "startMs": 11000,
+   "endMs": 11740
+  },
+  {
+   "text": "One DNA test",
+   "sentence": 3,
+   "startMs": 12560,
+   "endMs": 13660
+  },
+  {
+   "text": "would settle the duel.",
+   "sentence": 3,
+   "startMs": 13660,
+   "endMs": 14660
+  },
+  {
+   "text": "Every animal leaves",
+   "sentence": 4,
+   "startMs": 15560,
+   "endMs": 16780
+  },
+  {
+   "text": "DNA in the water.",
+   "sentence": 4,
+   "startMs": 16780,
+   "endMs": 17880
+  },
+  {
+   "text": "Catch it,",
+   "sentence": 5,
+   "startMs": 18640,
+   "endMs": 19160
+  },
+  {
+   "text": "read it,",
+   "sentence": 5,
+   "startMs": 19640,
+   "endMs": 20080
+  },
+  {
+   "text": "and the lake",
+   "sentence": 5,
+   "startMs": 20440,
+   "endMs": 20960
+  },
+  {
+   "text": "tells you who",
+   "sentence": 5,
+   "startMs": 20960,
+   "endMs": 21800
+  },
+  {
+   "text": "lives there.",
+   "sentence": 5,
+   "startMs": 21800,
+   "endMs": 22420
+  },
+  {
+   "text": "Team Monster strikes",
+   "sentence": 6,
+   "startMs": 23240,
+   "endMs": 24080
+  },
+  {
+   "text": "first: in 1934,",
+   "sentence": 6,
+   "startMs": 24080,
+   "endMs": 25620
+  },
+  {
+   "text": "a photograph caught",
+   "sentence": 6,
+   "startMs": 25720,
+   "endMs": 26960
+  },
+  {
+   "text": "a long neck",
+   "sentence": 6,
+   "startMs": 26960,
+   "endMs": 27580
+  },
+  {
+   "text": "on camera.",
+   "sentence": 6,
+   "startMs": 27580,
+   "endMs": 28000
+  },
+  {
+   "text": "But in 1994,",
+   "sentence": 7,
+   "startMs": 28689,
+   "endMs": 29720
+  },
+  {
+   "text": "the truth surfaced",
+   "sentence": 7,
+   "startMs": 30380,
+   "endMs": 31380
+  },
+  {
+   "text": "a toy submarine,",
+   "sentence": 7,
+   "startMs": 31860,
+   "endMs": 32820
+  },
+  {
+   "text": "sixty centimetres long.",
+   "sentence": 7,
+   "startMs": 33360,
+   "endMs": 34520
+  },
+  {
+   "text": "Point lost.",
+   "sentence": 8,
+   "startMs": 35300,
+   "endMs": 35800
+  },
+  {
+   "text": "The monster's best",
+   "sentence": 8,
+   "startMs": 36380,
+   "endMs": 37260
+  },
+  {
+   "text": "evidence was",
+   "sentence": 8,
+   "startMs": 37260,
+   "endMs": 38060
+  },
+  {
+   "text": "a bath toy.",
+   "sentence": 8,
+   "startMs": 38060,
+   "endMs": 38800
+  },
+  {
+   "text": "Team Eel answers",
+   "sentence": 9,
+   "startMs": 39560,
+   "endMs": 40640
+  },
+  {
+   "text": "back: eel DNA",
+   "sentence": 9,
+   "startMs": 40640,
+   "endMs": 41880
+  },
+  {
+   "text": "turned up at",
+   "sentence": 9,
+   "startMs": 41880,
+   "endMs": 42680
+  },
+  {
+   "text": "nearly every sampling site.",
+   "sentence": 9,
+   "startMs": 42680,
+   "endMs": 44100
+  },
+  {
+   "text": "No reptile.",
+   "sentence": 10,
+   "startMs": 44760,
+   "endMs": 45340
+  },
+  {
+   "text": "No shark.",
+   "sentence": 10,
+   "startMs": 45680,
+   "endMs": 45960
+  },
+  {
+   "text": "No catfish.",
+   "sentence": 10,
+   "startMs": 46360,
+   "endMs": 46820
+  },
+  {
+   "text": "No sturgeon.",
+   "sentence": 10,
+   "startMs": 47220,
+   "endMs": 47640
+  },
+  {
+   "text": "Only one suspect",
+   "sentence": 11,
+   "startMs": 48160,
+   "endMs": 49120
+  },
+  {
+   "text": "left standing: the eel.",
+   "sentence": 11,
+   "startMs": 49120,
+   "endMs": 50980
+  },
+  {
+   "text": "DNA can't prove",
+   "sentence": 12,
+   "startMs": 51560,
+   "endMs": 52720
+  },
+  {
+   "text": "the size",
+   "sentence": 12,
+   "startMs": 52720,
+   "endMs": 53240
+  },
+  {
+   "text": "or prove nothing is there.",
+   "sentence": 12,
+   "startMs": 53240,
+   "endMs": 54900
+  },
+  {
+   "text": "But the monster's",
+   "sentence": 13,
+   "startMs": 55469,
+   "endMs": 56660
+  },
+  {
+   "text": "best evidence is gone.",
+   "sentence": 13,
+   "startMs": 56660,
+   "endMs": 57780
+  }
+ ],
+ "sentenceBounds": [
+  [
+   0.0,
+   6.14
+  ],
+  [
+   7.0,
+   11.74
+  ],
+  [
+   12.56,
+   14.66
+  ],
+  [
+   15.56,
+   17.88
+  ],
+  [
+   18.64,
+   22.42
+  ],
+  [
+   23.24,
+   28.509
+  ],
+  [
+   28.689,
+   34.979
+  ],
+  [
+   35.3,
+   38.8
+  ],
+  [
+   39.56,
+   44.1
+  ],
+  [
+   44.76,
+   47.64
+  ],
+  [
+   48.16,
+   50.98
+  ],
+  [
+   51.56,
+   55.288
+  ],
+  [
+   55.469,
+   58.189
+  ]
+ ]
+}
