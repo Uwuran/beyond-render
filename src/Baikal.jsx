@@ -95,11 +95,14 @@ const Grain = ({frame}) => (
 const Grade = ({color, opacity}) => (
   <div style={{position: 'absolute', inset: 0, background: color, opacity, zIndex: 2, pointerEvents: 'none'}} />
 );
-const Chip = ({frame, f, children, left, top, color = '#F5A623'}) => {
+const Chip = ({frame, f, children, left, top, color = '#F5A623', out = null}) => {
   const p = pop(frame, f, 12);
   if (p <= 0) return null;
+  // optional fade-out: `out` is the frame the fade starts (12-frame ramp)
+  const o = out === null ? 1 : 1 - ramp(frame, out, 12);
+  if (o <= 0) return null;
   return (
-    <div style={{position: 'absolute', left, top, zIndex: 6, background: 'rgba(6,18,31,0.93)', color, fontFamily: FONT, fontWeight: 800, fontSize: 25, padding: '9px 17px', borderRadius: 10, border: '2px solid rgba(87,199,212,0.75)', opacity: Math.min(1, p), transform: `scale(${0.6 + 0.4 * p})`, whiteSpace: 'nowrap'}}>{children}</div>
+    <div style={{position: 'absolute', left, top, zIndex: 6, background: 'rgba(6,18,31,0.93)', color, fontFamily: FONT, fontWeight: 800, fontSize: 25, padding: '9px 17px', borderRadius: 10, border: '2px solid rgba(87,199,212,0.75)', opacity: Math.min(1, p) * o, transform: `scale(${0.6 + 0.4 * p})`, whiteSpace: 'nowrap'}}>{children}</div>
   );
 };
 const CenterChip = ({frame, f, children, top = 150}) => {
@@ -641,7 +644,10 @@ const BeatB8 = ({frame}) => {
           <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(circle at 50% 50%, rgba(216,210,190,0) 55%, rgba(216,210,190,0.22) 100%)', opacity: chart, zIndex: 2, pointerEvents: 'none'}} />
         </>
       )}>
-      <Chip frame={f} f={deepF} left={36} top={140}>THE DEEPEST LAKE ON EARTH</Chip>
+      {/* QC fix (run 2): the statement chip and the question chip overlapped
+          in the final ~1.2 s (same top band, question pill painted over the
+          statement's text). The statement now fades out as the question pops. */}
+      <Chip frame={f} f={deepF} left={36} top={140} out={thereF - 6}>THE DEEPEST LAKE ON EARTH</Chip>
       <CenterChip frame={f} f={thereF} top={150}>WHAT ELSE IS DOWN THERE?</CenterChip>
       {/* the amber seal mark on the chart */}
       <div style={{position: 'absolute', left: 300, top: 640, zIndex: 5, opacity: chart}}>
