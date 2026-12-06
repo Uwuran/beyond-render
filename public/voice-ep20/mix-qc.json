@@ -68,5 +68,13 @@
   "gain_db": 2.52
  },
  "_frames": 1906,
- "_dur": 63.533
+ "_dur": 63.533,
+ "_drift": {
+  "run1": "47659890159",
+  "ratio": 1.00701,
+  "lag_2_5s": 0.043,
+  "lag_56_59s": 0.425,
+  "compensation": "atempo=1.00701",
+  "orig": "mix-orig.wav (local only, not committed)"
+ }
 }
