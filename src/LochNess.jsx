@@ -19,8 +19,10 @@ import TOKENS from './tokens-ep19.json';
 // Camera modes per beat (playbook 2026-12-05: no two consecutive beats
 // share mode + speed class; >=4 modes): B1 push-in slow | B2 dive/selam
 // | B3 push-in fast | B4 hard cut + pull-back fast | B5 lateral pan
-// (const scale) | B6 macro locked | B7 pull-back slow | B8 settle to
-// frame-1 framing. Modes used: 7.
+// (const scale) | B6 push-in slow + scan band (was macro locked —
+// frozen-gate fix 2026-12-06: run-2 master measured 0.19 rolling-1s
+// at 49.5 s) | B7 pull-back slow | B8 settle to frame-1 framing.
+// Modes used: 7.
 // Camera follows the VO (playbook 2026-12-05): on every keyword the
 // camera is already on the spoken subject (winner->divide/scoreboard,
 // bottles->sampling bottle, DNA->rising strands, photograph->1934 photo,
@@ -323,7 +325,8 @@ const BeatB5 = ({frame}) => {
 
 // ---------- B6 VERDICT READOUT (S10-S11): the lab readout wall.
 // Four NO MATCH stamps land one by one (reptile / shark / catfish /
-// sturgeon), then one green MATCH — EEL. Camera: macro locked.
+// sturgeon), then one green MATCH — EEL. Camera: push-in slow
+// 1.30 -> 1.33 + a scan band sweeping the wall (frozen-gate fix).
 const BeatB6 = ({frame}) => {
   const start = BS[9];
   const f = frame - start;
@@ -338,14 +341,19 @@ const BeatB6 = ({frame}) => {
   const match = pop(frame, start + matchF, 10);
   const susF = WSUSPECT != null ? F(WSUSPECT) - start : Math.round(dur * 0.7);
   const glow = ramp(f, susF - 4, 16) - ramp(f, susF + 44, 30) * 0.8;
+  // scan band: the readout is scanned top-to-bottom once per beat —
+  // the motion carrier that keeps this macro beat alive (frozen-gate
+  // fix: run-2 master measured 0.19 rolling-1s at 49.5 s, gate >= 1.0).
+  const scanY = 60 + (f / dur) * 720;
   return (
-    <Stage frame={f} dur={dur} from={1.30} to={1.30} origin="50% 45%"
+    <Stage frame={f} dur={dur} from={1.30} to={1.33} origin="50% 45%"
       scene={(
         <>
           <Bg src="bgimg-ep19/plate-lab.jpg" />
           <div style={{position: 'absolute', left: 360 - 260, top: 620 - 260, width: 520, height: 520, borderRadius: '50%', background: 'radial-gradient(circle, rgba(90,255,150,0.6) 0%, rgba(90,255,150,0.2) 50%, rgba(90,255,150,0) 74%)', opacity: Math.max(0, glow), pointerEvents: 'none'}} />
         </>
       )}>
+      <div style={{position: 'absolute', left: 0, right: 0, top: scanY, height: 90, zIndex: 2, background: 'linear-gradient(180deg, rgba(120,255,180,0) 0%, rgba(120,255,180,0.17) 50%, rgba(120,255,180,0) 100%)', pointerEvents: 'none'}} />
       {stamps.map((s) => {
         const p = pop(frame, start + s.at, 10);
         if (p <= 0) return null;
@@ -356,7 +364,7 @@ const BeatB6 = ({frame}) => {
       {match > 0 && (
         <div style={{position: 'absolute', left: 240, top: 710, zIndex: 6, fontFamily: FONT, fontWeight: 800, fontSize: 34, color: '#7dffb0', background: 'rgba(6,26,14,0.92)', padding: '10px 20px', borderRadius: 10, border: '3px solid rgba(90,255,150,0.95)', transform: `scale(${0.6 + 0.4 * Math.min(1, match)})`, opacity: Math.min(1, match), whiteSpace: 'nowrap'}}>MATCH: EEL</div>
       )}
-      <Bubbles frame={f} count={18} />
+      <Bubbles frame={f} count={30} />
       <Haze frame={f} />
     </Stage>
   );
