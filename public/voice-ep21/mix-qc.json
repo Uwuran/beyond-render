@@ -1,0 +1,58 @@
+{
+ "boom@sideways": {
+  "at": 2.06,
+  "diff25_db": 8.6,
+  "diff60_db": 8.3,
+  "diff_fixed_db": 6.1,
+  "pass": true
+ },
+ "chime@north": {
+  "at": 9.62,
+  "diff25_db": 0.0,
+  "diff60_db": 0.0,
+  "diff_fixed_db": 7.3,
+  "pass": true
+ },
+ "chime@straight": {
+  "at": 18.92,
+  "diff25_db": 0.1,
+  "diff60_db": 0.0,
+  "diff_fixed_db": 20.1,
+  "pass": true
+ },
+ "boom@chaos": {
+  "at": 31.4,
+  "diff25_db": 8.5,
+  "diff60_db": 8.6,
+  "diff_fixed_db": 8.8,
+  "pass": true
+ },
+ "riser@purpose": {
+  "at": 35.58,
+  "diff25_db": 5.4,
+  "diff60_db": 6.2,
+  "diff_fixed_db": 6.5,
+  "pass": true
+ },
+ "chime@bow": {
+  "at": 43.32,
+  "diff25_db": 0.0,
+  "diff60_db": 0.0,
+  "diff_fixed_db": 8.1,
+  "pass": true
+ },
+ "bell@growing": {
+  "at": 60.56,
+  "diff25_db": 4.6,
+  "diff60_db": 4.8,
+  "diff_fixed_db": 6.1,
+  "pass": true
+ },
+ "_mix": {
+  "lufs": -20.71,
+  "tp": -1.5,
+  "gain_db": 2.49
+ },
+ "_frames": 1849,
+ "_dur": 61.633
+}

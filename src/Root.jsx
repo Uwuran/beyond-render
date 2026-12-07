@@ -7,6 +7,7 @@ import {Antikythera, EP16_FRAMES} from './Antikythera';
 import {Nazca, EP17_FRAMES} from './Nazca';
 import {Dance, EP18_FRAMES} from './Dance';
 import {Baikal, EP20_FRAMES} from './Baikal';
+import {CrookedForest, EP21_FRAMES} from './CrookedForest';
 import {LochNess, EP19_FRAMES} from './LochNess';
 // NOTE 2026-12-06 (Ep20): Ep20Baikal is RE-REGISTERED — the Ep19 workstream
 // unregistered it because the @remotion/three deps were not committed yet.
@@ -77,6 +78,14 @@ export const Root = () => {
       id="Ep20Baikal"
       component={Baikal}
       durationInFrames={EP20_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Ep21CrookedForest"
+      component={CrookedForest}
+      durationInFrames={EP21_FRAMES}
       fps={30}
       width={1080}
       height={1920}

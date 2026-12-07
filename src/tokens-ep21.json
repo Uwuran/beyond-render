@@ -1,0 +1,1907 @@
+{
+ "totalSec": 61.204,
+ "transcript": "This forest doesn't grow up. It grows sideways, then up. In Poland, 400 pine trees all bend the same way. Every trunk turns north, 90 degrees, just above the ground. Then it curves back up and grows straight, 15 meters tall. And the trees around them, perfectly straight. The bend happened when the trees were seven to 10 years old. Snow could press a sapling flat, but snow falls on every tree. Tanks could crush them, but tanks leave chaos, not identical curves. So someone bent them on purpose while they were young and soft? Bend the sapling sideways, hold it down, and the wood sets like a bow. Curved timber like that built ships and chairs, stronger than any cut curve. But war came, the records vanished, and the people who bent them never came back. Almost a century on, the forest still bends, ships or chairs. What were they growing?",
+ "words": [
+  {
+   "word": "This",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "word": "forest",
+   "start": 0.12,
+   "end": 0.38
+  },
+  {
+   "word": "doesn't",
+   "start": 0.38,
+   "end": 0.88
+  },
+  {
+   "word": "grow",
+   "start": 0.88,
+   "end": 1.02
+  },
+  {
+   "word": "up.",
+   "start": 1.02,
+   "end": 1.22
+  },
+  {
+   "word": "It",
+   "start": 1.76,
+   "end": 1.86
+  },
+  {
+   "word": "grows",
+   "start": 1.86,
+   "end": 2.06
+  },
+  {
+   "word": "sideways,",
+   "start": 2.06,
+   "end": 2.48
+  },
+  {
+   "word": "then",
+   "start": 3.28,
+   "end": 3.62
+  },
+  {
+   "word": "up.",
+   "start": 3.62,
+   "end": 3.78
+  },
+  {
+   "word": "In",
+   "start": 4.3,
+   "end": 4.38
+  },
+  {
+   "word": "Poland,",
+   "start": 4.38,
+   "end": 4.7
+  },
+  {
+   "word": "400",
+   "start": 5.02,
+   "end": 5.52
+  },
+  {
+   "word": "pine",
+   "start": 5.52,
+   "end": 6.2
+  },
+  {
+   "word": "trees",
+   "start": 6.2,
+   "end": 6.54
+  },
+  {
+   "word": "all",
+   "start": 6.54,
+   "end": 6.96
+  },
+  {
+   "word": "bend",
+   "start": 6.96,
+   "end": 7.3
+  },
+  {
+   "word": "the",
+   "start": 7.3,
+   "end": 7.62
+  },
+  {
+   "word": "same",
+   "start": 7.62,
+   "end": 7.88
+  },
+  {
+   "word": "way.",
+   "start": 7.88,
+   "end": 8.18
+  },
+  {
+   "word": "Every",
+   "start": 8.7,
+   "end": 8.96
+  },
+  {
+   "word": "trunk",
+   "start": 8.96,
+   "end": 9.2
+  },
+  {
+   "word": "turns",
+   "start": 9.2,
+   "end": 9.62
+  },
+  {
+   "word": "north,",
+   "start": 9.62,
+   "end": 9.9
+  },
+  {
+   "word": "90",
+   "start": 10.32,
+   "end": 10.68
+  },
+  {
+   "word": "degrees,",
+   "start": 10.68,
+   "end": 10.94
+  },
+  {
+   "word": "just",
+   "start": 11.38,
+   "end": 11.66
+  },
+  {
+   "word": "above",
+   "start": 11.66,
+   "end": 11.86
+  },
+  {
+   "word": "the",
+   "start": 11.86,
+   "end": 12.04
+  },
+  {
+   "word": "ground.",
+   "start": 12.04,
+   "end": 12.24
+  },
+  {
+   "word": "Then",
+   "start": 12.78,
+   "end": 12.96
+  },
+  {
+   "word": "it",
+   "start": 12.96,
+   "end": 13.08
+  },
+  {
+   "word": "curves",
+   "start": 13.08,
+   "end": 13.26
+  },
+  {
+   "word": "back",
+   "start": 13.26,
+   "end": 13.66
+  },
+  {
+   "word": "up",
+   "start": 13.66,
+   "end": 13.92
+  },
+  {
+   "word": "and",
+   "start": 13.92,
+   "end": 14.14
+  },
+  {
+   "word": "grows",
+   "start": 14.14,
+   "end": 14.34
+  },
+  {
+   "word": "straight,",
+   "start": 14.34,
+   "end": 14.8
+  },
+  {
+   "word": "15",
+   "start": 15.22,
+   "end": 15.84
+  },
+  {
+   "word": "meters",
+   "start": 15.84,
+   "end": 16.18
+  },
+  {
+   "word": "tall.",
+   "start": 16.18,
+   "end": 16.58
+  },
+  {
+   "word": "And",
+   "start": 17.24,
+   "end": 17.3
+  },
+  {
+   "word": "the",
+   "start": 17.3,
+   "end": 17.4
+  },
+  {
+   "word": "trees",
+   "start": 17.4,
+   "end": 17.64
+  },
+  {
+   "word": "around",
+   "start": 17.64,
+   "end": 17.9
+  },
+  {
+   "word": "them,",
+   "start": 17.9,
+   "end": 18.18
+  },
+  {
+   "word": "perfectly",
+   "start": 18.5,
+   "end": 18.92
+  },
+  {
+   "word": "straight.",
+   "start": 18.92,
+   "end": 19.42
+  },
+  {
+   "word": "The",
+   "start": 20.1,
+   "end": 20.22
+  },
+  {
+   "word": "bend",
+   "start": 20.22,
+   "end": 20.48
+  },
+  {
+   "word": "happened",
+   "start": 20.48,
+   "end": 20.82
+  },
+  {
+   "word": "when",
+   "start": 20.82,
+   "end": 21.4
+  },
+  {
+   "word": "the",
+   "start": 21.4,
+   "end": 21.52
+  },
+  {
+   "word": "trees",
+   "start": 21.52,
+   "end": 21.84
+  },
+  {
+   "word": "were",
+   "start": 21.84,
+   "end": 22.2
+  },
+  {
+   "word": "seven",
+   "start": 22.2,
+   "end": 22.58
+  },
+  {
+   "word": "to",
+   "start": 22.58,
+   "end": 22.78
+  },
+  {
+   "word": "10",
+   "start": 22.78,
+   "end": 23.1
+  },
+  {
+   "word": "years",
+   "start": 23.1,
+   "end": 23.36
+  },
+  {
+   "word": "old.",
+   "start": 23.36,
+   "end": 23.68
+  },
+  {
+   "word": "Snow",
+   "start": 24.28,
+   "end": 24.74
+  },
+  {
+   "word": "could",
+   "start": 24.74,
+   "end": 25.08
+  },
+  {
+   "word": "press",
+   "start": 25.08,
+   "end": 25.28
+  },
+  {
+   "word": "a",
+   "start": 25.28,
+   "end": 25.48
+  },
+  {
+   "word": "sapling",
+   "start": 25.48,
+   "end": 25.94
+  },
+  {
+   "word": "flat,",
+   "start": 25.94,
+   "end": 26.32
+  },
+  {
+   "word": "but",
+   "start": 26.92,
+   "end": 27.22
+  },
+  {
+   "word": "snow",
+   "start": 27.22,
+   "end": 27.52
+  },
+  {
+   "word": "falls",
+   "start": 27.52,
+   "end": 27.84
+  },
+  {
+   "word": "on",
+   "start": 27.84,
+   "end": 28.08
+  },
+  {
+   "word": "every",
+   "start": 28.08,
+   "end": 28.34
+  },
+  {
+   "word": "tree.",
+   "start": 28.34,
+   "end": 28.72
+  },
+  {
+   "word": "Tanks",
+   "start": 29.3,
+   "end": 29.62
+  },
+  {
+   "word": "could",
+   "start": 29.62,
+   "end": 29.92
+  },
+  {
+   "word": "crush",
+   "start": 29.92,
+   "end": 30.18
+  },
+  {
+   "word": "them,",
+   "start": 30.18,
+   "end": 30.46
+  },
+  {
+   "word": "but",
+   "start": 30.8,
+   "end": 30.98
+  },
+  {
+   "word": "tanks",
+   "start": 30.98,
+   "end": 31.16
+  },
+  {
+   "word": "leave",
+   "start": 31.16,
+   "end": 31.4
+  },
+  {
+   "word": "chaos,",
+   "start": 31.4,
+   "end": 31.66
+  },
+  {
+   "word": "not",
+   "start": 32.12,
+   "end": 32.28
+  },
+  {
+   "word": "identical",
+   "start": 32.28,
+   "end": 32.68
+  },
+  {
+   "word": "curves.",
+   "start": 32.68,
+   "end": 33.08
+  },
+  {
+   "word": "So",
+   "start": 33.82,
+   "end": 34.2
+  },
+  {
+   "word": "someone",
+   "start": 34.2,
+   "end": 34.66
+  },
+  {
+   "word": "bent",
+   "start": 34.66,
+   "end": 35.06
+  },
+  {
+   "word": "them",
+   "start": 35.06,
+   "end": 35.38
+  },
+  {
+   "word": "on",
+   "start": 35.38,
+   "end": 35.58
+  },
+  {
+   "word": "purpose",
+   "start": 35.58,
+   "end": 35.94
+  },
+  {
+   "word": "while",
+   "start": 35.94,
+   "end": 36.7
+  },
+  {
+   "word": "they",
+   "start": 36.7,
+   "end": 36.86
+  },
+  {
+   "word": "were",
+   "start": 36.86,
+   "end": 36.98
+  },
+  {
+   "word": "young",
+   "start": 36.98,
+   "end": 37.26
+  },
+  {
+   "word": "and",
+   "start": 37.26,
+   "end": 37.52
+  },
+  {
+   "word": "soft?",
+   "start": 37.52,
+   "end": 37.84
+  },
+  {
+   "word": "Bend",
+   "start": 38.8,
+   "end": 39.06
+  },
+  {
+   "word": "the",
+   "start": 39.06,
+   "end": 39.34
+  },
+  {
+   "word": "sapling",
+   "start": 39.34,
+   "end": 39.78
+  },
+  {
+   "word": "sideways,",
+   "start": 39.78,
+   "end": 40.18
+  },
+  {
+   "word": "hold",
+   "start": 40.88,
+   "end": 41.06
+  },
+  {
+   "word": "it",
+   "start": 41.06,
+   "end": 41.22
+  },
+  {
+   "word": "down,",
+   "start": 41.22,
+   "end": 41.52
+  },
+  {
+   "word": "and",
+   "start": 41.92,
+   "end": 42.08
+  },
+  {
+   "word": "the",
+   "start": 42.08,
+   "end": 42.2
+  },
+  {
+   "word": "wood",
+   "start": 42.2,
+   "end": 42.42
+  },
+  {
+   "word": "sets",
+   "start": 42.42,
+   "end": 42.74
+  },
+  {
+   "word": "like",
+   "start": 42.74,
+   "end": 43.2
+  },
+  {
+   "word": "a",
+   "start": 43.2,
+   "end": 43.32
+  },
+  {
+   "word": "bow.",
+   "start": 43.32,
+   "end": 43.54
+  },
+  {
+   "word": "Curved",
+   "start": 44.34,
+   "end": 44.7
+  },
+  {
+   "word": "timber",
+   "start": 44.7,
+   "end": 44.92
+  },
+  {
+   "word": "like",
+   "start": 44.92,
+   "end": 45.26
+  },
+  {
+   "word": "that",
+   "start": 45.26,
+   "end": 45.48
+  },
+  {
+   "word": "built",
+   "start": 45.48,
+   "end": 45.9
+  },
+  {
+   "word": "ships",
+   "start": 45.9,
+   "end": 46.2
+  },
+  {
+   "word": "and",
+   "start": 46.2,
+   "end": 46.56
+  },
+  {
+   "word": "chairs,",
+   "start": 46.56,
+   "end": 46.88
+  },
+  {
+   "word": "stronger",
+   "start": 47.32,
+   "end": 47.68
+  },
+  {
+   "word": "than",
+   "start": 47.68,
+   "end": 48.0
+  },
+  {
+   "word": "any",
+   "start": 48.0,
+   "end": 48.28
+  },
+  {
+   "word": "cut",
+   "start": 48.28,
+   "end": 48.5
+  },
+  {
+   "word": "curve.",
+   "start": 48.5,
+   "end": 48.82
+  },
+  {
+   "word": "But",
+   "start": 49.54,
+   "end": 49.76
+  },
+  {
+   "word": "war",
+   "start": 49.76,
+   "end": 49.96
+  },
+  {
+   "word": "came,",
+   "start": 49.96,
+   "end": 50.34
+  },
+  {
+   "word": "the",
+   "start": 50.92,
+   "end": 51.04
+  },
+  {
+   "word": "records",
+   "start": 51.04,
+   "end": 51.26
+  },
+  {
+   "word": "vanished,",
+   "start": 51.26,
+   "end": 51.58
+  },
+  {
+   "word": "and",
+   "start": 52.28,
+   "end": 52.4
+  },
+  {
+   "word": "the",
+   "start": 52.4,
+   "end": 52.5
+  },
+  {
+   "word": "people",
+   "start": 52.5,
+   "end": 52.78
+  },
+  {
+   "word": "who",
+   "start": 52.78,
+   "end": 52.96
+  },
+  {
+   "word": "bent",
+   "start": 52.96,
+   "end": 53.18
+  },
+  {
+   "word": "them",
+   "start": 53.18,
+   "end": 53.42
+  },
+  {
+   "word": "never",
+   "start": 53.42,
+   "end": 54.02
+  },
+  {
+   "word": "came",
+   "start": 54.02,
+   "end": 54.36
+  },
+  {
+   "word": "back.",
+   "start": 54.36,
+   "end": 54.72
+  },
+  {
+   "word": "Almost",
+   "start": 55.36,
+   "end": 55.68
+  },
+  {
+   "word": "a",
+   "start": 55.68,
+   "end": 55.68
+  },
+  {
+   "word": "century",
+   "start": 55.68,
+   "end": 56.38
+  },
+  {
+   "word": "on,",
+   "start": 56.38,
+   "end": 56.7
+  },
+  {
+   "word": "the",
+   "start": 57.04,
+   "end": 57.12
+  },
+  {
+   "word": "forest",
+   "start": 57.12,
+   "end": 57.38
+  },
+  {
+   "word": "still",
+   "start": 57.38,
+   "end": 57.82
+  },
+  {
+   "word": "bends,",
+   "start": 57.82,
+   "end": 58.1
+  },
+  {
+   "word": "ships",
+   "start": 58.6,
+   "end": 58.92
+  },
+  {
+   "word": "or",
+   "start": 58.92,
+   "end": 59.38
+  },
+  {
+   "word": "chairs.",
+   "start": 59.38,
+   "end": 59.66
+  },
+  {
+   "word": "What",
+   "start": 60.26,
+   "end": 60.3
+  },
+  {
+   "word": "were",
+   "start": 60.3,
+   "end": 60.44
+  },
+  {
+   "word": "they",
+   "start": 60.44,
+   "end": 60.56
+  },
+  {
+   "word": "growing?",
+   "start": 60.56,
+   "end": 60.72
+  }
+ ],
+ "alignedWords": [
+  {
+   "word": "This",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "word": "forest",
+   "start": 0.12,
+   "end": 0.38
+  },
+  {
+   "word": "doesn't",
+   "start": 0.38,
+   "end": 0.88
+  },
+  {
+   "word": "grow",
+   "start": 0.88,
+   "end": 1.02
+  },
+  {
+   "word": "up.",
+   "start": 1.02,
+   "end": 1.22
+  },
+  {
+   "word": "It",
+   "start": 1.76,
+   "end": 1.86
+  },
+  {
+   "word": "grows",
+   "start": 1.86,
+   "end": 2.06
+  },
+  {
+   "word": "sideways",
+   "start": 2.06,
+   "end": 2.48
+  },
+  {
+   "word": "then",
+   "start": 3.28,
+   "end": 3.62
+  },
+  {
+   "word": "up.",
+   "start": 3.62,
+   "end": 3.78
+  },
+  {
+   "word": "In",
+   "start": 4.3,
+   "end": 4.38
+  },
+  {
+   "word": "Poland,",
+   "start": 4.38,
+   "end": 4.7
+  },
+  {
+   "word": "four",
+   "start": 5.02,
+   "end": 5.202
+  },
+  {
+   "word": "hundred",
+   "start": 5.202,
+   "end": 5.52
+  },
+  {
+   "word": "pine",
+   "start": 5.52,
+   "end": 6.2
+  },
+  {
+   "word": "trees",
+   "start": 6.2,
+   "end": 6.54
+  },
+  {
+   "word": "all",
+   "start": 6.54,
+   "end": 6.96
+  },
+  {
+   "word": "bend",
+   "start": 6.96,
+   "end": 7.3
+  },
+  {
+   "word": "the",
+   "start": 7.3,
+   "end": 7.62
+  },
+  {
+   "word": "same",
+   "start": 7.62,
+   "end": 7.88
+  },
+  {
+   "word": "way.",
+   "start": 7.88,
+   "end": 8.18
+  },
+  {
+   "word": "Every",
+   "start": 8.7,
+   "end": 8.96
+  },
+  {
+   "word": "trunk",
+   "start": 8.96,
+   "end": 9.2
+  },
+  {
+   "word": "turns",
+   "start": 9.2,
+   "end": 9.62
+  },
+  {
+   "word": "north,",
+   "start": 9.62,
+   "end": 9.9
+  },
+  {
+   "word": "ninety",
+   "start": 10.32,
+   "end": 10.68
+  },
+  {
+   "word": "degrees,",
+   "start": 10.68,
+   "end": 10.94
+  },
+  {
+   "word": "just",
+   "start": 11.38,
+   "end": 11.66
+  },
+  {
+   "word": "above",
+   "start": 11.66,
+   "end": 11.86
+  },
+  {
+   "word": "the",
+   "start": 11.86,
+   "end": 12.04
+  },
+  {
+   "word": "ground.",
+   "start": 12.04,
+   "end": 12.24
+  },
+  {
+   "word": "Then",
+   "start": 12.78,
+   "end": 12.96
+  },
+  {
+   "word": "it",
+   "start": 12.96,
+   "end": 13.08
+  },
+  {
+   "word": "curves",
+   "start": 13.08,
+   "end": 13.26
+  },
+  {
+   "word": "back",
+   "start": 13.26,
+   "end": 13.66
+  },
+  {
+   "word": "up",
+   "start": 13.66,
+   "end": 13.92
+  },
+  {
+   "word": "and",
+   "start": 13.92,
+   "end": 14.14
+  },
+  {
+   "word": "grows",
+   "start": 14.14,
+   "end": 14.34
+  },
+  {
+   "word": "straight",
+   "start": 14.34,
+   "end": 14.8
+  },
+  {
+   "word": "fifteen",
+   "start": 15.22,
+   "end": 15.84
+  },
+  {
+   "word": "metres",
+   "start": 15.84,
+   "end": 16.18
+  },
+  {
+   "word": "tall.",
+   "start": 16.18,
+   "end": 16.58
+  },
+  {
+   "word": "And",
+   "start": 17.24,
+   "end": 17.3
+  },
+  {
+   "word": "the",
+   "start": 17.3,
+   "end": 17.4
+  },
+  {
+   "word": "trees",
+   "start": 17.4,
+   "end": 17.64
+  },
+  {
+   "word": "around",
+   "start": 17.64,
+   "end": 17.9
+  },
+  {
+   "word": "them?",
+   "start": 17.9,
+   "end": 18.18
+  },
+  {
+   "word": "Perfectly",
+   "start": 18.5,
+   "end": 18.92
+  },
+  {
+   "word": "straight.",
+   "start": 18.92,
+   "end": 19.42
+  },
+  {
+   "word": "The",
+   "start": 20.1,
+   "end": 20.22
+  },
+  {
+   "word": "bend",
+   "start": 20.22,
+   "end": 20.48
+  },
+  {
+   "word": "happened",
+   "start": 20.48,
+   "end": 20.82
+  },
+  {
+   "word": "when",
+   "start": 20.82,
+   "end": 21.4
+  },
+  {
+   "word": "the",
+   "start": 21.4,
+   "end": 21.52
+  },
+  {
+   "word": "trees",
+   "start": 21.52,
+   "end": 21.84
+  },
+  {
+   "word": "were",
+   "start": 21.84,
+   "end": 22.2
+  },
+  {
+   "word": "seven",
+   "start": 22.2,
+   "end": 22.58
+  },
+  {
+   "word": "to",
+   "start": 22.58,
+   "end": 22.78
+  },
+  {
+   "word": "ten",
+   "start": 22.78,
+   "end": 23.1
+  },
+  {
+   "word": "years",
+   "start": 23.1,
+   "end": 23.36
+  },
+  {
+   "word": "old.",
+   "start": 23.36,
+   "end": 23.68
+  },
+  {
+   "word": "Snow",
+   "start": 24.28,
+   "end": 24.74
+  },
+  {
+   "word": "could",
+   "start": 24.74,
+   "end": 25.08
+  },
+  {
+   "word": "press",
+   "start": 25.08,
+   "end": 25.28
+  },
+  {
+   "word": "a",
+   "start": 25.28,
+   "end": 25.48
+  },
+  {
+   "word": "sapling",
+   "start": 25.48,
+   "end": 25.94
+  },
+  {
+   "word": "flat",
+   "start": 25.94,
+   "end": 26.32
+  },
+  {
+   "word": "but",
+   "start": 26.92,
+   "end": 27.22
+  },
+  {
+   "word": "snow",
+   "start": 27.22,
+   "end": 27.52
+  },
+  {
+   "word": "falls",
+   "start": 27.52,
+   "end": 27.84
+  },
+  {
+   "word": "on",
+   "start": 27.84,
+   "end": 28.08
+  },
+  {
+   "word": "every",
+   "start": 28.08,
+   "end": 28.34
+  },
+  {
+   "word": "tree.",
+   "start": 28.34,
+   "end": 28.72
+  },
+  {
+   "word": "Tanks",
+   "start": 29.3,
+   "end": 29.62
+  },
+  {
+   "word": "could",
+   "start": 29.62,
+   "end": 29.92
+  },
+  {
+   "word": "crush",
+   "start": 29.92,
+   "end": 30.18
+  },
+  {
+   "word": "them",
+   "start": 30.18,
+   "end": 30.46
+  },
+  {
+   "word": "but",
+   "start": 30.8,
+   "end": 30.98
+  },
+  {
+   "word": "tanks",
+   "start": 30.98,
+   "end": 31.16
+  },
+  {
+   "word": "leave",
+   "start": 31.16,
+   "end": 31.4
+  },
+  {
+   "word": "chaos,",
+   "start": 31.4,
+   "end": 31.66
+  },
+  {
+   "word": "not",
+   "start": 32.12,
+   "end": 32.28
+  },
+  {
+   "word": "identical",
+   "start": 32.28,
+   "end": 32.68
+  },
+  {
+   "word": "curves.",
+   "start": 32.68,
+   "end": 33.08
+  },
+  {
+   "word": "So",
+   "start": 33.82,
+   "end": 34.2
+  },
+  {
+   "word": "someone",
+   "start": 34.2,
+   "end": 34.66
+  },
+  {
+   "word": "bent",
+   "start": 34.66,
+   "end": 35.06
+  },
+  {
+   "word": "them",
+   "start": 35.06,
+   "end": 35.38
+  },
+  {
+   "word": "on",
+   "start": 35.38,
+   "end": 35.58
+  },
+  {
+   "word": "purpose",
+   "start": 35.58,
+   "end": 35.94
+  },
+  {
+   "word": "while",
+   "start": 35.94,
+   "end": 36.7
+  },
+  {
+   "word": "they",
+   "start": 36.7,
+   "end": 36.86
+  },
+  {
+   "word": "were",
+   "start": 36.86,
+   "end": 36.98
+  },
+  {
+   "word": "young",
+   "start": 36.98,
+   "end": 37.26
+  },
+  {
+   "word": "and",
+   "start": 37.26,
+   "end": 37.52
+  },
+  {
+   "word": "soft.",
+   "start": 37.52,
+   "end": 37.84
+  },
+  {
+   "word": "Bend",
+   "start": 38.8,
+   "end": 39.06
+  },
+  {
+   "word": "a",
+   "start": 39.06,
+   "end": 39.34
+  },
+  {
+   "word": "sapling",
+   "start": 39.34,
+   "end": 39.78
+  },
+  {
+   "word": "sideways,",
+   "start": 39.78,
+   "end": 40.18
+  },
+  {
+   "word": "hold",
+   "start": 40.88,
+   "end": 41.06
+  },
+  {
+   "word": "it",
+   "start": 41.06,
+   "end": 41.22
+  },
+  {
+   "word": "down,",
+   "start": 41.22,
+   "end": 41.52
+  },
+  {
+   "word": "and",
+   "start": 41.92,
+   "end": 42.08
+  },
+  {
+   "word": "the",
+   "start": 42.08,
+   "end": 42.2
+  },
+  {
+   "word": "wood",
+   "start": 42.2,
+   "end": 42.42
+  },
+  {
+   "word": "sets",
+   "start": 42.42,
+   "end": 42.74
+  },
+  {
+   "word": "like",
+   "start": 42.74,
+   "end": 43.2
+  },
+  {
+   "word": "a",
+   "start": 43.2,
+   "end": 43.32
+  },
+  {
+   "word": "bow.",
+   "start": 43.32,
+   "end": 43.54
+  },
+  {
+   "word": "Curved",
+   "start": 44.34,
+   "end": 44.7
+  },
+  {
+   "word": "timber",
+   "start": 44.7,
+   "end": 44.92
+  },
+  {
+   "word": "like",
+   "start": 44.92,
+   "end": 45.26
+  },
+  {
+   "word": "that",
+   "start": 45.26,
+   "end": 45.48
+  },
+  {
+   "word": "built",
+   "start": 45.48,
+   "end": 45.9
+  },
+  {
+   "word": "ships",
+   "start": 45.9,
+   "end": 46.2
+  },
+  {
+   "word": "and",
+   "start": 46.2,
+   "end": 46.56
+  },
+  {
+   "word": "chairs",
+   "start": 46.56,
+   "end": 46.88
+  },
+  {
+   "word": "stronger",
+   "start": 47.32,
+   "end": 47.68
+  },
+  {
+   "word": "than",
+   "start": 47.68,
+   "end": 48.0
+  },
+  {
+   "word": "any",
+   "start": 48.0,
+   "end": 48.28
+  },
+  {
+   "word": "cut",
+   "start": 48.28,
+   "end": 48.5
+  },
+  {
+   "word": "curve.",
+   "start": 48.5,
+   "end": 48.82
+  },
+  {
+   "word": "But",
+   "start": 49.54,
+   "end": 49.76
+  },
+  {
+   "word": "war",
+   "start": 49.76,
+   "end": 49.96
+  },
+  {
+   "word": "came,",
+   "start": 49.96,
+   "end": 50.34
+  },
+  {
+   "word": "the",
+   "start": 50.92,
+   "end": 51.04
+  },
+  {
+   "word": "records",
+   "start": 51.04,
+   "end": 51.26
+  },
+  {
+   "word": "vanished,",
+   "start": 51.26,
+   "end": 51.58
+  },
+  {
+   "word": "and",
+   "start": 52.28,
+   "end": 52.4
+  },
+  {
+   "word": "the",
+   "start": 52.4,
+   "end": 52.5
+  },
+  {
+   "word": "people",
+   "start": 52.5,
+   "end": 52.78
+  },
+  {
+   "word": "who",
+   "start": 52.78,
+   "end": 52.96
+  },
+  {
+   "word": "bent",
+   "start": 52.96,
+   "end": 53.18
+  },
+  {
+   "word": "them",
+   "start": 53.18,
+   "end": 53.42
+  },
+  {
+   "word": "never",
+   "start": 53.42,
+   "end": 54.02
+  },
+  {
+   "word": "came",
+   "start": 54.02,
+   "end": 54.36
+  },
+  {
+   "word": "back.",
+   "start": 54.36,
+   "end": 54.72
+  },
+  {
+   "word": "Almost",
+   "start": 55.36,
+   "end": 55.68
+  },
+  {
+   "word": "a",
+   "start": 55.68,
+   "end": 55.83
+  },
+  {
+   "word": "century",
+   "start": 55.68,
+   "end": 56.38
+  },
+  {
+   "word": "on,",
+   "start": 56.38,
+   "end": 56.7
+  },
+  {
+   "word": "the",
+   "start": 57.04,
+   "end": 57.12
+  },
+  {
+   "word": "forest",
+   "start": 57.12,
+   "end": 57.38
+  },
+  {
+   "word": "still",
+   "start": 57.38,
+   "end": 57.82
+  },
+  {
+   "word": "bends",
+   "start": 57.82,
+   "end": 58.1
+  },
+  {
+   "word": "ships",
+   "start": 58.6,
+   "end": 58.92
+  },
+  {
+   "word": "or",
+   "start": 58.92,
+   "end": 59.38
+  },
+  {
+   "word": "chairs?",
+   "start": 59.38,
+   "end": 59.66
+  },
+  {
+   "word": "What",
+   "start": 60.26,
+   "end": 60.3
+  },
+  {
+   "word": "were",
+   "start": 60.3,
+   "end": 60.44
+  },
+  {
+   "word": "they",
+   "start": 60.44,
+   "end": 60.56
+  },
+  {
+   "word": "growing?",
+   "start": 60.56,
+   "end": 60.72
+  }
+ ],
+ "chunks": [
+  {
+   "text": "This forest doesn't",
+   "sentence": 1,
+   "startMs": 0,
+   "endMs": 880
+  },
+  {
+   "text": "grow up.",
+   "sentence": 1,
+   "startMs": 880,
+   "endMs": 1220
+  },
+  {
+   "text": "It grows sideways",
+   "sentence": 1,
+   "startMs": 1760,
+   "endMs": 2480
+  },
+  {
+   "text": "then up.",
+   "sentence": 1,
+   "startMs": 3280,
+   "endMs": 3780
+  },
+  {
+   "text": "In Poland,",
+   "sentence": 2,
+   "startMs": 4300,
+   "endMs": 4700
+  },
+  {
+   "text": "four hundred pine",
+   "sentence": 2,
+   "startMs": 5020,
+   "endMs": 6200
+  },
+  {
+   "text": "trees all bend",
+   "sentence": 2,
+   "startMs": 6200,
+   "endMs": 7300
+  },
+  {
+   "text": "the same way.",
+   "sentence": 2,
+   "startMs": 7300,
+   "endMs": 8180
+  },
+  {
+   "text": "Every trunk turns",
+   "sentence": 3,
+   "startMs": 8700,
+   "endMs": 9620
+  },
+  {
+   "text": "north, ninety degrees,",
+   "sentence": 3,
+   "startMs": 9620,
+   "endMs": 10940
+  },
+  {
+   "text": "just above the ground.",
+   "sentence": 3,
+   "startMs": 11380,
+   "endMs": 12240
+  },
+  {
+   "text": "Then it curves",
+   "sentence": 4,
+   "startMs": 12780,
+   "endMs": 13260
+  },
+  {
+   "text": "back up",
+   "sentence": 4,
+   "startMs": 13260,
+   "endMs": 13920
+  },
+  {
+   "text": "and grows straight fifteen",
+   "sentence": 4,
+   "startMs": 13920,
+   "endMs": 15840
+  },
+  {
+   "text": "metres tall.",
+   "sentence": 4,
+   "startMs": 15840,
+   "endMs": 16580
+  },
+  {
+   "text": "And the trees",
+   "sentence": 5,
+   "startMs": 17240,
+   "endMs": 17640
+  },
+  {
+   "text": "around them?",
+   "sentence": 5,
+   "startMs": 17640,
+   "endMs": 18180
+  },
+  {
+   "text": "Perfectly straight.",
+   "sentence": 5,
+   "startMs": 18500,
+   "endMs": 19420
+  },
+  {
+   "text": "The bend happened",
+   "sentence": 6,
+   "startMs": 20100,
+   "endMs": 20820
+  },
+  {
+   "text": "when the trees",
+   "sentence": 6,
+   "startMs": 20820,
+   "endMs": 21840
+  },
+  {
+   "text": "were seven",
+   "sentence": 6,
+   "startMs": 21840,
+   "endMs": 22580
+  },
+  {
+   "text": "to ten years old.",
+   "sentence": 6,
+   "startMs": 22580,
+   "endMs": 23680
+  },
+  {
+   "text": "Snow could press",
+   "sentence": 7,
+   "startMs": 24280,
+   "endMs": 25280
+  },
+  {
+   "text": "a sapling flat",
+   "sentence": 7,
+   "startMs": 25280,
+   "endMs": 26320
+  },
+  {
+   "text": "but snow falls",
+   "sentence": 7,
+   "startMs": 26920,
+   "endMs": 27840
+  },
+  {
+   "text": "on every tree.",
+   "sentence": 7,
+   "startMs": 27840,
+   "endMs": 28720
+  },
+  {
+   "text": "Tanks could crush",
+   "sentence": 8,
+   "startMs": 29300,
+   "endMs": 30180
+  },
+  {
+   "text": "them but tanks",
+   "sentence": 8,
+   "startMs": 30180,
+   "endMs": 31160
+  },
+  {
+   "text": "leave chaos,",
+   "sentence": 8,
+   "startMs": 31160,
+   "endMs": 31660
+  },
+  {
+   "text": "not identical curves.",
+   "sentence": 8,
+   "startMs": 32120,
+   "endMs": 33080
+  },
+  {
+   "text": "So someone bent",
+   "sentence": 9,
+   "startMs": 33820,
+   "endMs": 35060
+  },
+  {
+   "text": "them on purpose",
+   "sentence": 9,
+   "startMs": 35060,
+   "endMs": 35940
+  },
+  {
+   "text": "while they were",
+   "sentence": 9,
+   "startMs": 35940,
+   "endMs": 36980
+  },
+  {
+   "text": "young and soft.",
+   "sentence": 9,
+   "startMs": 36980,
+   "endMs": 37840
+  },
+  {
+   "text": "Bend a sapling",
+   "sentence": 10,
+   "startMs": 38800,
+   "endMs": 39780
+  },
+  {
+   "text": "sideways, hold",
+   "sentence": 10,
+   "startMs": 39780,
+   "endMs": 41060
+  },
+  {
+   "text": "it down,",
+   "sentence": 10,
+   "startMs": 41060,
+   "endMs": 41520
+  },
+  {
+   "text": "and the wood sets like",
+   "sentence": 10,
+   "startMs": 41920,
+   "endMs": 43200
+  },
+  {
+   "text": "a bow.",
+   "sentence": 10,
+   "startMs": 43200,
+   "endMs": 43540
+  },
+  {
+   "text": "Curved timber like",
+   "sentence": 11,
+   "startMs": 44340,
+   "endMs": 45260
+  },
+  {
+   "text": "that built ships",
+   "sentence": 11,
+   "startMs": 45260,
+   "endMs": 46200
+  },
+  {
+   "text": "and chairs stronger",
+   "sentence": 11,
+   "startMs": 46200,
+   "endMs": 47680
+  },
+  {
+   "text": "than any cut curve.",
+   "sentence": 11,
+   "startMs": 47680,
+   "endMs": 48820
+  },
+  {
+   "text": "But war came,",
+   "sentence": 12,
+   "startMs": 49540,
+   "endMs": 50340
+  },
+  {
+   "text": "the records vanished,",
+   "sentence": 12,
+   "startMs": 50920,
+   "endMs": 51580
+  },
+  {
+   "text": "and the people",
+   "sentence": 12,
+   "startMs": 52280,
+   "endMs": 52780
+  },
+  {
+   "text": "who bent them",
+   "sentence": 12,
+   "startMs": 52780,
+   "endMs": 53420
+  },
+  {
+   "text": "never came back.",
+   "sentence": 12,
+   "startMs": 53420,
+   "endMs": 54720
+  },
+  {
+   "text": "Almost a century",
+   "sentence": 13,
+   "startMs": 55360,
+   "endMs": 56380
+  },
+  {
+   "text": "on, the forest",
+   "sentence": 13,
+   "startMs": 56380,
+   "endMs": 57380
+  },
+  {
+   "text": "still bends ships",
+   "sentence": 13,
+   "startMs": 57380,
+   "endMs": 58920
+  },
+  {
+   "text": "or chairs?",
+   "sentence": 13,
+   "startMs": 58920,
+   "endMs": 59660
+  },
+  {
+   "text": "What were they growing?",
+   "sentence": 13,
+   "startMs": 60260,
+   "endMs": 60720
+  }
+ ],
+ "sentenceBounds": [
+  [
+   0.0,
+   3.78
+  ],
+  [
+   4.314,
+   8.18
+  ],
+  [
+   8.76,
+   12.24
+  ],
+  [
+   12.824,
+   16.58
+  ],
+  [
+   17.246,
+   19.42
+  ],
+  [
+   20.154,
+   23.68
+  ],
+  [
+   24.49,
+   28.72
+  ],
+  [
+   29.313,
+   33.08
+  ],
+  [
+   33.772,
+   37.84
+  ],
+  [
+   38.579,
+   43.54
+  ],
+  [
+   44.187,
+   48.82
+  ],
+  [
+   49.411,
+   54.72
+  ],
+  [
+   55.39,
+   60.72
+  ]
+ ]
+}

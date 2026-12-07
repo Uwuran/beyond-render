@@ -1,0 +1,299 @@
+{
+ "sentences": [
+  {
+   "sentence": 1,
+   "text": "This forest doesn't grow up. It grows sideways \u2014 then up.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.27,
+     "raw_wpm": 140.51522248243563,
+     "f0_range_st": 12.58,
+     "rms_dyn_db": 6.73,
+     "longest_pause_s": 0.51,
+     "liveliness": 16.95
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 5.03,
+     "raw_wpm": 119.28429423459244,
+     "f0_range_st": 15.87,
+     "rms_dyn_db": 5.66,
+     "longest_pause_s": 0.79,
+     "liveliness": 18.82
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.22,
+   "start_sec": 0.0,
+   "dur_sec": 4.134,
+   "final_wpm": 145,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 2,
+   "text": "In Poland, four hundred pine trees all bend the same way.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.61,
+     "raw_wpm": 143.16702819956615,
+     "f0_range_st": 13.98,
+     "rms_dyn_db": 6.34,
+     "longest_pause_s": 0.38,
+     "liveliness": 18.3
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.083,
+   "start_sec": 4.314,
+   "dur_sec": 4.266,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 3,
+   "text": "Every trunk turns north, ninety degrees, just above the ground.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.19,
+     "raw_wpm": 143.19809069212408,
+     "f0_range_st": 14.54,
+     "rms_dyn_db": 5.96,
+     "longest_pause_s": 0.4,
+     "liveliness": 18.5
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.082,
+   "start_sec": 8.76,
+   "dur_sec": 3.884,
+   "final_wpm": 154,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 4,
+   "text": "Then it curves back up and grows straight \u2014 fifteen metres tall.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 3.94,
+     "raw_wpm": 167.51269035532997,
+     "f0_range_st": 18.89,
+     "rms_dyn_db": 6.63,
+     "longest_pause_s": 0.35,
+     "liveliness": 23.49
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.925,
+   "start_sec": 12.824,
+   "dur_sec": 4.242,
+   "final_wpm": 156,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 5,
+   "text": "And the trees around them? Perfectly straight.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 2.88,
+     "raw_wpm": 145.83333333333334,
+     "f0_range_st": 14.69,
+     "rms_dyn_db": 6.65,
+     "longest_pause_s": 0.37,
+     "liveliness": 19.28
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.063,
+   "start_sec": 17.246,
+   "dur_sec": 2.728,
+   "final_wpm": 154,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 6,
+   "text": "The bend happened when the trees were seven to ten years old.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 3.83,
+     "raw_wpm": 187.98955613577021,
+     "f0_range_st": 21.04,
+     "rms_dyn_db": 5.75,
+     "longest_pause_s": 0.13,
+     "liveliness": 25.38
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.92,
+   "start_sec": 20.154,
+   "dur_sec": 4.156,
+   "final_wpm": 173,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 7,
+   "text": "Snow could press a sapling flat \u2014 but snow falls on every tree.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.75,
+     "raw_wpm": 151.57894736842107,
+     "f0_range_st": 22.62,
+     "rms_dyn_db": 5.69,
+     "longest_pause_s": 0.65,
+     "liveliness": 25.87
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.023,
+   "start_sec": 24.49,
+   "dur_sec": 4.643,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 8,
+   "text": "Tanks could crush them \u2014 but tanks leave chaos, not identical curves.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 5.210958333333333,
+     "raw_wpm": 126.65616529269249,
+     "f0_range_st": 14.53,
+     "rms_dyn_db": 6.47,
+     "longest_pause_s": 0.58,
+     "liveliness": 18.55
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.22,
+   "start_sec": 29.313,
+   "dur_sec": 4.279,
+   "final_wpm": 154,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 9,
+   "text": "So someone bent them on purpose \u2014 while they were young and soft.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 5.0,
+     "raw_wpm": 144.0,
+     "f0_range_st": 13.15,
+     "rms_dyn_db": 5.38,
+     "longest_pause_s": 0.36,
+     "liveliness": 16.73
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.076,
+   "start_sec": 33.772,
+   "dur_sec": 4.627,
+   "final_wpm": 156,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 10,
+   "text": "Bend a sapling sideways, hold it down, and the wood sets like a bow.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 5.930958333333334,
+     "raw_wpm": 141.62972538164854,
+     "f0_range_st": 23.11,
+     "rms_dyn_db": 6.0,
+     "longest_pause_s": 0.43,
+     "liveliness": 27.05
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.094,
+   "start_sec": 38.579,
+   "dur_sec": 5.428,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 11,
+   "text": "Curved timber like that built ships and chairs \u2014 stronger than any cut curve.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 5.5709583333333335,
+     "raw_wpm": 140.0118172367112,
+     "f0_range_st": 15.9,
+     "rms_dyn_db": 6.27,
+     "longest_pause_s": 0.33,
+     "liveliness": 20.26
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.107,
+   "start_sec": 44.187,
+   "dur_sec": 5.044,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 12,
+   "text": "But war came, the records vanished, and the people who bent them never came back.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 5.730958333333334,
+     "raw_wpm": 157.0417978377671,
+     "f0_range_st": 13.99,
+     "rms_dyn_db": 6.36,
+     "longest_pause_s": 0.44,
+     "liveliness": 18.2
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 0.987,
+   "start_sec": 49.411,
+   "dur_sec": 5.799,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 13,
+   "text": "Almost a century on, the forest still bends \u2014 ships or chairs? What were they growing?",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 7.050958333333333,
+     "raw_wpm": 127.64222357480956,
+     "f0_range_st": 19.89,
+     "rms_dyn_db": 6.0,
+     "longest_pause_s": 0.43,
+     "liveliness": 23.82
+    },
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 7.6,
+     "raw_wpm": 118.42105263157896,
+     "f0_range_st": 14.84,
+     "rms_dyn_db": 6.56,
+     "longest_pause_s": 0.63,
+     "liveliness": 18.83
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.214,
+   "start_sec": 55.39,
+   "dur_sec": 5.814,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  }
+ ],
+ "total_sec": 61.204,
+ "gap_sec": 0.18,
+ "pause_sec": 0.0,
+ "pause_after_sentences": []
+}
