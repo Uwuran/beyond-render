@@ -361,7 +361,10 @@ const BeatB5 = ({frame}) => {
   const cold = ramp(f, cutAt, 16);
   if (f >= cutAt) {
     return (
-      <Stage frame={f - cutAt} dur={dur - cutAt} from={1.36} to={1.36} origin="50% 55%"
+      // Post-cut rebuttal shot: the CUT stays hard, but the shot itself
+      // now drifts in slowly (1.36 -> 1.44) — the locked 1.36 scale read
+      // as frozen (rolling-1s 0.10 at 39.5 s on run 1; Ep19 B6 precedent).
+      <Stage frame={f - cutAt} dur={dur - cutAt} from={1.36} to={1.44} origin="50% 55%"
         scene={(
           <>
             <Bg src="bgimg-ep18/plate-loaf.jpg" />
@@ -374,7 +377,7 @@ const BeatB5 = ({frame}) => {
             <div style={{fontFamily: FONT, fontWeight: 800, fontSize: 34, color: '#ff7a6a', background: 'rgba(20,6,6,0.90)', padding: '12px 20px', borderRadius: 10, border: '3px solid rgba(255,110,90,0.9)', transform: `rotate(-4deg) scale(${0.6 + 0.4 * Math.min(1, stamp)})`, opacity: Math.min(1, stamp), textAlign: 'center', lineHeight: 1.3}}>CAN'T DANCE<br />FOR DAYS</div>
           </div>
         )}
-        <Dust frame={f} count={18} speed={0.8} />
+        <Dust frame={f} count={30} speed={1.0} />
         <Haze frame={f} warm={false} />
       </Stage>
     );
