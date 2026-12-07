@@ -1,1508 +1,1498 @@
 {
- "totalSec": 60.017,
- "transcript": "In July 1518, a woman in Strasbourg stepped into the street and started dancing. Her name was Frau Troffea \u2014 and she couldn't stop. Within a week, thirty people danced beside her. By August, four hundred \u2014 dancing day and night, no music. The doctors had an answer: her blood was too hot. The cure? Dance it out. The city opened its guild halls. But the music didn't cure them \u2014 it fed them. Some collapsed where they stood. The dancing went on. One theory: poisoned bread \u2014 a fungus on the rye, close cousin to LSD. But poisoned people can't dance for days \u2014 the fungus fails the test. The other theory: fear itself \u2014 famine, plague, and a saint who could curse you to dance. This wasn't a party. This was a city dancing its terror out loud. By September, it stopped \u2014 as suddenly as it started. Five hundred years on, still no answer.",
+ "totalSec": 59.721,
+ "transcript": "In July 1518, a woman in Strasbourg stepped into the street and started dancing. Her name was Frau Trofea, and she couldn't stop. Within a week, 30 people danced beside her. By August, 400, dancing, day and night, no music. The doctors had an answer. Her blood was too hot. The cure? Dance it out. The city opened its guild halls. But the music didn't cure them. It fed them. Some collapsed where they stood. The dancing went on. One theory? Poisoned bread. A fungus on the rye. Close cousin to LSD. But poisons people can't dance for days. The fungus fails to test. The other theory? Fear itself. Famine, plague, and a saint who could curse you to dance. This wasn't a party. This was a city dancing its terror out loud. By September, it stopped. As suddenly as it started, 500 years on, still no answer.",
  "words": [
   {
    "word": "In",
    "start": 0.0,
-   "end": 0.387
+   "end": 0.36
   },
   {
    "word": "July",
-   "start": 0.387,
-   "end": 0.774
+   "start": 0.36,
+   "end": 0.52
   },
   {
    "word": "1518,",
-   "start": 0.774,
-   "end": 1.161
+   "start": 0.52,
+   "end": 1.5
   },
   {
    "word": "a",
-   "start": 1.161,
-   "end": 1.548
+   "start": 1.92,
+   "end": 2.1
   },
   {
    "word": "woman",
-   "start": 1.548,
-   "end": 1.935
+   "start": 2.1,
+   "end": 2.3
   },
   {
    "word": "in",
-   "start": 1.935,
-   "end": 2.323
+   "start": 2.3,
+   "end": 2.5
   },
   {
    "word": "Strasbourg",
-   "start": 2.323,
-   "end": 2.71
+   "start": 2.5,
+   "end": 3.0
   },
   {
    "word": "stepped",
-   "start": 2.71,
-   "end": 3.097
+   "start": 3.0,
+   "end": 3.4
   },
   {
    "word": "into",
-   "start": 3.097,
-   "end": 3.484
+   "start": 3.4,
+   "end": 3.66
   },
   {
    "word": "the",
-   "start": 3.484,
-   "end": 3.871
+   "start": 3.66,
+   "end": 3.78
   },
   {
    "word": "street",
-   "start": 3.871,
-   "end": 4.258
+   "start": 3.78,
+   "end": 4.06
   },
   {
    "word": "and",
-   "start": 4.258,
-   "end": 4.645
+   "start": 4.06,
+   "end": 4.38
   },
   {
    "word": "started",
-   "start": 4.645,
-   "end": 5.032
+   "start": 4.38,
+   "end": 4.72
   },
   {
    "word": "dancing.",
-   "start": 5.032,
-   "end": 5.419
+   "start": 4.72,
+   "end": 4.96
   },
   {
    "word": "Her",
-   "start": 5.599,
-   "end": 5.986
+   "start": 5.76,
+   "end": 5.88
   },
   {
    "word": "name",
-   "start": 5.986,
-   "end": 6.374
+   "start": 5.88,
+   "end": 6.14
   },
   {
    "word": "was",
-   "start": 6.374,
-   "end": 6.761
+   "start": 6.14,
+   "end": 6.5
   },
   {
    "word": "Frau",
-   "start": 6.761,
-   "end": 7.148
+   "start": 6.5,
+   "end": 6.92
   },
   {
-   "word": "Troffea",
-   "start": 7.148,
-   "end": 7.535
+   "word": "Trofea,",
+   "start": 6.92,
+   "end": 7.54
   },
   {
    "word": "and",
-   "start": 7.535,
-   "end": 7.922
+   "start": 7.76,
+   "end": 7.98
   },
   {
    "word": "she",
-   "start": 7.922,
-   "end": 8.309
+   "start": 7.98,
+   "end": 8.22
   },
   {
    "word": "couldn't",
-   "start": 8.309,
-   "end": 8.696
+   "start": 8.22,
+   "end": 8.7
   },
   {
    "word": "stop.",
-   "start": 8.696,
-   "end": 9.083
+   "start": 8.7,
+   "end": 9.02
   },
   {
    "word": "Within",
-   "start": 9.263,
-   "end": 9.65
+   "start": 9.74,
+   "end": 9.94
   },
   {
    "word": "a",
-   "start": 9.65,
-   "end": 10.037
+   "start": 9.94,
+   "end": 10.16
   },
   {
    "word": "week,",
-   "start": 10.037,
-   "end": 10.425
+   "start": 10.16,
+   "end": 10.42
   },
   {
-   "word": "thirty",
-   "start": 10.425,
-   "end": 10.812
+   "word": "30",
+   "start": 10.68,
+   "end": 11.0
   },
   {
    "word": "people",
-   "start": 10.812,
-   "end": 11.199
+   "start": 11.0,
+   "end": 11.54
   },
   {
    "word": "danced",
-   "start": 11.199,
-   "end": 11.586
+   "start": 11.54,
+   "end": 11.78
   },
   {
    "word": "beside",
-   "start": 11.586,
-   "end": 11.973
+   "start": 11.78,
+   "end": 12.06
   },
   {
    "word": "her.",
-   "start": 11.973,
-   "end": 12.36
+   "start": 12.06,
+   "end": 12.38
   },
   {
    "word": "By",
-   "start": 12.54,
-   "end": 12.927
+   "start": 13.18,
+   "end": 13.2
   },
   {
    "word": "August,",
-   "start": 12.927,
-   "end": 13.314
+   "start": 13.2,
+   "end": 13.5
   },
   {
-   "word": "four",
-   "start": 13.314,
-   "end": 13.701
+   "word": "400,",
+   "start": 13.8,
+   "end": 14.04
   },
   {
-   "word": "hundred",
-   "start": 13.701,
-   "end": 14.088
-  },
-  {
-   "word": "dancing",
-   "start": 14.088,
-   "end": 14.475
+   "word": "dancing,",
+   "start": 14.54,
+   "end": 14.88
   },
   {
    "word": "day",
-   "start": 14.475,
-   "end": 14.863
+   "start": 15.34,
+   "end": 15.4
   },
   {
    "word": "and",
-   "start": 14.863,
-   "end": 15.25
+   "start": 15.4,
+   "end": 15.54
   },
   {
    "word": "night,",
-   "start": 15.25,
-   "end": 15.637
+   "start": 15.54,
+   "end": 15.74
   },
   {
    "word": "no",
-   "start": 15.637,
-   "end": 16.024
+   "start": 16.06,
+   "end": 16.28
   },
   {
    "word": "music.",
-   "start": 16.024,
-   "end": 16.411
+   "start": 16.28,
+   "end": 16.58
   },
   {
    "word": "The",
-   "start": 16.591,
-   "end": 16.978
+   "start": 17.14,
+   "end": 17.24
   },
   {
    "word": "doctors",
-   "start": 16.978,
-   "end": 17.365
+   "start": 17.24,
+   "end": 17.54
   },
   {
    "word": "had",
-   "start": 17.365,
-   "end": 17.752
+   "start": 17.54,
+   "end": 17.82
   },
   {
    "word": "an",
-   "start": 17.752,
-   "end": 18.139
-  },
-  {
-   "word": "answer:",
-   "start": 18.139,
-   "end": 18.526
-  },
-  {
-   "word": "her",
-   "start": 18.526,
-   "end": 18.914
-  },
-  {
-   "word": "blood",
-   "start": 18.914,
-   "end": 19.301
-  },
-  {
-   "word": "was",
-   "start": 19.301,
-   "end": 19.688
-  },
-  {
-   "word": "too",
-   "start": 19.688,
-   "end": 20.075
-  },
-  {
-   "word": "hot.",
-   "start": 20.075,
-   "end": 20.462
-  },
-  {
-   "word": "The",
-   "start": 20.642,
-   "end": 21.029
-  },
-  {
-   "word": "cure?",
-   "start": 21.029,
-   "end": 21.416
-  },
-  {
-   "word": "Dance",
-   "start": 21.416,
-   "end": 21.803
-  },
-  {
-   "word": "it",
-   "start": 21.803,
-   "end": 22.19
-  },
-  {
-   "word": "out.",
-   "start": 22.19,
-   "end": 22.577
-  },
-  {
-   "word": "The",
-   "start": 22.577,
-   "end": 22.965
-  },
-  {
-   "word": "city",
-   "start": 22.965,
-   "end": 23.352
-  },
-  {
-   "word": "opened",
-   "start": 23.352,
-   "end": 23.739
-  },
-  {
-   "word": "its",
-   "start": 23.739,
-   "end": 24.126
-  },
-  {
-   "word": "guild",
-   "start": 24.126,
-   "end": 24.513
-  },
-  {
-   "word": "halls.",
-   "start": 24.513,
-   "end": 24.9
-  },
-  {
-   "word": "But",
-   "start": 25.08,
-   "end": 25.467
-  },
-  {
-   "word": "the",
-   "start": 25.467,
-   "end": 25.854
-  },
-  {
-   "word": "music",
-   "start": 25.854,
-   "end": 26.241
-  },
-  {
-   "word": "didn't",
-   "start": 26.241,
-   "end": 26.628
-  },
-  {
-   "word": "cure",
-   "start": 26.628,
-   "end": 27.015
-  },
-  {
-   "word": "them",
-   "start": 27.015,
-   "end": 27.403
-  },
-  {
-   "word": "it",
-   "start": 27.403,
-   "end": 27.79
-  },
-  {
-   "word": "fed",
-   "start": 27.79,
-   "end": 28.177
-  },
-  {
-   "word": "them.",
-   "start": 28.177,
-   "end": 28.564
-  },
-  {
-   "word": "Some",
-   "start": 28.744,
-   "end": 29.131
-  },
-  {
-   "word": "collapsed",
-   "start": 29.131,
-   "end": 29.518
-  },
-  {
-   "word": "where",
-   "start": 29.518,
-   "end": 29.905
-  },
-  {
-   "word": "they",
-   "start": 29.905,
-   "end": 30.292
-  },
-  {
-   "word": "stood.",
-   "start": 30.292,
-   "end": 30.679
-  },
-  {
-   "word": "The",
-   "start": 30.679,
-   "end": 31.066
-  },
-  {
-   "word": "dancing",
-   "start": 31.066,
-   "end": 31.454
-  },
-  {
-   "word": "went",
-   "start": 31.454,
-   "end": 31.841
-  },
-  {
-   "word": "on.",
-   "start": 31.841,
-   "end": 32.228
-  },
-  {
-   "word": "One",
-   "start": 32.408,
-   "end": 32.795
-  },
-  {
-   "word": "theory:",
-   "start": 32.795,
-   "end": 33.182
-  },
-  {
-   "word": "poisoned",
-   "start": 33.182,
-   "end": 33.569
-  },
-  {
-   "word": "bread",
-   "start": 33.569,
-   "end": 33.956
-  },
-  {
-   "word": "a",
-   "start": 33.956,
-   "end": 34.343
-  },
-  {
-   "word": "fungus",
-   "start": 34.343,
-   "end": 34.73
-  },
-  {
-   "word": "on",
-   "start": 34.73,
-   "end": 35.117
-  },
-  {
-   "word": "the",
-   "start": 35.117,
-   "end": 35.505
-  },
-  {
-   "word": "rye,",
-   "start": 35.505,
-   "end": 35.892
-  },
-  {
-   "word": "close",
-   "start": 35.892,
-   "end": 36.279
-  },
-  {
-   "word": "cousin",
-   "start": 36.279,
-   "end": 36.666
-  },
-  {
-   "word": "to",
-   "start": 36.666,
-   "end": 37.053
-  },
-  {
-   "word": "LSD.",
-   "start": 37.053,
-   "end": 37.44
-  },
-  {
-   "word": "But",
-   "start": 37.62,
-   "end": 38.007
-  },
-  {
-   "word": "poisoned",
-   "start": 38.007,
-   "end": 38.394
-  },
-  {
-   "word": "people",
-   "start": 38.394,
-   "end": 38.781
-  },
-  {
-   "word": "can't",
-   "start": 38.781,
-   "end": 39.168
-  },
-  {
-   "word": "dance",
-   "start": 39.168,
-   "end": 39.555
-  },
-  {
-   "word": "for",
-   "start": 39.555,
-   "end": 39.943
-  },
-  {
-   "word": "days",
-   "start": 39.943,
-   "end": 40.33
-  },
-  {
-   "word": "the",
-   "start": 40.33,
-   "end": 40.717
-  },
-  {
-   "word": "fungus",
-   "start": 40.717,
-   "end": 41.104
-  },
-  {
-   "word": "fails",
-   "start": 41.104,
-   "end": 41.491
-  },
-  {
-   "word": "the",
-   "start": 41.491,
-   "end": 41.878
-  },
-  {
-   "word": "test.",
-   "start": 41.878,
-   "end": 42.265
-  },
-  {
-   "word": "The",
-   "start": 42.445,
-   "end": 42.808
-  },
-  {
-   "word": "other",
-   "start": 42.808,
-   "end": 43.171
-  },
-  {
-   "word": "theory:",
-   "start": 43.171,
-   "end": 43.534
-  },
-  {
-   "word": "fear",
-   "start": 43.534,
-   "end": 43.897
-  },
-  {
-   "word": "itself",
-   "start": 43.897,
-   "end": 44.26
-  },
-  {
-   "word": "famine,",
-   "start": 44.26,
-   "end": 44.623
-  },
-  {
-   "word": "plague,",
-   "start": 44.623,
-   "end": 44.985
-  },
-  {
-   "word": "and",
-   "start": 44.985,
-   "end": 45.348
-  },
-  {
-   "word": "a",
-   "start": 45.348,
-   "end": 45.711
-  },
-  {
-   "word": "saint",
-   "start": 45.711,
-   "end": 46.074
-  },
-  {
-   "word": "who",
-   "start": 46.074,
-   "end": 46.437
-  },
-  {
-   "word": "could",
-   "start": 46.437,
-   "end": 46.8
-  },
-  {
-   "word": "curse",
-   "start": 46.8,
-   "end": 47.163
-  },
-  {
-   "word": "you",
-   "start": 47.163,
-   "end": 47.526
-  },
-  {
-   "word": "to",
-   "start": 47.526,
-   "end": 47.889
-  },
-  {
-   "word": "dance.",
-   "start": 47.889,
-   "end": 48.252
-  },
-  {
-   "word": "This",
-   "start": 48.432,
-   "end": 48.819
-  },
-  {
-   "word": "wasn't",
-   "start": 48.819,
-   "end": 49.206
-  },
-  {
-   "word": "a",
-   "start": 49.206,
-   "end": 49.593
-  },
-  {
-   "word": "party.",
-   "start": 49.593,
-   "end": 49.98
-  },
-  {
-   "word": "This",
-   "start": 49.98,
-   "end": 50.367
-  },
-  {
-   "word": "was",
-   "start": 50.367,
-   "end": 50.754
-  },
-  {
-   "word": "a",
-   "start": 50.754,
-   "end": 51.141
-  },
-  {
-   "word": "city",
-   "start": 51.141,
-   "end": 51.528
-  },
-  {
-   "word": "dancing",
-   "start": 51.528,
-   "end": 51.915
-  },
-  {
-   "word": "its",
-   "start": 51.915,
-   "end": 52.303
-  },
-  {
-   "word": "terror",
-   "start": 52.303,
-   "end": 52.69
-  },
-  {
-   "word": "out",
-   "start": 52.69,
-   "end": 53.077
-  },
-  {
-   "word": "loud.",
-   "start": 53.077,
-   "end": 53.464
-  },
-  {
-   "word": "By",
-   "start": 53.644,
-   "end": 54.031
-  },
-  {
-   "word": "September,",
-   "start": 54.031,
-   "end": 54.418
-  },
-  {
-   "word": "it",
-   "start": 54.418,
-   "end": 54.805
-  },
-  {
-   "word": "stopped",
-   "start": 54.805,
-   "end": 55.192
-  },
-  {
-   "word": "as",
-   "start": 55.192,
-   "end": 55.579
-  },
-  {
-   "word": "suddenly",
-   "start": 55.579,
-   "end": 55.966
-  },
-  {
-   "word": "as",
-   "start": 55.966,
-   "end": 56.354
-  },
-  {
-   "word": "it",
-   "start": 56.354,
-   "end": 56.741
-  },
-  {
-   "word": "started.",
-   "start": 56.741,
-   "end": 57.128
-  },
-  {
-   "word": "Five",
-   "start": 57.128,
-   "end": 57.515
-  },
-  {
-   "word": "hundred",
-   "start": 57.515,
-   "end": 57.902
-  },
-  {
-   "word": "years",
-   "start": 57.902,
-   "end": 58.289
-  },
-  {
-   "word": "on,",
-   "start": 58.289,
-   "end": 58.676
-  },
-  {
-   "word": "still",
-   "start": 58.676,
-   "end": 59.063
-  },
-  {
-   "word": "no",
-   "start": 59.063,
-   "end": 59.45
+   "start": 17.82,
+   "end": 17.92
   },
   {
    "word": "answer.",
-   "start": 59.45,
-   "end": 59.837
+   "start": 17.92,
+   "end": 18.3
+  },
+  {
+   "word": "Her",
+   "start": 18.98,
+   "end": 19.02
+  },
+  {
+   "word": "blood",
+   "start": 19.02,
+   "end": 19.34
+  },
+  {
+   "word": "was",
+   "start": 19.34,
+   "end": 19.66
+  },
+  {
+   "word": "too",
+   "start": 19.66,
+   "end": 19.94
+  },
+  {
+   "word": "hot.",
+   "start": 19.94,
+   "end": 20.28
+  },
+  {
+   "word": "The",
+   "start": 21.12,
+   "end": 21.2
+  },
+  {
+   "word": "cure?",
+   "start": 21.2,
+   "end": 21.4
+  },
+  {
+   "word": "Dance",
+   "start": 22.1,
+   "end": 22.16
+  },
+  {
+   "word": "it",
+   "start": 22.16,
+   "end": 22.44
+  },
+  {
+   "word": "out.",
+   "start": 22.44,
+   "end": 22.58
+  },
+  {
+   "word": "The",
+   "start": 23.04,
+   "end": 23.16
+  },
+  {
+   "word": "city",
+   "start": 23.16,
+   "end": 23.38
+  },
+  {
+   "word": "opened",
+   "start": 23.38,
+   "end": 23.74
+  },
+  {
+   "word": "its",
+   "start": 23.74,
+   "end": 24.0
+  },
+  {
+   "word": "guild",
+   "start": 24.0,
+   "end": 24.16
+  },
+  {
+   "word": "halls.",
+   "start": 24.16,
+   "end": 24.44
+  },
+  {
+   "word": "But",
+   "start": 25.2,
+   "end": 25.24
+  },
+  {
+   "word": "the",
+   "start": 25.24,
+   "end": 25.38
+  },
+  {
+   "word": "music",
+   "start": 25.38,
+   "end": 25.64
+  },
+  {
+   "word": "didn't",
+   "start": 25.64,
+   "end": 26.1
+  },
+  {
+   "word": "cure",
+   "start": 26.1,
+   "end": 26.42
+  },
+  {
+   "word": "them.",
+   "start": 26.42,
+   "end": 26.74
+  },
+  {
+   "word": "It",
+   "start": 27.2,
+   "end": 27.38
+  },
+  {
+   "word": "fed",
+   "start": 27.38,
+   "end": 27.7
+  },
+  {
+   "word": "them.",
+   "start": 27.7,
+   "end": 28.06
+  },
+  {
+   "word": "Some",
+   "start": 28.06,
+   "end": 28.76
+  },
+  {
+   "word": "collapsed",
+   "start": 28.76,
+   "end": 29.18
+  },
+  {
+   "word": "where",
+   "start": 29.18,
+   "end": 29.52
+  },
+  {
+   "word": "they",
+   "start": 29.52,
+   "end": 29.64
+  },
+  {
+   "word": "stood.",
+   "start": 29.64,
+   "end": 29.96
+  },
+  {
+   "word": "The",
+   "start": 30.62,
+   "end": 30.64
+  },
+  {
+   "word": "dancing",
+   "start": 30.64,
+   "end": 30.88
+  },
+  {
+   "word": "went",
+   "start": 30.88,
+   "end": 31.24
+  },
+  {
+   "word": "on.",
+   "start": 31.24,
+   "end": 31.54
+  },
+  {
+   "word": "One",
+   "start": 32.24,
+   "end": 32.38
+  },
+  {
+   "word": "theory?",
+   "start": 32.38,
+   "end": 32.66
+  },
+  {
+   "word": "Poisoned",
+   "start": 33.04,
+   "end": 33.58
+  },
+  {
+   "word": "bread.",
+   "start": 33.58,
+   "end": 33.78
+  },
+  {
+   "word": "A",
+   "start": 34.38,
+   "end": 34.42
+  },
+  {
+   "word": "fungus",
+   "start": 34.42,
+   "end": 34.64
+  },
+  {
+   "word": "on",
+   "start": 34.64,
+   "end": 34.88
+  },
+  {
+   "word": "the",
+   "start": 34.88,
+   "end": 35.0
+  },
+  {
+   "word": "rye.",
+   "start": 35.0,
+   "end": 35.18
+  },
+  {
+   "word": "Close",
+   "start": 35.58,
+   "end": 35.72
+  },
+  {
+   "word": "cousin",
+   "start": 35.72,
+   "end": 36.02
+  },
+  {
+   "word": "to",
+   "start": 36.02,
+   "end": 36.3
+  },
+  {
+   "word": "LSD.",
+   "start": 36.3,
+   "end": 36.52
+  },
+  {
+   "word": "But",
+   "start": 37.46,
+   "end": 37.62
+  },
+  {
+   "word": "poisons",
+   "start": 37.62,
+   "end": 37.94
+  },
+  {
+   "word": "people",
+   "start": 37.94,
+   "end": 38.44
+  },
+  {
+   "word": "can't",
+   "start": 38.44,
+   "end": 38.92
+  },
+  {
+   "word": "dance",
+   "start": 38.92,
+   "end": 39.14
+  },
+  {
+   "word": "for",
+   "start": 39.14,
+   "end": 39.44
+  },
+  {
+   "word": "days.",
+   "start": 39.44,
+   "end": 39.66
+  },
+  {
+   "word": "The",
+   "start": 40.38,
+   "end": 40.42
+  },
+  {
+   "word": "fungus",
+   "start": 40.42,
+   "end": 40.64
+  },
+  {
+   "word": "fails",
+   "start": 40.64,
+   "end": 41.02
+  },
+  {
+   "word": "to",
+   "start": 41.02,
+   "end": 41.3
+  },
+  {
+   "word": "test.",
+   "start": 41.3,
+   "end": 41.52
+  },
+  {
+   "word": "The",
+   "start": 42.3,
+   "end": 42.36
+  },
+  {
+   "word": "other",
+   "start": 42.36,
+   "end": 42.52
+  },
+  {
+   "word": "theory?",
+   "start": 42.52,
+   "end": 42.78
+  },
+  {
+   "word": "Fear",
+   "start": 43.48,
+   "end": 43.54
+  },
+  {
+   "word": "itself.",
+   "start": 43.54,
+   "end": 43.9
+  },
+  {
+   "word": "Famine,",
+   "start": 44.9,
+   "end": 45.08
+  },
+  {
+   "word": "plague,",
+   "start": 45.52,
+   "end": 45.6
+  },
+  {
+   "word": "and",
+   "start": 46.08,
+   "end": 46.08
+  },
+  {
+   "word": "a",
+   "start": 46.08,
+   "end": 46.14
+  },
+  {
+   "word": "saint",
+   "start": 46.14,
+   "end": 46.38
+  },
+  {
+   "word": "who",
+   "start": 46.38,
+   "end": 46.6
+  },
+  {
+   "word": "could",
+   "start": 46.6,
+   "end": 46.7
+  },
+  {
+   "word": "curse",
+   "start": 46.7,
+   "end": 46.96
+  },
+  {
+   "word": "you",
+   "start": 46.96,
+   "end": 47.22
+  },
+  {
+   "word": "to",
+   "start": 47.22,
+   "end": 47.38
+  },
+  {
+   "word": "dance.",
+   "start": 47.38,
+   "end": 47.56
+  },
+  {
+   "word": "This",
+   "start": 48.46,
+   "end": 48.7
+  },
+  {
+   "word": "wasn't",
+   "start": 48.7,
+   "end": 49.04
+  },
+  {
+   "word": "a",
+   "start": 49.04,
+   "end": 49.12
+  },
+  {
+   "word": "party.",
+   "start": 49.12,
+   "end": 49.4
+  },
+  {
+   "word": "This",
+   "start": 50.0,
+   "end": 50.2
+  },
+  {
+   "word": "was",
+   "start": 50.2,
+   "end": 50.36
+  },
+  {
+   "word": "a",
+   "start": 50.36,
+   "end": 50.5
+  },
+  {
+   "word": "city",
+   "start": 50.5,
+   "end": 50.84
+  },
+  {
+   "word": "dancing",
+   "start": 50.84,
+   "end": 51.32
+  },
+  {
+   "word": "its",
+   "start": 51.32,
+   "end": 51.7
+  },
+  {
+   "word": "terror",
+   "start": 51.7,
+   "end": 52.12
+  },
+  {
+   "word": "out",
+   "start": 52.12,
+   "end": 52.44
+  },
+  {
+   "word": "loud.",
+   "start": 52.44,
+   "end": 52.72
+  },
+  {
+   "word": "By",
+   "start": 53.42,
+   "end": 53.58
+  },
+  {
+   "word": "September,",
+   "start": 53.58,
+   "end": 53.86
+  },
+  {
+   "word": "it",
+   "start": 54.44,
+   "end": 54.54
+  },
+  {
+   "word": "stopped.",
+   "start": 54.54,
+   "end": 54.8
+  },
+  {
+   "word": "As",
+   "start": 55.64,
+   "end": 55.66
+  },
+  {
+   "word": "suddenly",
+   "start": 55.66,
+   "end": 55.98
+  },
+  {
+   "word": "as",
+   "start": 55.98,
+   "end": 56.28
+  },
+  {
+   "word": "it",
+   "start": 56.28,
+   "end": 56.38
+  },
+  {
+   "word": "started,",
+   "start": 56.38,
+   "end": 56.66
+  },
+  {
+   "word": "500",
+   "start": 56.66,
+   "end": 57.68
+  },
+  {
+   "word": "years",
+   "start": 57.68,
+   "end": 58.02
+  },
+  {
+   "word": "on,",
+   "start": 58.02,
+   "end": 58.24
+  },
+  {
+   "word": "still",
+   "start": 58.58,
+   "end": 58.88
+  },
+  {
+   "word": "no",
+   "start": 58.88,
+   "end": 59.06
+  },
+  {
+   "word": "answer.",
+   "start": 59.06,
+   "end": 59.34
   }
  ],
  "alignedWords": [
   {
    "word": "In",
    "start": 0.0,
-   "end": 0.387
+   "end": 0.36
   },
   {
    "word": "July",
-   "start": 0.387,
-   "end": 0.774
+   "start": 0.36,
+   "end": 0.52
   },
   {
    "word": "1518,",
-   "start": 0.774,
-   "end": 1.161
+   "start": 0.52,
+   "end": 1.5
   },
   {
    "word": "a",
-   "start": 1.161,
-   "end": 1.548
+   "start": 1.92,
+   "end": 2.1
   },
   {
    "word": "woman",
-   "start": 1.548,
-   "end": 1.935
+   "start": 2.1,
+   "end": 2.3
   },
   {
    "word": "in",
-   "start": 1.935,
-   "end": 2.323
+   "start": 2.3,
+   "end": 2.5
   },
   {
    "word": "Strasbourg",
-   "start": 2.323,
-   "end": 2.71
+   "start": 2.5,
+   "end": 3.0
   },
   {
    "word": "stepped",
-   "start": 2.71,
-   "end": 3.097
+   "start": 3.0,
+   "end": 3.4
   },
   {
    "word": "into",
-   "start": 3.097,
-   "end": 3.484
+   "start": 3.4,
+   "end": 3.66
   },
   {
    "word": "the",
-   "start": 3.484,
-   "end": 3.871
+   "start": 3.66,
+   "end": 3.78
   },
   {
    "word": "street",
-   "start": 3.871,
-   "end": 4.258
+   "start": 3.78,
+   "end": 4.06
   },
   {
    "word": "and",
-   "start": 4.258,
-   "end": 4.645
+   "start": 4.06,
+   "end": 4.38
   },
   {
    "word": "started",
-   "start": 4.645,
-   "end": 5.032
+   "start": 4.38,
+   "end": 4.72
   },
   {
    "word": "dancing.",
-   "start": 5.032,
-   "end": 5.419
+   "start": 4.72,
+   "end": 4.96
   },
   {
    "word": "Her",
-   "start": 5.599,
-   "end": 5.986
+   "start": 5.76,
+   "end": 5.88
   },
   {
    "word": "name",
-   "start": 5.986,
-   "end": 6.374
+   "start": 5.88,
+   "end": 6.14
   },
   {
    "word": "was",
-   "start": 6.374,
-   "end": 6.761
+   "start": 6.14,
+   "end": 6.5
   },
   {
    "word": "Frau",
-   "start": 6.761,
-   "end": 7.148
+   "start": 6.5,
+   "end": 6.92
   },
   {
    "word": "Troffea",
-   "start": 7.148,
-   "end": 7.535
+   "start": 6.92,
+   "end": 7.54
   },
   {
    "word": "and",
-   "start": 7.535,
-   "end": 7.922
+   "start": 7.76,
+   "end": 7.98
   },
   {
    "word": "she",
-   "start": 7.922,
-   "end": 8.309
+   "start": 7.98,
+   "end": 8.22
   },
   {
    "word": "couldn't",
-   "start": 8.309,
-   "end": 8.696
+   "start": 8.22,
+   "end": 8.7
   },
   {
    "word": "stop.",
-   "start": 8.696,
-   "end": 9.083
+   "start": 8.7,
+   "end": 9.02
   },
   {
    "word": "Within",
-   "start": 9.263,
-   "end": 9.65
+   "start": 9.583,
+   "end": 9.94
   },
   {
    "word": "a",
-   "start": 9.65,
-   "end": 10.037
+   "start": 9.94,
+   "end": 10.16
   },
   {
    "word": "week,",
-   "start": 10.037,
-   "end": 10.425
+   "start": 10.16,
+   "end": 10.42
   },
   {
    "word": "thirty",
-   "start": 10.425,
-   "end": 10.812
+   "start": 10.68,
+   "end": 11.0
   },
   {
    "word": "people",
-   "start": 10.812,
-   "end": 11.199
+   "start": 11.0,
+   "end": 11.54
   },
   {
    "word": "danced",
-   "start": 11.199,
-   "end": 11.586
+   "start": 11.54,
+   "end": 11.78
   },
   {
    "word": "beside",
-   "start": 11.586,
-   "end": 11.973
+   "start": 11.78,
+   "end": 12.06
   },
   {
    "word": "her.",
-   "start": 11.973,
-   "end": 12.36
+   "start": 12.06,
+   "end": 12.38
   },
   {
    "word": "By",
-   "start": 12.54,
-   "end": 12.927
+   "start": 12.915,
+   "end": 13.2
   },
   {
    "word": "August,",
-   "start": 12.927,
-   "end": 13.314
+   "start": 13.2,
+   "end": 13.5
   },
   {
    "word": "four",
-   "start": 13.314,
-   "end": 13.701
+   "start": 13.8,
+   "end": 13.887
   },
   {
    "word": "hundred",
-   "start": 13.701,
-   "end": 14.088
+   "start": 13.887,
+   "end": 14.04
   },
   {
    "word": "dancing",
-   "start": 14.088,
-   "end": 14.475
+   "start": 14.54,
+   "end": 14.88
   },
   {
    "word": "day",
-   "start": 14.475,
-   "end": 14.863
+   "start": 15.34,
+   "end": 15.4
   },
   {
    "word": "and",
-   "start": 14.863,
-   "end": 15.25
+   "start": 15.4,
+   "end": 15.54
   },
   {
    "word": "night,",
-   "start": 15.25,
-   "end": 15.637
+   "start": 15.54,
+   "end": 15.74
   },
   {
    "word": "no",
-   "start": 15.637,
-   "end": 16.024
+   "start": 16.06,
+   "end": 16.28
   },
   {
    "word": "music.",
-   "start": 16.024,
-   "end": 16.411
+   "start": 16.28,
+   "end": 16.58
   },
   {
    "word": "The",
-   "start": 16.591,
-   "end": 16.978
+   "start": 17.14,
+   "end": 17.24
   },
   {
    "word": "doctors",
-   "start": 16.978,
-   "end": 17.365
+   "start": 17.24,
+   "end": 17.54
   },
   {
    "word": "had",
-   "start": 17.365,
-   "end": 17.752
+   "start": 17.54,
+   "end": 17.82
   },
   {
    "word": "an",
-   "start": 17.752,
-   "end": 18.139
+   "start": 17.82,
+   "end": 17.92
   },
   {
    "word": "answer:",
-   "start": 18.139,
-   "end": 18.526
+   "start": 17.92,
+   "end": 18.3
   },
   {
    "word": "her",
-   "start": 18.526,
-   "end": 18.914
+   "start": 18.98,
+   "end": 19.02
   },
   {
    "word": "blood",
-   "start": 18.914,
-   "end": 19.301
+   "start": 19.02,
+   "end": 19.34
   },
   {
    "word": "was",
-   "start": 19.301,
-   "end": 19.688
+   "start": 19.34,
+   "end": 19.66
   },
   {
    "word": "too",
-   "start": 19.688,
-   "end": 20.075
+   "start": 19.66,
+   "end": 19.94
   },
   {
    "word": "hot.",
-   "start": 20.075,
-   "end": 20.462
+   "start": 19.94,
+   "end": 20.28
   },
   {
    "word": "The",
-   "start": 20.642,
-   "end": 21.029
+   "start": 21.12,
+   "end": 21.2
   },
   {
    "word": "cure?",
-   "start": 21.029,
-   "end": 21.416
+   "start": 21.2,
+   "end": 21.4
   },
   {
    "word": "Dance",
-   "start": 21.416,
-   "end": 21.803
+   "start": 22.1,
+   "end": 22.16
   },
   {
    "word": "it",
-   "start": 21.803,
-   "end": 22.19
+   "start": 22.16,
+   "end": 22.44
   },
   {
    "word": "out.",
-   "start": 22.19,
-   "end": 22.577
+   "start": 22.44,
+   "end": 22.58
   },
   {
    "word": "The",
-   "start": 22.577,
-   "end": 22.965
+   "start": 23.04,
+   "end": 23.16
   },
   {
    "word": "city",
-   "start": 22.965,
-   "end": 23.352
+   "start": 23.16,
+   "end": 23.38
   },
   {
    "word": "opened",
-   "start": 23.352,
-   "end": 23.739
+   "start": 23.38,
+   "end": 23.74
   },
   {
    "word": "its",
-   "start": 23.739,
-   "end": 24.126
+   "start": 23.74,
+   "end": 24.0
   },
   {
    "word": "guild",
-   "start": 24.126,
-   "end": 24.513
+   "start": 24.0,
+   "end": 24.16
   },
   {
    "word": "halls.",
-   "start": 24.513,
-   "end": 24.9
+   "start": 24.16,
+   "end": 24.44
   },
   {
    "word": "But",
-   "start": 25.08,
-   "end": 25.467
+   "start": 25.2,
+   "end": 25.24
   },
   {
    "word": "the",
-   "start": 25.467,
-   "end": 25.854
+   "start": 25.24,
+   "end": 25.38
   },
   {
    "word": "music",
-   "start": 25.854,
-   "end": 26.241
+   "start": 25.38,
+   "end": 25.64
   },
   {
    "word": "didn't",
-   "start": 26.241,
-   "end": 26.628
+   "start": 25.64,
+   "end": 26.1
   },
   {
    "word": "cure",
-   "start": 26.628,
-   "end": 27.015
+   "start": 26.1,
+   "end": 26.42
   },
   {
    "word": "them",
-   "start": 27.015,
-   "end": 27.403
+   "start": 26.42,
+   "end": 26.74
   },
   {
    "word": "it",
-   "start": 27.403,
-   "end": 27.79
+   "start": 27.2,
+   "end": 27.38
   },
   {
    "word": "fed",
-   "start": 27.79,
-   "end": 28.177
+   "start": 27.38,
+   "end": 27.7
   },
   {
    "word": "them.",
-   "start": 28.177,
-   "end": 28.564
+   "start": 27.7,
+   "end": 28.06
   },
   {
    "word": "Some",
-   "start": 28.744,
-   "end": 29.131
+   "start": 28.583,
+   "end": 28.76
   },
   {
    "word": "collapsed",
-   "start": 29.131,
-   "end": 29.518
+   "start": 28.76,
+   "end": 29.18
   },
   {
    "word": "where",
-   "start": 29.518,
-   "end": 29.905
+   "start": 29.18,
+   "end": 29.52
   },
   {
    "word": "they",
-   "start": 29.905,
-   "end": 30.292
+   "start": 29.52,
+   "end": 29.64
   },
   {
    "word": "stood.",
-   "start": 30.292,
-   "end": 30.679
+   "start": 29.64,
+   "end": 29.96
   },
   {
    "word": "The",
-   "start": 30.679,
-   "end": 31.066
+   "start": 30.62,
+   "end": 30.64
   },
   {
    "word": "dancing",
-   "start": 31.066,
-   "end": 31.454
+   "start": 30.64,
+   "end": 30.88
   },
   {
    "word": "went",
-   "start": 31.454,
-   "end": 31.841
+   "start": 30.88,
+   "end": 31.24
   },
   {
    "word": "on.",
-   "start": 31.841,
-   "end": 32.228
+   "start": 31.24,
+   "end": 31.54
   },
   {
    "word": "One",
-   "start": 32.408,
-   "end": 32.795
+   "start": 32.24,
+   "end": 32.38
   },
   {
    "word": "theory:",
-   "start": 32.795,
-   "end": 33.182
+   "start": 32.38,
+   "end": 32.66
   },
   {
    "word": "poisoned",
-   "start": 33.182,
-   "end": 33.569
+   "start": 33.04,
+   "end": 33.58
   },
   {
    "word": "bread",
-   "start": 33.569,
-   "end": 33.956
+   "start": 33.58,
+   "end": 33.78
   },
   {
    "word": "a",
-   "start": 33.956,
-   "end": 34.343
+   "start": 34.38,
+   "end": 34.42
   },
   {
    "word": "fungus",
-   "start": 34.343,
-   "end": 34.73
+   "start": 34.42,
+   "end": 34.64
   },
   {
    "word": "on",
-   "start": 34.73,
-   "end": 35.117
+   "start": 34.64,
+   "end": 34.88
   },
   {
    "word": "the",
-   "start": 35.117,
-   "end": 35.505
+   "start": 34.88,
+   "end": 35.0
   },
   {
    "word": "rye,",
-   "start": 35.505,
-   "end": 35.892
+   "start": 35.0,
+   "end": 35.18
   },
   {
    "word": "close",
-   "start": 35.892,
-   "end": 36.279
+   "start": 35.58,
+   "end": 35.72
   },
   {
    "word": "cousin",
-   "start": 36.279,
-   "end": 36.666
+   "start": 35.72,
+   "end": 36.02
   },
   {
    "word": "to",
-   "start": 36.666,
-   "end": 37.053
+   "start": 36.02,
+   "end": 36.3
   },
   {
    "word": "LSD.",
-   "start": 37.053,
-   "end": 37.44
+   "start": 36.3,
+   "end": 36.52
   },
   {
    "word": "But",
-   "start": 37.62,
-   "end": 38.007
+   "start": 37.46,
+   "end": 37.62
   },
   {
    "word": "poisoned",
-   "start": 38.007,
-   "end": 38.394
+   "start": 37.62,
+   "end": 37.94
   },
   {
    "word": "people",
-   "start": 38.394,
-   "end": 38.781
+   "start": 37.94,
+   "end": 38.44
   },
   {
    "word": "can't",
-   "start": 38.781,
-   "end": 39.168
+   "start": 38.44,
+   "end": 38.92
   },
   {
    "word": "dance",
-   "start": 39.168,
-   "end": 39.555
+   "start": 38.92,
+   "end": 39.14
   },
   {
    "word": "for",
-   "start": 39.555,
-   "end": 39.943
+   "start": 39.14,
+   "end": 39.44
   },
   {
    "word": "days",
-   "start": 39.943,
-   "end": 40.33
+   "start": 39.44,
+   "end": 39.66
   },
   {
    "word": "the",
-   "start": 40.33,
-   "end": 40.717
+   "start": 40.38,
+   "end": 40.42
   },
   {
    "word": "fungus",
-   "start": 40.717,
-   "end": 41.104
+   "start": 40.42,
+   "end": 40.64
   },
   {
    "word": "fails",
-   "start": 41.104,
-   "end": 41.491
+   "start": 40.64,
+   "end": 41.02
   },
   {
    "word": "the",
-   "start": 41.491,
-   "end": 41.878
+   "start": 41.02,
+   "end": 41.3
   },
   {
    "word": "test.",
-   "start": 41.878,
-   "end": 42.265
+   "start": 41.3,
+   "end": 41.52
   },
   {
    "word": "The",
-   "start": 42.445,
-   "end": 42.808
+   "start": 42.3,
+   "end": 42.36
   },
   {
    "word": "other",
-   "start": 42.808,
-   "end": 43.171
+   "start": 42.36,
+   "end": 42.52
   },
   {
    "word": "theory:",
-   "start": 43.171,
-   "end": 43.534
+   "start": 42.52,
+   "end": 42.78
   },
   {
    "word": "fear",
-   "start": 43.534,
-   "end": 43.897
+   "start": 43.48,
+   "end": 43.54
   },
   {
    "word": "itself",
-   "start": 43.897,
-   "end": 44.26
+   "start": 43.54,
+   "end": 43.9
   },
   {
    "word": "famine,",
-   "start": 44.26,
-   "end": 44.623
+   "start": 44.9,
+   "end": 45.08
   },
   {
    "word": "plague,",
-   "start": 44.623,
-   "end": 44.985
+   "start": 45.52,
+   "end": 45.6
   },
   {
    "word": "and",
-   "start": 44.985,
-   "end": 45.348
+   "start": 45.6,
+   "end": 45.9
   },
   {
    "word": "a",
-   "start": 45.348,
-   "end": 45.711
+   "start": 46.08,
+   "end": 46.14
   },
   {
    "word": "saint",
-   "start": 45.711,
-   "end": 46.074
+   "start": 46.14,
+   "end": 46.38
   },
   {
    "word": "who",
-   "start": 46.074,
-   "end": 46.437
+   "start": 46.38,
+   "end": 46.6
   },
   {
    "word": "could",
-   "start": 46.437,
-   "end": 46.8
+   "start": 46.6,
+   "end": 46.7
   },
   {
    "word": "curse",
-   "start": 46.8,
-   "end": 47.163
+   "start": 46.7,
+   "end": 46.96
   },
   {
    "word": "you",
-   "start": 47.163,
-   "end": 47.526
+   "start": 46.96,
+   "end": 47.22
   },
   {
    "word": "to",
-   "start": 47.526,
-   "end": 47.889
+   "start": 47.22,
+   "end": 47.38
   },
   {
    "word": "dance.",
-   "start": 47.889,
-   "end": 48.252
+   "start": 47.38,
+   "end": 47.56
   },
   {
    "word": "This",
-   "start": 48.432,
-   "end": 48.819
+   "start": 48.3,
+   "end": 48.7
   },
   {
    "word": "wasn't",
-   "start": 48.819,
-   "end": 49.206
+   "start": 48.7,
+   "end": 49.04
   },
   {
    "word": "a",
-   "start": 49.206,
-   "end": 49.593
+   "start": 49.04,
+   "end": 49.12
   },
   {
    "word": "party.",
-   "start": 49.593,
-   "end": 49.98
+   "start": 49.12,
+   "end": 49.4
   },
   {
    "word": "This",
-   "start": 49.98,
-   "end": 50.367
+   "start": 50.0,
+   "end": 50.2
   },
   {
    "word": "was",
-   "start": 50.367,
-   "end": 50.754
+   "start": 50.2,
+   "end": 50.36
   },
   {
    "word": "a",
-   "start": 50.754,
-   "end": 51.141
+   "start": 50.36,
+   "end": 50.5
   },
   {
    "word": "city",
-   "start": 51.141,
-   "end": 51.528
+   "start": 50.5,
+   "end": 50.84
   },
   {
    "word": "dancing",
-   "start": 51.528,
-   "end": 51.915
+   "start": 50.84,
+   "end": 51.32
   },
   {
    "word": "its",
-   "start": 51.915,
-   "end": 52.303
+   "start": 51.32,
+   "end": 51.7
   },
   {
    "word": "terror",
-   "start": 52.303,
-   "end": 52.69
+   "start": 51.7,
+   "end": 52.12
   },
   {
    "word": "out",
-   "start": 52.69,
-   "end": 53.077
+   "start": 52.12,
+   "end": 52.44
   },
   {
    "word": "loud.",
-   "start": 53.077,
-   "end": 53.464
+   "start": 52.44,
+   "end": 52.72
   },
   {
    "word": "By",
-   "start": 53.644,
-   "end": 54.031
+   "start": 53.42,
+   "end": 53.58
   },
   {
    "word": "September,",
-   "start": 54.031,
-   "end": 54.418
+   "start": 53.58,
+   "end": 53.86
   },
   {
    "word": "it",
-   "start": 54.418,
-   "end": 54.805
+   "start": 54.44,
+   "end": 54.54
   },
   {
    "word": "stopped",
-   "start": 54.805,
-   "end": 55.192
+   "start": 54.54,
+   "end": 54.8
   },
   {
    "word": "as",
-   "start": 55.192,
-   "end": 55.579
+   "start": 55.64,
+   "end": 55.66
   },
   {
    "word": "suddenly",
-   "start": 55.579,
-   "end": 55.966
+   "start": 55.66,
+   "end": 55.98
   },
   {
    "word": "as",
-   "start": 55.966,
-   "end": 56.354
+   "start": 55.98,
+   "end": 56.28
   },
   {
    "word": "it",
-   "start": 56.354,
-   "end": 56.741
+   "start": 56.28,
+   "end": 56.38
   },
   {
    "word": "started.",
-   "start": 56.741,
-   "end": 57.128
+   "start": 56.38,
+   "end": 56.66
   },
   {
    "word": "Five",
-   "start": 57.128,
-   "end": 57.515
+   "start": 56.66,
+   "end": 57.031
   },
   {
    "word": "hundred",
-   "start": 57.515,
-   "end": 57.902
+   "start": 57.031,
+   "end": 57.68
   },
   {
    "word": "years",
-   "start": 57.902,
-   "end": 58.289
+   "start": 57.68,
+   "end": 58.02
   },
   {
    "word": "on,",
-   "start": 58.289,
-   "end": 58.676
+   "start": 58.02,
+   "end": 58.24
   },
   {
    "word": "still",
-   "start": 58.676,
-   "end": 59.063
+   "start": 58.58,
+   "end": 58.88
   },
   {
    "word": "no",
-   "start": 59.063,
-   "end": 59.45
+   "start": 58.88,
+   "end": 59.06
   },
   {
    "word": "answer.",
-   "start": 59.45,
-   "end": 59.837
+   "start": 59.06,
+   "end": 59.34
   }
  ],
  "chunks": [
@@ -1510,385 +1500,361 @@
    "text": "In July 1518,",
    "sentence": 1,
    "startMs": 0,
-   "endMs": 1161
+   "endMs": 1500
   },
   {
-   "text": "a woman in",
+   "text": "a woman",
    "sentence": 1,
-   "startMs": 1161,
-   "endMs": 2323
+   "startMs": 1920,
+   "endMs": 2300
   },
   {
-   "text": "Strasbourg stepped into",
+   "text": "in Strasbourg stepped into",
    "sentence": 1,
-   "startMs": 2323,
-   "endMs": 3484
+   "startMs": 2300,
+   "endMs": 3660
   },
   {
-   "text": "the street and",
+   "text": "the street",
    "sentence": 1,
-   "startMs": 3484,
-   "endMs": 4645
+   "startMs": 3660,
+   "endMs": 4060
   },
   {
-   "text": "started dancing.",
+   "text": "and started dancing.",
    "sentence": 1,
-   "startMs": 4645,
-   "endMs": 5419
+   "startMs": 4060,
+   "endMs": 4960
   },
   {
-   "text": "Her name was",
+   "text": "Her name",
    "sentence": 2,
-   "startMs": 5599,
-   "endMs": 6761
+   "startMs": 5760,
+   "endMs": 6140
   },
   {
-   "text": "Frau Troffea and",
+   "text": "was Frau Troffea",
    "sentence": 2,
-   "startMs": 6761,
-   "endMs": 7922
+   "startMs": 6140,
+   "endMs": 7540
   },
   {
-   "text": "she couldn't stop.",
+   "text": "and she couldn't stop.",
    "sentence": 2,
-   "startMs": 7922,
-   "endMs": 9083
+   "startMs": 7760,
+   "endMs": 9020
   },
   {
    "text": "Within a week,",
    "sentence": 3,
-   "startMs": 9263,
-   "endMs": 10425
+   "startMs": 9583,
+   "endMs": 10420
   },
   {
    "text": "thirty people danced",
    "sentence": 3,
-   "startMs": 10425,
-   "endMs": 11586
+   "startMs": 10680,
+   "endMs": 11780
   },
   {
    "text": "beside her.",
    "sentence": 3,
-   "startMs": 11586,
-   "endMs": 12360
+   "startMs": 11780,
+   "endMs": 12380
   },
   {
-   "text": "By August, four",
+   "text": "By August,",
    "sentence": 4,
-   "startMs": 12540,
-   "endMs": 13701
+   "startMs": 12915,
+   "endMs": 13500
   },
   {
-   "text": "hundred dancing day",
+   "text": "four hundred dancing",
    "sentence": 4,
-   "startMs": 13701,
-   "endMs": 14863
+   "startMs": 13800,
+   "endMs": 14880
   },
   {
-   "text": "and night, no",
+   "text": "day and night,",
    "sentence": 4,
-   "startMs": 14863,
-   "endMs": 16024
+   "startMs": 15340,
+   "endMs": 15740
   },
   {
-   "text": "music.",
+   "text": "no music.",
    "sentence": 4,
-   "startMs": 16024,
-   "endMs": 16411
+   "startMs": 16060,
+   "endMs": 16580
   },
   {
    "text": "The doctors had",
    "sentence": 5,
-   "startMs": 16591,
-   "endMs": 17752
+   "startMs": 17140,
+   "endMs": 17820
   },
   {
    "text": "an answer: her",
    "sentence": 5,
-   "startMs": 17752,
-   "endMs": 18914
+   "startMs": 17820,
+   "endMs": 19020
   },
   {
-   "text": "blood was too",
+   "text": "blood was too hot.",
    "sentence": 5,
-   "startMs": 18914,
-   "endMs": 20075
+   "startMs": 19020,
+   "endMs": 20280
   },
   {
-   "text": "hot.",
-   "sentence": 5,
-   "startMs": 20075,
-   "endMs": 20462
-  },
-  {
-   "text": "The cure? Dance",
+   "text": "The cure?",
    "sentence": 6,
-   "startMs": 20642,
-   "endMs": 21803
+   "startMs": 21120,
+   "endMs": 21400
   },
   {
-   "text": "it out. The",
+   "text": "Dance it out.",
    "sentence": 6,
-   "startMs": 21803,
-   "endMs": 22965
+   "startMs": 22100,
+   "endMs": 22580
   },
   {
-   "text": "city opened its",
+   "text": "The city opened",
    "sentence": 6,
-   "startMs": 22965,
-   "endMs": 24126
+   "startMs": 23040,
+   "endMs": 23740
   },
   {
-   "text": "guild halls.",
+   "text": "its guild halls.",
    "sentence": 6,
-   "startMs": 24126,
-   "endMs": 24900
+   "startMs": 23740,
+   "endMs": 24440
   },
   {
    "text": "But the music",
    "sentence": 7,
-   "startMs": 25080,
-   "endMs": 26241
+   "startMs": 25200,
+   "endMs": 25640
   },
   {
    "text": "didn't cure them",
    "sentence": 7,
-   "startMs": 26241,
-   "endMs": 27403
+   "startMs": 25640,
+   "endMs": 26740
   },
   {
    "text": "it fed them.",
    "sentence": 7,
-   "startMs": 27403,
-   "endMs": 28564
+   "startMs": 27200,
+   "endMs": 28060
   },
   {
    "text": "Some collapsed where",
    "sentence": 8,
-   "startMs": 28744,
-   "endMs": 29905
+   "startMs": 28583,
+   "endMs": 29520
   },
   {
-   "text": "they stood. The",
+   "text": "they stood.",
    "sentence": 8,
-   "startMs": 29905,
-   "endMs": 31066
+   "startMs": 29520,
+   "endMs": 29960
   },
   {
-   "text": "dancing went on.",
+   "text": "The dancing went on.",
    "sentence": 8,
-   "startMs": 31066,
-   "endMs": 32228
+   "startMs": 30620,
+   "endMs": 31540
   },
   {
    "text": "One theory: poisoned",
    "sentence": 9,
-   "startMs": 32408,
-   "endMs": 33569
+   "startMs": 32240,
+   "endMs": 33580
   },
   {
    "text": "bread a fungus",
    "sentence": 9,
-   "startMs": 33569,
-   "endMs": 34730
+   "startMs": 33580,
+   "endMs": 34640
   },
   {
    "text": "on the rye,",
    "sentence": 9,
-   "startMs": 34730,
-   "endMs": 35892
+   "startMs": 34640,
+   "endMs": 35180
   },
   {
-   "text": "close cousin to",
+   "text": "close cousin to LSD.",
    "sentence": 9,
-   "startMs": 35892,
-   "endMs": 37053
-  },
-  {
-   "text": "LSD.",
-   "sentence": 9,
-   "startMs": 37053,
-   "endMs": 37440
+   "startMs": 35580,
+   "endMs": 36520
   },
   {
    "text": "But poisoned people",
    "sentence": 10,
-   "startMs": 37620,
-   "endMs": 38781
+   "startMs": 37460,
+   "endMs": 38440
   },
   {
-   "text": "can't dance for",
+   "text": "can't dance",
    "sentence": 10,
-   "startMs": 38781,
-   "endMs": 39943
+   "startMs": 38440,
+   "endMs": 39140
   },
   {
-   "text": "days the fungus",
+   "text": "for days the fungus",
    "sentence": 10,
-   "startMs": 39943,
-   "endMs": 41104
+   "startMs": 39140,
+   "endMs": 40640
   },
   {
    "text": "fails the test.",
    "sentence": 10,
-   "startMs": 41104,
-   "endMs": 42265
+   "startMs": 40640,
+   "endMs": 41520
   },
   {
    "text": "The other theory:",
    "sentence": 11,
-   "startMs": 42445,
-   "endMs": 43534
+   "startMs": 42300,
+   "endMs": 42780
   },
   {
    "text": "fear itself famine,",
    "sentence": 11,
-   "startMs": 43534,
-   "endMs": 44623
+   "startMs": 43480,
+   "endMs": 45080
   },
   {
-   "text": "plague, and a",
+   "text": "plague, and",
    "sentence": 11,
-   "startMs": 44623,
-   "endMs": 45711
+   "startMs": 45520,
+   "endMs": 45900
   },
   {
-   "text": "saint who could",
+   "text": "a saint who could",
    "sentence": 11,
-   "startMs": 45711,
-   "endMs": 46800
+   "startMs": 46080,
+   "endMs": 46700
   },
   {
-   "text": "curse you to",
+   "text": "curse you to dance.",
    "sentence": 11,
-   "startMs": 46800,
-   "endMs": 47889
+   "startMs": 46700,
+   "endMs": 47560
   },
   {
-   "text": "dance.",
-   "sentence": 11,
-   "startMs": 47889,
-   "endMs": 48252
-  },
-  {
-   "text": "This wasn't a",
+   "text": "This wasn't",
    "sentence": 12,
-   "startMs": 48432,
-   "endMs": 49593
+   "startMs": 48300,
+   "endMs": 49040
   },
   {
-   "text": "party. This was",
+   "text": "a party. This",
    "sentence": 12,
-   "startMs": 49593,
-   "endMs": 50754
+   "startMs": 49040,
+   "endMs": 50200
   },
   {
-   "text": "a city dancing",
+   "text": "was a city dancing",
    "sentence": 12,
-   "startMs": 50754,
-   "endMs": 51915
+   "startMs": 50200,
+   "endMs": 51320
   },
   {
-   "text": "its terror out",
+   "text": "its terror out loud.",
    "sentence": 12,
-   "startMs": 51915,
-   "endMs": 53077
+   "startMs": 51320,
+   "endMs": 52720
   },
   {
-   "text": "loud.",
-   "sentence": 12,
-   "startMs": 53077,
-   "endMs": 53464
-  },
-  {
-   "text": "By September, it",
+   "text": "By September,",
    "sentence": 13,
-   "startMs": 53644,
-   "endMs": 54805
+   "startMs": 53420,
+   "endMs": 53860
   },
   {
-   "text": "stopped as suddenly",
+   "text": "it stopped as",
    "sentence": 13,
-   "startMs": 54805,
-   "endMs": 55966
+   "startMs": 54440,
+   "endMs": 55660
   },
   {
-   "text": "as it started.",
+   "text": "suddenly as",
    "sentence": 13,
-   "startMs": 55966,
-   "endMs": 57128
+   "startMs": 55660,
+   "endMs": 56280
   },
   {
-   "text": "Five hundred years",
+   "text": "it started. Five hundred",
    "sentence": 13,
-   "startMs": 57128,
-   "endMs": 58289
+   "startMs": 56280,
+   "endMs": 57680
   },
   {
-   "text": "on, still no",
+   "text": "years on,",
    "sentence": 13,
-   "startMs": 58289,
-   "endMs": 59450
+   "startMs": 57680,
+   "endMs": 58240
   },
   {
-   "text": "answer.",
+   "text": "still no answer.",
    "sentence": 13,
-   "startMs": 59450,
-   "endMs": 59837
+   "startMs": 58580,
+   "endMs": 59340
   }
  ],
  "sentenceBounds": [
   [
    0.0,
-   5.419
+   4.96
   ],
   [
-   5.599,
-   9.083
+   5.76,
+   9.02
   ],
   [
-   9.263,
-   12.36
+   9.583,
+   12.38
   ],
   [
-   12.54,
-   16.411
+   12.915,
+   16.58
   ],
   [
-   16.591,
-   20.462
+   17.14,
+   20.28
   ],
   [
-   20.642,
-   24.9
+   21.12,
+   24.44
   ],
   [
-   25.08,
-   28.564
+   25.2,
+   28.06
   ],
   [
-   28.744,
-   32.228
+   28.583,
+   31.54
   ],
   [
-   32.408,
-   37.44
+   32.24,
+   36.52
   ],
   [
-   37.62,
-   42.265
+   37.46,
+   41.52
   ],
   [
-   42.445,
-   48.252
+   42.3,
+   47.56
   ],
   [
-   48.432,
-   53.464
+   48.3,
+   52.72
   ],
   [
-   53.644,
-   59.837
+   53.42,
+   59.34
   ]
  ]
 }

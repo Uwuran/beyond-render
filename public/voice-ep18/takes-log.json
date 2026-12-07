@@ -1,0 +1,389 @@
+{
+ "sentences": [
+  {
+   "sentence": 1,
+   "text": "In July 1518, a woman in Strasbourg stepped into the street and started dancing.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 6.410958333333333,
+     "raw_wpm": 131.02565269103033,
+     "f0_range_st": 14.25,
+     "rms_dyn_db": 6.23,
+     "longest_pause_s": 0.33,
+     "liveliness": 18.58
+    },
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 6.210958333333333,
+     "raw_wpm": 135.24482936744866,
+     "f0_range_st": 11.16,
+     "rms_dyn_db": 6.37,
+     "longest_pause_s": 0.32,
+     "liveliness": 15.61
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.183,
+   "start_sec": 0.0,
+   "dur_sec": 5.433,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 2,
+   "text": "Her name was Frau Troffea \u2014 and she couldn't stop.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 4.410958333333333,
+     "raw_wpm": 122.42237608985198,
+     "f0_range_st": 10.99,
+     "rms_dyn_db": 5.9,
+     "longest_pause_s": 0.45,
+     "liveliness": 14.81
+    },
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 4.6109583333333335,
+     "raw_wpm": 117.1123139622096,
+     "f0_range_st": 19.76,
+     "rms_dyn_db": 5.96,
+     "longest_pause_s": 0.43,
+     "liveliness": 23.67
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.22,
+   "start_sec": 5.613,
+   "dur_sec": 3.79,
+   "final_wpm": 142,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 3,
+   "text": "Within a week, thirty people danced beside her.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 3.4909583333333334,
+     "raw_wpm": 137.49806046572695,
+     "f0_range_st": 19.54,
+     "rms_dyn_db": 6.17,
+     "longest_pause_s": 0.52,
+     "liveliness": 23.44
+    },
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 3.84,
+     "raw_wpm": 125.0,
+     "f0_range_st": 16.32,
+     "rms_dyn_db": 6.31,
+     "longest_pause_s": 0.41,
+     "liveliness": 20.54
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.22,
+   "start_sec": 9.583,
+   "dur_sec": 3.151,
+   "final_wpm": 152,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 4,
+   "text": "By August, four hundred \u2014 dancing day and night, no music.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 4.970958333333333,
+     "raw_wpm": 120.70107206021645,
+     "f0_range_st": 22.08,
+     "rms_dyn_db": 6.75,
+     "longest_pause_s": 0.38,
+     "liveliness": 26.72
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.22,
+   "start_sec": 12.915,
+   "dur_sec": 4.079,
+   "final_wpm": 147,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 5,
+   "text": "The doctors had an answer: her blood was too hot.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 3.85,
+     "raw_wpm": 155.84415584415586,
+     "f0_range_st": 8.32,
+     "rms_dyn_db": 5.84,
+     "longest_pause_s": 0.6,
+     "liveliness": 11.79
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 3.47,
+     "raw_wpm": 172.9106628242075,
+     "f0_range_st": 21.28,
+     "rms_dyn_db": 7.09,
+     "longest_pause_s": 0.52,
+     "liveliness": 25.92
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.92,
+   "start_sec": 17.174,
+   "dur_sec": 3.76,
+   "final_wpm": 160,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 6,
+   "text": "The cure? Dance it out. The city opened its guild halls.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 3.6,
+     "raw_wpm": 183.33333333333331,
+     "f0_range_st": 21.4,
+     "rms_dyn_db": 5.88,
+     "longest_pause_s": 0.45,
+     "liveliness": 25.21
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.43,
+     "raw_wpm": 148.98419864559818,
+     "f0_range_st": 17.67,
+     "rms_dyn_db": 7.39,
+     "longest_pause_s": 0.73,
+     "liveliness": 22.12
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.92,
+   "start_sec": 21.114,
+   "dur_sec": 3.898,
+   "final_wpm": 169,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 7,
+   "text": "But the music didn't cure them \u2014 it fed them.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 3.04,
+     "raw_wpm": 177.63157894736844,
+     "f0_range_st": 8.97,
+     "rms_dyn_db": 6.5,
+     "longest_pause_s": 0.52,
+     "liveliness": 13.14
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 2.97,
+     "raw_wpm": 181.8181818181818,
+     "f0_range_st": 9.18,
+     "rms_dyn_db": 6.61,
+     "longest_pause_s": 0.38,
+     "liveliness": 13.7
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.92,
+   "start_sec": 25.192,
+   "dur_sec": 3.211,
+   "final_wpm": 168,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 8,
+   "text": "Some collapsed where they stood. The dancing went on.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.07,
+     "raw_wpm": 132.67813267813267,
+     "f0_range_st": 23.4,
+     "rms_dyn_db": 5.61,
+     "longest_pause_s": 0.64,
+     "liveliness": 26.61
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 3.93,
+     "raw_wpm": 137.40458015267174,
+     "f0_range_st": 16.66,
+     "rms_dyn_db": 6.19,
+     "longest_pause_s": 0.56,
+     "liveliness": 20.49
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.128,
+   "start_sec": 28.583,
+   "dur_sec": 3.49,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 9,
+   "text": "One theory: poisoned bread \u2014 a fungus on the rye, close cousin to LSD.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 5.82,
+     "raw_wpm": 134.02061855670104,
+     "f0_range_st": 20.45,
+     "rms_dyn_db": 5.67,
+     "longest_pause_s": 0.42,
+     "liveliness": 24.14
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 5.44,
+     "raw_wpm": 143.38235294117646,
+     "f0_range_st": 19.12,
+     "rms_dyn_db": 5.95,
+     "longest_pause_s": 0.47,
+     "liveliness": 22.94
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.157,
+   "start_sec": 32.253,
+   "dur_sec": 5.041,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 10,
+   "text": "But poisoned people can't dance for days \u2014 the fungus fails the test.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 5.02,
+     "raw_wpm": 143.42629482071715,
+     "f0_range_st": 19.51,
+     "rms_dyn_db": 7.09,
+     "longest_pause_s": 0.56,
+     "liveliness": 24.07
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.65,
+     "raw_wpm": 154.83870967741936,
+     "f0_range_st": 20.96,
+     "rms_dyn_db": 6.32,
+     "longest_pause_s": 0.32,
+     "liveliness": 25.38
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.001,
+   "start_sec": 37.475,
+   "dur_sec": 4.642,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 11,
+   "text": "The other theory: fear itself \u2014 famine, plague, and a saint who could curse you to dance.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 6.94,
+     "raw_wpm": 129.6829971181556,
+     "f0_range_st": 18.77,
+     "rms_dyn_db": 5.93,
+     "longest_pause_s": 0.9,
+     "liveliness": 21.71
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 6.82,
+     "raw_wpm": 131.96480938416423,
+     "f0_range_st": 19.14,
+     "rms_dyn_db": 6.3,
+     "longest_pause_s": 0.72,
+     "liveliness": 22.74
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.175,
+   "start_sec": 42.297,
+   "dur_sec": 5.823,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 12,
+   "text": "This wasn't a party. This was a city dancing its terror out loud.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 5.130958333333333,
+     "raw_wpm": 152.01838512948362,
+     "f0_range_st": 22.58,
+     "rms_dyn_db": 5.99,
+     "longest_pause_s": 0.54,
+     "liveliness": 26.29
+    },
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 5.84,
+     "raw_wpm": 133.56164383561645,
+     "f0_range_st": 16.96,
+     "rms_dyn_db": 5.36,
+     "longest_pause_s": 0.66,
+     "liveliness": 19.93
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.02,
+   "start_sec": 48.3,
+   "dur_sec": 5.035,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 13,
+   "text": "By September, it stopped \u2014 as suddenly as it started. Five hundred years on, still no answer.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 7.02,
+     "raw_wpm": 136.75213675213675,
+     "f0_range_st": 17.11,
+     "rms_dyn_db": 5.07,
+     "longest_pause_s": 0.87,
+     "liveliness": 19.43
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 8.39,
+     "raw_wpm": 114.42193087008343,
+     "f0_range_st": 14.73,
+     "rms_dyn_db": 5.88,
+     "longest_pause_s": 1.0,
+     "liveliness": 17.43
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.133,
+   "start_sec": 53.515,
+   "dur_sec": 6.207,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  }
+ ],
+ "total_sec": 59.722,
+ "gap_sec": 0.18,
+ "pause_sec": 0.0,
+ "pause_after_sentences": []
+}

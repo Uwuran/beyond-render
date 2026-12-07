@@ -1,0 +1,65 @@
+{
+ "boom@couldn't": {
+  "at": 8.22,
+  "diff25_db": 13.8,
+  "diff60_db": 14.1,
+  "diff_fixed_db": 14.7,
+  "pass": true
+ },
+ "chime@hundred": {
+  "at": 13.89,
+  "diff25_db": 0.1,
+  "diff60_db": 0.0,
+  "diff_fixed_db": 27.1,
+  "pass": true
+ },
+ "chime@hot": {
+  "at": 19.94,
+  "diff25_db": -0.0,
+  "diff60_db": 0.1,
+  "diff_fixed_db": 9.5,
+  "pass": true
+ },
+ "boom@collapsed": {
+  "at": 28.76,
+  "diff25_db": 8.6,
+  "diff60_db": 8.1,
+  "diff_fixed_db": 8.4,
+  "pass": true
+ },
+ "chime@LSD": {
+  "at": 36.3,
+  "diff25_db": 0.1,
+  "diff60_db": 0.1,
+  "diff_fixed_db": 16.2,
+  "pass": true
+ },
+ "riser@fear": {
+  "at": 43.48,
+  "diff25_db": 5.5,
+  "diff60_db": 5.9,
+  "diff_fixed_db": 6.7,
+  "pass": true
+ },
+ "riser@terror": {
+  "at": 51.7,
+  "diff25_db": 7.0,
+  "diff60_db": 7.3,
+  "diff_fixed_db": 7.1,
+  "pass": true
+ },
+ "bell@answer": {
+  "at": 59.06,
+  "diff25_db": 6.7,
+  "diff60_db": 6.6,
+  "diff_fixed_db": 6.5,
+  "pass": true
+ },
+ "_mix": {
+  "lufs": -20.56,
+  "tp": -1.5,
+  "gain_db": 2.55
+ },
+ "_frames": 1807,
+ "_dur": 60.233
+}

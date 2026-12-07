@@ -6,10 +6,11 @@ Recipe v2 (vo-lab): per-sentence synthesis; hook (S1), re-hook 1 (S5) and payoff
 atempo = 155 / measured raw wpm, clamp [0.92, 1.22]; model served logged
 per take; uniform 0.18 s inter-sentence gaps (vo-lab recipe); no pauses; clarity chain once on concatenated PCM
 (loudnorm deferred to mix, Ep16 pattern).
-Models: try gemini-3.1-flash-tts-preview first; on 429 fall back to
-gemini-2.5-flash-preview-tts (Ep16 used 2.5 only because 3.1/3.8 were
-quota-exhausted on 2026-12-05).
-Outputs public/voice-ep17/: voice.wav + takes-log.json + take wavs.
+Models: try gemini-3.8-flash-tts first (Ep20 breakthrough 2026-12-06 ~22:50:
+3.1/2.5 daily quotas exhausted while 3.8 served — quotas are per-model
+per-day); on 429 fall back to 3.1 then 2.5. 3.8 returns audio/wav, not raw
+s16le — decode as WAV container or the audio is garbage.
+Outputs public/voice-ep18/: voice.wav + takes-log.json + take wavs.
 """
 import base64, json, os, subprocess, sys, time
 import urllib.request
@@ -19,7 +20,7 @@ sys.path.insert(0, "/opt/muse/skills/custom-connector-setup/bin")
 from dynamic_credentials import dynamic_credential_entry
 
 KEY = str(dynamic_credential_entry("custom.gemini-api")["surrogate"]).strip()
-MODELS = ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
+MODELS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
 VOICE = "Charon"
 BASE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(BASE, "public", "voice-ep18")
@@ -66,22 +67,26 @@ def tts_pcm(text, model):
 
 def synth(text):
     """Try models in order; return (pcm48_bytes, model, raw_dur_sec).
-    Free-tier quota is 10 generateContent req/min shared by all work on
-    this key, so retry with exponential backoff instead of dying on 429.
-    2026-12-05 evening: 3.1 quota-exhausted most of the session
-    while 2.5 served — so 3.1 gets only 2 quick probes per sentence,
-    then 2.5 carries the full retry ladder. The 3.1-first order is kept
-    per sentence: if its quota recovers mid-run, later takes use it."""
+    Free-tier quota is per-model per-day (proven 2026-12-06 ~22:50: 3.1 and
+    2.5 both exhausted while 3.8 served). MODELS order is 3.8 first;
+    3.1/2.5 get one quick probe each per take in case their quota
+    recovers mid-run. 3.8 returns audio/wav — decode as WAV container."""
     last = None
-    waits = {"gemini-3.1-flash-tts-preview": [5, 15],
-             "gemini-2.5-flash-preview-tts": [10, 20, 40, 80, 120, 180]}
+    waits = {"gemini-3.8-flash-tts": [10, 30, 60, 120, 300],
+             "gemini-3.1-flash-tts-preview": [10],
+             "gemini-2.5-flash-preview-tts": [10]}
     for model in MODELS:
         for a, wait in enumerate(waits[model]):
             try:
                 pcm, mime = tts_pcm(text, model)
-                rate = int(mime.split("rate=")[1].split(";")[0]) if "rate=" in mime else 24000
-                p = subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "s16le", "-ar", str(rate),
-                                    "-ac", "1", "-i", "pipe:0", "-ar", str(SR), "-ac", "1",
+                if "wav" in mime:
+                    # 3.8 returns a WAV container, not raw s16le
+                    infmt = ["-f", "wav"]
+                else:
+                    rate = int(mime.split("rate=")[1].split(";")[0]) if "rate=" in mime else 24000
+                    infmt = ["-f", "s16le", "-ar", str(rate), "-ac", "1"]
+                p = subprocess.run(["ffmpeg", "-y", "-v", "error"] + infmt +
+                                   ["-i", "pipe:0", "-ar", str(SR), "-ac", "1",
                                     "-f", "s16le", "-"], input=pcm, capture_output=True, check=True)
                 return p.stdout, model, len(p.stdout) / 2 / SR
             except Exception as e:
@@ -182,7 +187,15 @@ def main():
         n_takes = 2 if i + 1 in (1, 5, 13) else 1
         takes = []
         for t in range(n_takes):
-            pcm, model, dur = synth(text)
+            try:
+                pcm, model, dur = synth(text)
+            except RuntimeError as e:
+                # Quota-hardening (2026-12-07): a failed 2nd take must not
+                # kill the run when take 1 already served — keep what we have.
+                if takes:
+                    print(f"s{i+1} take{t+1} failed ({str(e)[:80]}) — keeping {len(takes)} take(s) already made", flush=True)
+                    break
+                raise
             raw_wpm = WORDS[i] / (dur / 60)
             sc = score_take(pcm)
             takes.append({"pcm": pcm, "model": model, "raw_dur": dur, "raw_wpm": raw_wpm, **sc})
@@ -192,13 +205,20 @@ def main():
         chosen = max(takes, key=lambda t: t["liveliness"]) if i + 1 in (1, 5, 13) else takes[0]
         if i + 1 not in (1, 5, 13) and chosen["longest_pause_s"] > 0.40:
             print(f"s{i+1}: internal pause {chosen['longest_pause_s']}s > 0.40 — synthesizing alternate", flush=True)
-            pcm, model, dur = synth(text)
-            raw_wpm = WORDS[i] / (dur / 60)
-            sc = score_take(pcm)
-            alt = {"pcm": pcm, "model": model, "raw_dur": dur, "raw_wpm": raw_wpm, **sc}
-            takes.append(alt)
-            if alt["longest_pause_s"] < chosen["longest_pause_s"]:
-                chosen = alt
+            try:
+                pcm, model, dur = synth(text)
+            except RuntimeError as e:
+                # Alternate is a nicety, never worth losing the sentence:
+                # keep the original take (a ~0.5 s pause reads as a
+                # dramatic beat — cf. Ep20 S12's 0.61/0.76 s pauses).
+                print(f"s{i+1}: alternate failed ({str(e)[:80]}) — keeping original take", flush=True)
+            else:
+                raw_wpm = WORDS[i] / (dur / 60)
+                sc = score_take(pcm)
+                alt = {"pcm": pcm, "model": model, "raw_dur": dur, "raw_wpm": raw_wpm, **sc}
+                takes.append(alt)
+                if alt["longest_pause_s"] < chosen["longest_pause_s"]:
+                    chosen = alt
         atempo = min(1.22, max(0.92, 155.0 / chosen["raw_wpm"]))
         out_pcm = apply_atempo(chosen["pcm"], atempo)
         out_dur = len(out_pcm) / 2 / SR

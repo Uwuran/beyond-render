@@ -28,7 +28,7 @@ def word_in_sentence(word, sent_idx):
     """Start time of `word` inside sentence sent_idx (1-based)."""
     s0, s1 = SB[sent_idx - 1]
     for w in TOK.get("alignedWords", TOK["words"]):
-        if s0 - 0.05 <= w["start"] <= s1 + 0.05 and w["word"].strip().lower().strip(".,?!'\"") == word:
+        if s0 - 0.05 <= w["start"] <= s1 + 0.05 and w["word"].strip().lower().strip(".,?!'\"") == word.lower():
             return w["start"]
     raise ValueError(f"word {word!r} not found in sentence {sent_idx}")
 
@@ -53,7 +53,7 @@ ACCENTS = [
     (os.path.join(D, "chime.wav"), T_LSD - 0.06, 1.90, None),
     (os.path.join(D, "riser.wav"), T_FEAR - 0.10, 0.90, None),
     (os.path.join(D, "riser.wav"), T_TERROR - 0.10, 0.90, None),
-    (os.path.join(D, "bell.wav"), T_ANSWER - 0.10, 0.70, None),
+    (os.path.join(D, "bell.wav"), T_ANSWER - 0.10, 1.40, None),
     # whoosh on the big transitions (low, non-critical)
     (os.path.join(D, "whoosh.wav"), SB[2][0] - 0.05, 0.35, None),
     (os.path.join(D, "whoosh.wav"), SB[6][0] - 0.05, 0.35, None),
@@ -74,8 +74,9 @@ ACC_WIN = {
     "bell@answer": (T_ANSWER - 0.10, T_ANSWER + 0.80),
 }
 POCKETS = [T_COULDNT, T_HUNDRED, T_HOT, T_COLLAPSED, T_LSD, T_FEAR, T_TERROR, T_ANSWER]
-# crowd-murmur windows: B2 (S3–S4), B4 (S7–S8), B7 (S12)
-MURMUR_WIN = [(SB[2][0], SB[4][1]), (SB[6][0], SB[8][1]), (SB[11][0], SB[12][1])]
+# crowd-murmur windows: B2 (S3–S4), B4 (S7–S8), B7 (S12) — ends are the
+# LAST sentence of each beat (SB is 0-indexed: S3=SB[2], S4=SB[3], etc.)
+MURMUR_WIN = [(SB[2][0], SB[3][1]), (SB[6][0], SB[7][1]), (SB[11][0], SB[11][1])]
 
 
 def build(noacc, out):
@@ -91,16 +92,16 @@ def build(noacc, out):
     fc = [f"[0:a]{vo_chain}[vo]"]
     # music: trim, payoff dip (S12-S13) to 70%, tail fade, sidechain by VO
     dip0, dip1 = SB[11][0] - 0.2, DUR - 1.0
-    fc.append(f"[1:a]aresample=48000,atrim=0:{DUR},volume=0.20,"
+    fc.append(f"[1:a]aresample=48000,atrim=0:{DUR},volume=0.04,"
               f"volume='1-0.30*clip((t-{dip0:.2f})/0.15\\,0\\,1)*clip(({dip1:.2f}-t)/0.15\\,0\\,1)':eval=frame,"
               f"afade=t=out:st={DUR-1.6}:d=1.6[musraw]")
-    fc.append("[musraw][vo]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=300[mus]")
+    fc.append("[musraw][vo]sidechaincompress=threshold=0.01:ratio=12:attack=20:release=450[mus]")
     # crowd murmur: loop the 60 s file, gated to crowd beats only
     gate = "+".join(
         f"clip((t-{a:.2f})/0.5\\,0\\,1)*clip(({b:.2f}-t)/0.5\\,0\\,1)"
         for a, b in MURMUR_WIN)
     fc.append(f"[2:a]aresample=48000,aloop=loop=2:size=2000000,atrim=0:{DUR},"
-              f"volume='0.10*({gate})':eval=frame,"
+              f"volume='0.07*({gate})':eval=frame,"
               f"afade=t=in:st=0:d=1.0,afade=t=out:st={DUR-1.6}:d=1.6[mur]")
     labels = ["[vo]", "[mus]", "[mur]"]
     idx = 3

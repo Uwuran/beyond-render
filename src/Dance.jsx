@@ -113,11 +113,12 @@ const LightPlay = ({frame, tint = '255,190,110', top = 300}) => (
     <div style={{position: 'absolute', left: -160, top: 200, width: 1040, height: 900, background: `linear-gradient(100deg, rgba(${tint},0) 30%, rgba(${tint},0.16) 50%, rgba(${tint},0) 70%)`, transform: `rotate(${Math.sin(frame / 23) * 6}deg)`, transformOrigin: '50% 0%'}} />
   </div>
 );
-const Chip = ({frame, f, children, left, top, color = '#ffd76a'}) => {
+const Chip = ({frame, f, children, left, top, color = '#ffd76a', fadeOutAt = null}) => {
   const p = pop(frame, f, 12);
-  if (p <= 0) return null;
+  const fade = fadeOutAt != null ? 1 - ramp(frame, fadeOutAt, 12) : 1;
+  if (p <= 0 || fade <= 0) return null;
   return (
-    <div style={{position: 'absolute', left, top, zIndex: 6, background: 'rgba(10,22,16,0.93)', color, fontFamily: FONT, fontWeight: 800, fontSize: 25, padding: '9px 17px', borderRadius: 10, border: '2px solid rgba(220,190,120,0.75)', opacity: Math.min(1, p), transform: `scale(${0.6 + 0.4 * p})`, whiteSpace: 'nowrap'}}>{children}</div>
+    <div style={{position: 'absolute', left, top, zIndex: 6, background: 'rgba(10,22,16,0.93)', color, fontFamily: FONT, fontWeight: 800, fontSize: 25, padding: '9px 17px', borderRadius: 10, border: '2px solid rgba(220,190,120,0.75)', opacity: Math.min(1, p) * fade, transform: `scale(${0.6 + 0.4 * p})`, whiteSpace: 'nowrap'}}>{children}</div>
   );
 };
 const CenterChip = ({frame, f, children, top = 150}) => {
@@ -497,7 +498,10 @@ const BeatB8 = ({frame}) => {
           <div style={{position: 'absolute', left: 360 - 220, top: 900 - 220, width: 440, height: 440, borderRadius: '50%', background: 'radial-gradient(circle, rgba(255,205,130,0.5) 0%, rgba(255,190,110,0.15) 55%, rgba(255,190,110,0) 75%)', opacity: Math.max(0, dawn), zIndex: 2, pointerEvents: 'none'}} />
         </>
       )}>
-      <Chip frame={f} f={sepF} left={36} top={140}>SEPTEMBER 1518</Chip>
+      {/* SEPTEMBER fades out as the closing CenterChip pops (Ep20 B8
+          collision fix: two chips must never share a zone) — the fade
+          STARTS 12 frames before the pop so the handoff has zero overlap */}
+      <Chip frame={f} f={sepF} fadeOutAt={ansF - 12} left={36} top={140}>SEPTEMBER 1518</Chip>
       <CenterChip frame={f} f={ansF} top={150}>500 YEARS. STILL NO ANSWER.</CenterChip>
       <Dust frame={f} count={22} speed={0.9} />
       <LightPlay frame={f} top={300} />
