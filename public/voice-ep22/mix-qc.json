@@ -1,0 +1,51 @@
+{
+ "boom@lost": {
+  "at": 4.88,
+  "diff25_db": 10.0,
+  "diff60_db": 9.2,
+  "diff_fixed_db": 9.5,
+  "pass": true
+ },
+ "boom@machine": {
+  "at": 16.36,
+  "diff25_db": 9.1,
+  "diff60_db": 9.7,
+  "diff_fixed_db": 7.9,
+  "pass": true
+ },
+ "boom@jammed": {
+  "at": 32.96,
+  "diff25_db": 10.3,
+  "diff60_db": 10.4,
+  "diff_fixed_db": 8.5,
+  "pass": true
+ },
+ "riser@faster": {
+  "at": 37.78,
+  "diff25_db": 4.3,
+  "diff60_db": 6.2,
+  "diff_fixed_db": 5.1,
+  "pass": true
+ },
+ "bell@dead": {
+  "at": 46.98,
+  "diff25_db": 6.8,
+  "diff60_db": 7.4,
+  "diff_fixed_db": 7.4,
+  "pass": true
+ },
+ "boom@tanks": {
+  "at": 54.9,
+  "diff25_db": 10.6,
+  "diff60_db": 10.1,
+  "diff_fixed_db": 12.9,
+  "pass": true
+ },
+ "_mix": {
+  "lufs": -20.84,
+  "tp": -1.5,
+  "gain_db": 2.53
+ },
+ "_frames": 1912,
+ "_dur": 63.733
+}

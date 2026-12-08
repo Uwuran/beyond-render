@@ -1,0 +1,288 @@
+{
+ "sentences": [
+  {
+   "sentence": 1,
+   "text": "In 1932, Australia declared war \u2014 on birds. And lost.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 6.25,
+     "raw_wpm": 105.6,
+     "f0_range_st": 14.47,
+     "rms_dyn_db": 5.96,
+     "longest_pause_s": 0.84,
+     "liveliness": 17.56
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 6.94,
+     "raw_wpm": 95.10086455331412,
+     "f0_range_st": 20.29,
+     "rms_dyn_db": 6.29,
+     "longest_pause_s": 0.87,
+     "liveliness": 23.58
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.22,
+   "start_sec": 0.0,
+   "dur_sec": 5.685,
+   "final_wpm": 116,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 2,
+   "text": "Twenty thousand emus marched into the wheat fields of Western Australia, trampling the harvest.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 6.68,
+     "raw_wpm": 125.74850299401199,
+     "f0_range_st": 14.44,
+     "rms_dyn_db": 5.46,
+     "longest_pause_s": 0.33,
+     "liveliness": 18.14
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.22,
+   "start_sec": 5.865,
+   "dur_sec": 5.476,
+   "final_wpm": 153,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 3,
+   "text": "The farmers were First World War veterans \u2014 and they asked the army for machine guns.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 5.88,
+     "raw_wpm": 163.26530612244898,
+     "f0_range_st": 16.1,
+     "rms_dyn_db": 6.26,
+     "longest_pause_s": 0.35,
+     "liveliness": 20.41
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 0.949,
+   "start_sec": 11.522,
+   "dur_sec": 6.181,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 4,
+   "text": "Three soldiers arrived with two Lewis guns and ten thousand rounds.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 5.12,
+     "raw_wpm": 128.90625,
+     "f0_range_st": 13.29,
+     "rms_dyn_db": 5.22,
+     "longest_pause_s": 0.16,
+     "liveliness": 17.14
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.202,
+   "start_sec": 17.883,
+   "dur_sec": 4.271,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 5,
+   "text": "On the second of November, fifty emus appeared \u2014 and scattered before the guns could reach them.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 6.32,
+     "raw_wpm": 151.89873417721518,
+     "f0_range_st": 16.19,
+     "rms_dyn_db": 7.16,
+     "longest_pause_s": 0.58,
+     "liveliness": 20.76
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.02,
+   "start_sec": 22.334,
+   "dur_sec": 6.198,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 6,
+   "text": "Two days later, a thousand emus gathered at a dam \u2014 and the gun jammed.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.83,
+     "raw_wpm": 173.91304347826087,
+     "f0_range_st": 16.51,
+     "rms_dyn_db": 5.69,
+     "longest_pause_s": 0.57,
+     "liveliness": 19.92
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.92,
+   "start_sec": 28.711,
+   "dur_sec": 5.245,
+   "final_wpm": 160,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 7,
+   "text": "So they mounted a gun on a truck \u2014 but the emus ran faster than the truck could drive.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 5.51,
+     "raw_wpm": 196.00725952813067,
+     "f0_range_st": 14.96,
+     "rms_dyn_db": 6.76,
+     "longest_pause_s": 0.37,
+     "liveliness": 19.63
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 5.26,
+     "raw_wpm": 205.32319391634982,
+     "f0_range_st": 18.4,
+     "rms_dyn_db": 6.3,
+     "longest_pause_s": 0.47,
+     "liveliness": 22.5
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.92,
+   "start_sec": 34.136,
+   "dur_sec": 5.709,
+   "final_wpm": 189,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 8,
+   "text": "Fifty kilometres an hour, across ground no truck could follow.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 5.0,
+     "raw_wpm": 120.0,
+     "f0_range_st": 16.23,
+     "rms_dyn_db": 6.65,
+     "longest_pause_s": 0.29,
+     "liveliness": 20.97
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.22,
+   "start_sec": 40.026,
+   "dur_sec": 4.11,
+   "final_wpm": 146,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 9,
+   "text": "By December, fewer than a thousand emus were dead \u2014 against ten thousand rounds of ammunition.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 6.59,
+     "raw_wpm": 136.57056145675267,
+     "f0_range_st": 14.92,
+     "rms_dyn_db": 5.72,
+     "longest_pause_s": 0.56,
+     "liveliness": 18.38
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.135,
+   "start_sec": 44.316,
+   "dur_sec": 5.824,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 10,
+   "text": "Their commander admitted the emus could face machine guns with the invulnerability of tanks.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 6.48,
+     "raw_wpm": 129.62962962962962,
+     "f0_range_st": 20.8,
+     "rms_dyn_db": 6.13,
+     "longest_pause_s": 0.31,
+     "liveliness": 25.08
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 5.41,
+     "raw_wpm": 155.26802218114602,
+     "f0_range_st": 18.22,
+     "rms_dyn_db": 5.61,
+     "longest_pause_s": 0.1,
+     "liveliness": 22.51
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.196,
+   "start_sec": 50.32,
+   "dur_sec": 5.428,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 11,
+   "text": "The army went home. The emus stayed.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 4.36,
+     "raw_wpm": 96.3302752293578,
+     "f0_range_st": 17.33,
+     "rms_dyn_db": 6.76,
+     "longest_pause_s": 0.61,
+     "liveliness": 21.52
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.22,
+   "start_sec": 55.928,
+   "dur_sec": 3.56,
+   "final_wpm": 118,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 12,
+   "text": "Almost a century on, the emus still roam those fields.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 3.87,
+     "raw_wpm": 155.03875968992247,
+     "f0_range_st": 14.92,
+     "rms_dyn_db": 5.57,
+     "longest_pause_s": 0.3,
+     "liveliness": 18.77
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.0,
+   "start_sec": 59.667,
+   "dur_sec": 3.863,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  }
+ ],
+ "total_sec": 63.53,
+ "gap_sec": 0.18,
+ "pause_sec": 0.0,
+ "pause_after_sentences": [],
+ "s1_redo": "hook re-synth on 3.8 (3.1 takes 80/93 wpm raw, final 97 wpm, 6.80 s \u2014 contradiction landed at ~6 s)"
+}
