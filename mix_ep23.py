@@ -107,7 +107,7 @@ def build(noacc, out):
     fc = [f"[0:a]{vo_chain}[vo]"]
     # music: trim, payoff dip (S12-S13) to 70%, tail fade, sidechain by VO
     dip0, dip1 = SB[12][0] - 0.2, DUR - 1.0
-    fc.append(f"[1:a]aresample=48000,atrim=0:{DUR},volume=0.10,"
+    fc.append(f"[1:a]aresample=48000,atrim=0:{DUR},volume=0.06,"
               f"volume='1-0.30*clip((t-{dip0:.2f})/0.15\\,0\\,1)*clip(({dip1:.2f}-t)/0.15\\,0\\,1)':eval=frame,"
               f"afade=t=out:st={DUR-1.6}:d=1.6[musraw]")
     fc.append("[musraw][vo]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=300[mus]")
