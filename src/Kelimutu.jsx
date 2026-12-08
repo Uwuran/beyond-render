@@ -262,12 +262,17 @@ const BeatB2 = ({frame}) => {
   const f = frame - start;
   const dur = BS[3] - start;
   const blueF = fOf(WBLUE, 10) - start;
-  // two-push pan: first push 0-55% of the beat, second push 55-100%
+  // two-push pan: first push 0-55% of the beat, second push 55-100%.
+  // EDGE FIX: pan runs NEGATIVE (right-to-left) and stays within the
+  // scale overflow margin — a +95px pan at scale 1.22 left a 34px dark
+  // gap on the left edge (seen on the run-4 master f460 still). At
+  // scale 1.25 the overflow is 90px/side; max on-screen shift 60*1.25
+  // = 75px < 90px, so the frame stays full-bleed.
   const panX = f < dur * 0.55
-    ? interpolate(f, [0, dur * 0.55], [0, 55], clamp)
-    : interpolate(f, [dur * 0.55, dur], [55, 95], clamp);
+    ? interpolate(f, [0, dur * 0.55], [0, -35], clamp)
+    : interpolate(f, [dur * 0.55, dur], [-35, -60], clamp);
   return (
-    <Stage frame={f} dur={dur} from={1.22} to={1.22} origin="50% 50%" panX={0}
+    <Stage frame={f} dur={dur} from={1.25} to={1.25} origin="50% 50%" panX={0}
       panFn={() => panX}
       scene={<Bg src="bgimg-ep23/plate-bupu.jpg" />}>
       <Mist frame={f} count={22} speed={0.55} />
@@ -307,7 +312,7 @@ const BeatB4 = ({frame}) => {
   const redF = fOf(WRED, 10) - start;
   const pulse = 0.5 + 0.5 * Math.sin(f / 9); // NS2: "BURNS RED" glows
   return (
-    <Stage frame={f} dur={dur} from={1.25} to={1.25} origin="50% 50%" panX={-70} panY={30}
+    <Stage frame={f} dur={dur} from={1.25} to={1.25} origin="50% 50%" panX={-60} panY={25}
       scene={<Bg src="bgimg-ep23/plate-red.jpg" />}>
       <Mist frame={f} count={16} speed={0.4} />
       <Chip frame={f} f={redF} left={36} top={140}>TIWU ATA POLO</Chip>
