@@ -116,7 +116,7 @@ def build(noacc, out):
         f"clip((t-{a:.2f})/0.5\\,0\\,1)*clip(({b:.2f}-t)/0.5\\,0\\,1)"
         for a, b in MURMUR_WIN)
     fc.append(f"[2:a]aresample=48000,aloop=loop=4:size=4000000,atrim=0:{DUR},"
-              f"volume='0.08*({gate})':eval=frame,"
+              f"volume='0.05*({gate})':eval=frame,"
               f"afade=t=in:st=0:d=1.0,afade=t=out:st={DUR-1.6}:d=1.6[mur]")
     labels = ["[vo]", "[mus]", "[mur]"]
     idx = 3
