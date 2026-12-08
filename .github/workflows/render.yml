@@ -25,6 +25,11 @@ on:
         required: true
         type: number
         default: 18
+      entry:
+        description: 'Entry point Remotion (untuk render episode yang entry-nya terpisah dari src/index.js saat workstream paralel)'
+        required: false
+        type: string
+        default: 'src/index.js'
 
 # Satu render per ref pada satu waktu; run baru membatalkan run lama
 # yang belum selesai agar tidak menghabiskan antrean runner.
@@ -60,7 +65,7 @@ jobs:
       - name: Hitung rentang frame
         id: frames
         run: |
-          RESULT=$(node scripts/get-frames.mjs "${{ inputs.composition }}" "${{ inputs.chunk_count }}")
+          RESULT=$(node scripts/get-frames.mjs "${{ inputs.composition }}" "${{ inputs.chunk_count }}" "${{ inputs.entry }}")
           echo "Metadata: $RESULT"
           echo "frames=$(echo "$RESULT" | node -e "let d='';process.stdin.on('data',c=>d+=c).on('end',()=>console.log(JSON.parse(d).frames))")" >> "$GITHUB_OUTPUT"
           echo "chunks=$(echo "$RESULT" | node -e "let d='';process.stdin.on('data',c=>d+=c).on('end',()=>console.log(JSON.stringify(JSON.parse(d).chunks)))")" >> "$GITHUB_OUTPUT"
@@ -92,7 +97,7 @@ jobs:
       - name: Render rentang frame ${{ matrix.chunk.start }}-${{ matrix.chunk.end }}
         run: |
           mkdir -p out
-          npx remotion render src/index.js "${{ inputs.composition }}" \
+          npx remotion render "${{ inputs.entry }}" "${{ inputs.composition }}" \
             "out/chunk-${{ matrix.chunk.index }}.ts" \
             --codec=h264-ts \
             --gl=swangle \

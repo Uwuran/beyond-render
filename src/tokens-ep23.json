@@ -1,0 +1,1829 @@
+{
+ "totalSec": 62.839,
+ "transcript": "Three lakes, one volcano, zero warning. On flor\u00e9s in Indonesia, Mount Kalamutu holds three crater lakes and they change color. Tiwu Atabupu, the lake of old people, usually glows deep blue. Beside it, Tiwu coal-fine Nuwamuri turns green, the lake of young men and maidens. And Tiwu Atapolo, the bewitched lake, can burn red, then go dark. In one year, the lake's changed color six times. Under the water, volcanic vents pour out gas and minerals. Iron and manganese rust and shift, and the water changes color with them. Each lake has its own vents, so each lake changes on its own. One lake can glow green, while its neighbor turns red. But nobody can say when the next change will come. No calendar, no warning, the chemistry keeps its own time. This wasn't magic, this was chemistry. On a timer, nobody can read.",
+ "words": [
+  {
+   "word": "Three",
+   "start": 0.0,
+   "end": 0.48
+  },
+  {
+   "word": "lakes,",
+   "start": 0.48,
+   "end": 0.76
+  },
+  {
+   "word": "one",
+   "start": 1.22,
+   "end": 1.56
+  },
+  {
+   "word": "volcano,",
+   "start": 1.56,
+   "end": 1.96
+  },
+  {
+   "word": "zero",
+   "start": 2.58,
+   "end": 2.92
+  },
+  {
+   "word": "warning.",
+   "start": 2.92,
+   "end": 3.38
+  },
+  {
+   "word": "On",
+   "start": 4.12,
+   "end": 4.34
+  },
+  {
+   "word": "flor\u00e9s",
+   "start": 4.34,
+   "end": 4.88
+  },
+  {
+   "word": "in",
+   "start": 4.88,
+   "end": 5.16
+  },
+  {
+   "word": "Indonesia,",
+   "start": 5.16,
+   "end": 5.44
+  },
+  {
+   "word": "Mount",
+   "start": 6.08,
+   "end": 6.26
+  },
+  {
+   "word": "Kalamutu",
+   "start": 6.26,
+   "end": 7.0
+  },
+  {
+   "word": "holds",
+   "start": 7.0,
+   "end": 7.24
+  },
+  {
+   "word": "three",
+   "start": 7.24,
+   "end": 7.68
+  },
+  {
+   "word": "crater",
+   "start": 7.68,
+   "end": 7.98
+  },
+  {
+   "word": "lakes",
+   "start": 7.98,
+   "end": 8.34
+  },
+  {
+   "word": "and",
+   "start": 8.34,
+   "end": 8.78
+  },
+  {
+   "word": "they",
+   "start": 8.78,
+   "end": 8.88
+  },
+  {
+   "word": "change",
+   "start": 8.88,
+   "end": 9.12
+  },
+  {
+   "word": "color.",
+   "start": 9.12,
+   "end": 9.54
+  },
+  {
+   "word": "Tiwu",
+   "start": 10.28,
+   "end": 10.74
+  },
+  {
+   "word": "Atabupu,",
+   "start": 10.74,
+   "end": 11.3
+  },
+  {
+   "word": "the",
+   "start": 11.68,
+   "end": 11.92
+  },
+  {
+   "word": "lake",
+   "start": 11.92,
+   "end": 12.12
+  },
+  {
+   "word": "of",
+   "start": 12.12,
+   "end": 12.36
+  },
+  {
+   "word": "old",
+   "start": 12.36,
+   "end": 12.52
+  },
+  {
+   "word": "people,",
+   "start": 12.52,
+   "end": 12.8
+  },
+  {
+   "word": "usually",
+   "start": 13.16,
+   "end": 13.54
+  },
+  {
+   "word": "glows",
+   "start": 13.54,
+   "end": 14.02
+  },
+  {
+   "word": "deep",
+   "start": 14.02,
+   "end": 14.3
+  },
+  {
+   "word": "blue.",
+   "start": 14.3,
+   "end": 14.64
+  },
+  {
+   "word": "Beside",
+   "start": 15.42,
+   "end": 15.86
+  },
+  {
+   "word": "it,",
+   "start": 15.86,
+   "end": 16.0
+  },
+  {
+   "word": "Tiwu",
+   "start": 16.24,
+   "end": 16.68
+  },
+  {
+   "word": "coal",
+   "start": 16.68,
+   "end": 16.92
+  },
+  {
+   "word": "-fine",
+   "start": 16.92,
+   "end": 17.4
+  },
+  {
+   "word": "Nuwamuri",
+   "start": 17.4,
+   "end": 18.18
+  },
+  {
+   "word": "turns",
+   "start": 18.18,
+   "end": 18.64
+  },
+  {
+   "word": "green,",
+   "start": 18.64,
+   "end": 19.0
+  },
+  {
+   "word": "the",
+   "start": 19.46,
+   "end": 19.6
+  },
+  {
+   "word": "lake",
+   "start": 19.6,
+   "end": 19.8
+  },
+  {
+   "word": "of",
+   "start": 19.8,
+   "end": 20.04
+  },
+  {
+   "word": "young",
+   "start": 20.04,
+   "end": 20.26
+  },
+  {
+   "word": "men",
+   "start": 20.26,
+   "end": 20.6
+  },
+  {
+   "word": "and",
+   "start": 20.6,
+   "end": 20.86
+  },
+  {
+   "word": "maidens.",
+   "start": 20.86,
+   "end": 21.28
+  },
+  {
+   "word": "And",
+   "start": 22.1,
+   "end": 22.26
+  },
+  {
+   "word": "Tiwu",
+   "start": 22.26,
+   "end": 22.8
+  },
+  {
+   "word": "Atapolo,",
+   "start": 22.8,
+   "end": 23.46
+  },
+  {
+   "word": "the",
+   "start": 23.86,
+   "end": 23.96
+  },
+  {
+   "word": "bewitched",
+   "start": 23.96,
+   "end": 24.3
+  },
+  {
+   "word": "lake,",
+   "start": 24.3,
+   "end": 24.54
+  },
+  {
+   "word": "can",
+   "start": 24.88,
+   "end": 25.06
+  },
+  {
+   "word": "burn",
+   "start": 25.06,
+   "end": 25.28
+  },
+  {
+   "word": "red,",
+   "start": 25.28,
+   "end": 25.58
+  },
+  {
+   "word": "then",
+   "start": 26.1,
+   "end": 26.36
+  },
+  {
+   "word": "go",
+   "start": 26.36,
+   "end": 26.76
+  },
+  {
+   "word": "dark.",
+   "start": 26.76,
+   "end": 27.08
+  },
+  {
+   "word": "In",
+   "start": 27.08,
+   "end": 28.0
+  },
+  {
+   "word": "one",
+   "start": 28.0,
+   "end": 28.24
+  },
+  {
+   "word": "year,",
+   "start": 28.24,
+   "end": 28.58
+  },
+  {
+   "word": "the",
+   "start": 28.96,
+   "end": 29.02
+  },
+  {
+   "word": "lake's",
+   "start": 29.02,
+   "end": 29.4
+  },
+  {
+   "word": "changed",
+   "start": 29.4,
+   "end": 29.64
+  },
+  {
+   "word": "color",
+   "start": 29.64,
+   "end": 30.0
+  },
+  {
+   "word": "six",
+   "start": 30.0,
+   "end": 30.38
+  },
+  {
+   "word": "times.",
+   "start": 30.38,
+   "end": 30.82
+  },
+  {
+   "word": "Under",
+   "start": 31.6,
+   "end": 31.82
+  },
+  {
+   "word": "the",
+   "start": 31.82,
+   "end": 32.0
+  },
+  {
+   "word": "water,",
+   "start": 32.0,
+   "end": 32.26
+  },
+  {
+   "word": "volcanic",
+   "start": 32.52,
+   "end": 32.96
+  },
+  {
+   "word": "vents",
+   "start": 32.96,
+   "end": 33.42
+  },
+  {
+   "word": "pour",
+   "start": 33.42,
+   "end": 33.84
+  },
+  {
+   "word": "out",
+   "start": 33.84,
+   "end": 34.12
+  },
+  {
+   "word": "gas",
+   "start": 34.12,
+   "end": 34.42
+  },
+  {
+   "word": "and",
+   "start": 34.42,
+   "end": 34.78
+  },
+  {
+   "word": "minerals.",
+   "start": 34.78,
+   "end": 35.0
+  },
+  {
+   "word": "Iron",
+   "start": 35.94,
+   "end": 36.32
+  },
+  {
+   "word": "and",
+   "start": 36.32,
+   "end": 36.6
+  },
+  {
+   "word": "manganese",
+   "start": 36.6,
+   "end": 37.16
+  },
+  {
+   "word": "rust",
+   "start": 37.16,
+   "end": 37.56
+  },
+  {
+   "word": "and",
+   "start": 37.56,
+   "end": 37.88
+  },
+  {
+   "word": "shift,",
+   "start": 37.88,
+   "end": 38.22
+  },
+  {
+   "word": "and",
+   "start": 38.6,
+   "end": 38.82
+  },
+  {
+   "word": "the",
+   "start": 38.82,
+   "end": 38.92
+  },
+  {
+   "word": "water",
+   "start": 38.92,
+   "end": 39.16
+  },
+  {
+   "word": "changes",
+   "start": 39.16,
+   "end": 39.56
+  },
+  {
+   "word": "color",
+   "start": 39.56,
+   "end": 39.94
+  },
+  {
+   "word": "with",
+   "start": 39.94,
+   "end": 40.24
+  },
+  {
+   "word": "them.",
+   "start": 40.24,
+   "end": 40.42
+  },
+  {
+   "word": "Each",
+   "start": 41.22,
+   "end": 41.42
+  },
+  {
+   "word": "lake",
+   "start": 41.42,
+   "end": 41.76
+  },
+  {
+   "word": "has",
+   "start": 41.76,
+   "end": 42.16
+  },
+  {
+   "word": "its",
+   "start": 42.16,
+   "end": 42.32
+  },
+  {
+   "word": "own",
+   "start": 42.32,
+   "end": 42.64
+  },
+  {
+   "word": "vents,",
+   "start": 42.64,
+   "end": 43.02
+  },
+  {
+   "word": "so",
+   "start": 43.46,
+   "end": 43.68
+  },
+  {
+   "word": "each",
+   "start": 43.68,
+   "end": 44.0
+  },
+  {
+   "word": "lake",
+   "start": 44.0,
+   "end": 44.34
+  },
+  {
+   "word": "changes",
+   "start": 44.34,
+   "end": 44.92
+  },
+  {
+   "word": "on",
+   "start": 44.92,
+   "end": 45.24
+  },
+  {
+   "word": "its",
+   "start": 45.24,
+   "end": 45.4
+  },
+  {
+   "word": "own.",
+   "start": 45.4,
+   "end": 45.58
+  },
+  {
+   "word": "One",
+   "start": 46.14,
+   "end": 46.38
+  },
+  {
+   "word": "lake",
+   "start": 46.38,
+   "end": 46.7
+  },
+  {
+   "word": "can",
+   "start": 46.7,
+   "end": 46.92
+  },
+  {
+   "word": "glow",
+   "start": 46.92,
+   "end": 47.16
+  },
+  {
+   "word": "green,",
+   "start": 47.16,
+   "end": 47.5
+  },
+  {
+   "word": "while",
+   "start": 47.86,
+   "end": 48.04
+  },
+  {
+   "word": "its",
+   "start": 48.04,
+   "end": 48.2
+  },
+  {
+   "word": "neighbor",
+   "start": 48.2,
+   "end": 48.52
+  },
+  {
+   "word": "turns",
+   "start": 48.52,
+   "end": 48.86
+  },
+  {
+   "word": "red.",
+   "start": 48.86,
+   "end": 49.22
+  },
+  {
+   "word": "But",
+   "start": 49.78,
+   "end": 49.98
+  },
+  {
+   "word": "nobody",
+   "start": 49.98,
+   "end": 50.32
+  },
+  {
+   "word": "can",
+   "start": 50.32,
+   "end": 50.84
+  },
+  {
+   "word": "say",
+   "start": 50.84,
+   "end": 51.14
+  },
+  {
+   "word": "when",
+   "start": 51.14,
+   "end": 51.5
+  },
+  {
+   "word": "the",
+   "start": 51.5,
+   "end": 51.66
+  },
+  {
+   "word": "next",
+   "start": 51.66,
+   "end": 51.96
+  },
+  {
+   "word": "change",
+   "start": 51.96,
+   "end": 52.4
+  },
+  {
+   "word": "will",
+   "start": 52.4,
+   "end": 52.7
+  },
+  {
+   "word": "come.",
+   "start": 52.7,
+   "end": 52.9
+  },
+  {
+   "word": "No",
+   "start": 52.9,
+   "end": 53.96
+  },
+  {
+   "word": "calendar,",
+   "start": 53.96,
+   "end": 54.18
+  },
+  {
+   "word": "no",
+   "start": 54.82,
+   "end": 54.9
+  },
+  {
+   "word": "warning,",
+   "start": 54.9,
+   "end": 55.22
+  },
+  {
+   "word": "the",
+   "start": 55.74,
+   "end": 55.8
+  },
+  {
+   "word": "chemistry",
+   "start": 55.8,
+   "end": 56.1
+  },
+  {
+   "word": "keeps",
+   "start": 56.1,
+   "end": 56.46
+  },
+  {
+   "word": "its",
+   "start": 56.46,
+   "end": 56.7
+  },
+  {
+   "word": "own",
+   "start": 56.7,
+   "end": 56.92
+  },
+  {
+   "word": "time.",
+   "start": 56.92,
+   "end": 57.26
+  },
+  {
+   "word": "This",
+   "start": 58.02,
+   "end": 58.22
+  },
+  {
+   "word": "wasn't",
+   "start": 58.22,
+   "end": 58.52
+  },
+  {
+   "word": "magic,",
+   "start": 58.52,
+   "end": 58.86
+  },
+  {
+   "word": "this",
+   "start": 59.38,
+   "end": 59.58
+  },
+  {
+   "word": "was",
+   "start": 59.58,
+   "end": 59.8
+  },
+  {
+   "word": "chemistry.",
+   "start": 59.8,
+   "end": 60.14
+  },
+  {
+   "word": "On",
+   "start": 60.86,
+   "end": 60.9
+  },
+  {
+   "word": "a",
+   "start": 60.9,
+   "end": 60.98
+  },
+  {
+   "word": "timer,",
+   "start": 60.98,
+   "end": 61.22
+  },
+  {
+   "word": "nobody",
+   "start": 61.66,
+   "end": 61.84
+  },
+  {
+   "word": "can",
+   "start": 61.84,
+   "end": 62.08
+  },
+  {
+   "word": "read.",
+   "start": 62.08,
+   "end": 62.32
+  }
+ ],
+ "alignedWords": [
+  {
+   "word": "Three",
+   "start": 0.0,
+   "end": 0.557
+  },
+  {
+   "word": "lakes.",
+   "start": 0.557,
+   "end": 1.226
+  },
+  {
+   "word": "One",
+   "start": 1.226,
+   "end": 1.56
+  },
+  {
+   "word": "volcano.",
+   "start": 1.56,
+   "end": 1.96
+  },
+  {
+   "word": "Zero",
+   "start": 2.58,
+   "end": 2.92
+  },
+  {
+   "word": "warning.",
+   "start": 2.92,
+   "end": 3.38
+  },
+  {
+   "word": "On",
+   "start": 4.12,
+   "end": 4.34
+  },
+  {
+   "word": "Flores,",
+   "start": 4.34,
+   "end": 4.88
+  },
+  {
+   "word": "in",
+   "start": 4.88,
+   "end": 5.16
+  },
+  {
+   "word": "Indonesia,",
+   "start": 5.16,
+   "end": 5.44
+  },
+  {
+   "word": "Mount",
+   "start": 6.08,
+   "end": 6.26
+  },
+  {
+   "word": "Kelimutu",
+   "start": 6.26,
+   "end": 7.0
+  },
+  {
+   "word": "holds",
+   "start": 7.0,
+   "end": 7.24
+  },
+  {
+   "word": "three",
+   "start": 7.24,
+   "end": 7.68
+  },
+  {
+   "word": "crater",
+   "start": 7.68,
+   "end": 7.98
+  },
+  {
+   "word": "lakes",
+   "start": 7.98,
+   "end": 8.34
+  },
+  {
+   "word": "and",
+   "start": 8.34,
+   "end": 8.78
+  },
+  {
+   "word": "they",
+   "start": 8.78,
+   "end": 8.88
+  },
+  {
+   "word": "change",
+   "start": 8.88,
+   "end": 9.12
+  },
+  {
+   "word": "colour.",
+   "start": 9.12,
+   "end": 9.54
+  },
+  {
+   "word": "Tiwu",
+   "start": 10.28,
+   "end": 10.74
+  },
+  {
+   "word": "Ata",
+   "start": 10.74,
+   "end": 10.95
+  },
+  {
+   "word": "Bupu,",
+   "start": 10.95,
+   "end": 11.3
+  },
+  {
+   "word": "the",
+   "start": 11.68,
+   "end": 11.92
+  },
+  {
+   "word": "Lake",
+   "start": 11.92,
+   "end": 12.12
+  },
+  {
+   "word": "of",
+   "start": 12.12,
+   "end": 12.36
+  },
+  {
+   "word": "Old",
+   "start": 12.36,
+   "end": 12.52
+  },
+  {
+   "word": "People,",
+   "start": 12.52,
+   "end": 12.8
+  },
+  {
+   "word": "usually",
+   "start": 13.16,
+   "end": 13.54
+  },
+  {
+   "word": "glows",
+   "start": 13.54,
+   "end": 14.02
+  },
+  {
+   "word": "deep",
+   "start": 14.02,
+   "end": 14.3
+  },
+  {
+   "word": "blue.",
+   "start": 14.3,
+   "end": 14.64
+  },
+  {
+   "word": "Beside",
+   "start": 15.42,
+   "end": 15.86
+  },
+  {
+   "word": "it,",
+   "start": 15.86,
+   "end": 16.0
+  },
+  {
+   "word": "Tiwu",
+   "start": 16.24,
+   "end": 16.68
+  },
+  {
+   "word": "Ko'o",
+   "start": 16.68,
+   "end": 17.08
+  },
+  {
+   "word": "Fai",
+   "start": 17.08,
+   "end": 17.38
+  },
+  {
+   "word": "Nuwa",
+   "start": 17.38,
+   "end": 17.78
+  },
+  {
+   "word": "Muri",
+   "start": 17.78,
+   "end": 18.18
+  },
+  {
+   "word": "turns",
+   "start": 18.18,
+   "end": 18.64
+  },
+  {
+   "word": "green",
+   "start": 18.64,
+   "end": 19.0
+  },
+  {
+   "word": "the",
+   "start": 19.46,
+   "end": 19.6
+  },
+  {
+   "word": "Lake",
+   "start": 19.6,
+   "end": 19.8
+  },
+  {
+   "word": "of",
+   "start": 19.8,
+   "end": 20.04
+  },
+  {
+   "word": "Young",
+   "start": 20.04,
+   "end": 20.26
+  },
+  {
+   "word": "Men",
+   "start": 20.26,
+   "end": 20.6
+  },
+  {
+   "word": "and",
+   "start": 20.6,
+   "end": 20.86
+  },
+  {
+   "word": "Maidens.",
+   "start": 20.86,
+   "end": 21.28
+  },
+  {
+   "word": "And",
+   "start": 22.1,
+   "end": 22.26
+  },
+  {
+   "word": "Tiwu",
+   "start": 22.26,
+   "end": 22.8
+  },
+  {
+   "word": "Ata",
+   "start": 22.8,
+   "end": 23.048
+  },
+  {
+   "word": "Polo,",
+   "start": 23.048,
+   "end": 23.46
+  },
+  {
+   "word": "the",
+   "start": 23.86,
+   "end": 23.96
+  },
+  {
+   "word": "Bewitched",
+   "start": 23.96,
+   "end": 24.3
+  },
+  {
+   "word": "Lake,",
+   "start": 24.3,
+   "end": 24.54
+  },
+  {
+   "word": "can",
+   "start": 24.88,
+   "end": 25.06
+  },
+  {
+   "word": "burn",
+   "start": 25.06,
+   "end": 25.28
+  },
+  {
+   "word": "red",
+   "start": 25.28,
+   "end": 25.58
+  },
+  {
+   "word": "then",
+   "start": 26.1,
+   "end": 26.36
+  },
+  {
+   "word": "go",
+   "start": 26.36,
+   "end": 26.76
+  },
+  {
+   "word": "dark.",
+   "start": 26.76,
+   "end": 27.08
+  },
+  {
+   "word": "In",
+   "start": 27.08,
+   "end": 28.0
+  },
+  {
+   "word": "one",
+   "start": 28.0,
+   "end": 28.24
+  },
+  {
+   "word": "year,",
+   "start": 28.24,
+   "end": 28.58
+  },
+  {
+   "word": "the",
+   "start": 28.96,
+   "end": 29.02
+  },
+  {
+   "word": "lakes",
+   "start": 29.02,
+   "end": 29.4
+  },
+  {
+   "word": "changed",
+   "start": 29.4,
+   "end": 29.64
+  },
+  {
+   "word": "colour",
+   "start": 29.64,
+   "end": 30.0
+  },
+  {
+   "word": "six",
+   "start": 30.0,
+   "end": 30.38
+  },
+  {
+   "word": "times.",
+   "start": 30.38,
+   "end": 30.82
+  },
+  {
+   "word": "Under",
+   "start": 31.6,
+   "end": 31.82
+  },
+  {
+   "word": "the",
+   "start": 31.82,
+   "end": 32.0
+  },
+  {
+   "word": "water,",
+   "start": 32.0,
+   "end": 32.26
+  },
+  {
+   "word": "volcanic",
+   "start": 32.52,
+   "end": 32.96
+  },
+  {
+   "word": "vents",
+   "start": 32.96,
+   "end": 33.42
+  },
+  {
+   "word": "pour",
+   "start": 33.42,
+   "end": 33.84
+  },
+  {
+   "word": "out",
+   "start": 33.84,
+   "end": 34.12
+  },
+  {
+   "word": "gas",
+   "start": 34.12,
+   "end": 34.42
+  },
+  {
+   "word": "and",
+   "start": 34.42,
+   "end": 34.78
+  },
+  {
+   "word": "minerals.",
+   "start": 34.78,
+   "end": 35.0
+  },
+  {
+   "word": "Iron",
+   "start": 35.94,
+   "end": 36.32
+  },
+  {
+   "word": "and",
+   "start": 36.32,
+   "end": 36.6
+  },
+  {
+   "word": "manganese",
+   "start": 36.6,
+   "end": 37.16
+  },
+  {
+   "word": "rust",
+   "start": 37.16,
+   "end": 37.56
+  },
+  {
+   "word": "and",
+   "start": 37.56,
+   "end": 37.88
+  },
+  {
+   "word": "shift",
+   "start": 37.88,
+   "end": 38.22
+  },
+  {
+   "word": "and",
+   "start": 38.6,
+   "end": 38.82
+  },
+  {
+   "word": "the",
+   "start": 38.82,
+   "end": 38.92
+  },
+  {
+   "word": "water",
+   "start": 38.92,
+   "end": 39.16
+  },
+  {
+   "word": "changes",
+   "start": 39.16,
+   "end": 39.56
+  },
+  {
+   "word": "colour",
+   "start": 39.56,
+   "end": 39.94
+  },
+  {
+   "word": "with",
+   "start": 39.94,
+   "end": 40.24
+  },
+  {
+   "word": "them.",
+   "start": 40.24,
+   "end": 40.42
+  },
+  {
+   "word": "Each",
+   "start": 41.22,
+   "end": 41.42
+  },
+  {
+   "word": "lake",
+   "start": 41.42,
+   "end": 41.76
+  },
+  {
+   "word": "has",
+   "start": 41.76,
+   "end": 42.16
+  },
+  {
+   "word": "its",
+   "start": 42.16,
+   "end": 42.32
+  },
+  {
+   "word": "own",
+   "start": 42.32,
+   "end": 42.64
+  },
+  {
+   "word": "vents,",
+   "start": 42.64,
+   "end": 43.02
+  },
+  {
+   "word": "so",
+   "start": 43.46,
+   "end": 43.68
+  },
+  {
+   "word": "each",
+   "start": 43.68,
+   "end": 44.0
+  },
+  {
+   "word": "lake",
+   "start": 44.0,
+   "end": 44.34
+  },
+  {
+   "word": "changes",
+   "start": 44.34,
+   "end": 44.92
+  },
+  {
+   "word": "on",
+   "start": 44.92,
+   "end": 45.24
+  },
+  {
+   "word": "its",
+   "start": 45.24,
+   "end": 45.4
+  },
+  {
+   "word": "own.",
+   "start": 45.4,
+   "end": 45.58
+  },
+  {
+   "word": "One",
+   "start": 46.14,
+   "end": 46.38
+  },
+  {
+   "word": "lake",
+   "start": 46.38,
+   "end": 46.7
+  },
+  {
+   "word": "can",
+   "start": 46.7,
+   "end": 46.92
+  },
+  {
+   "word": "glow",
+   "start": 46.92,
+   "end": 47.16
+  },
+  {
+   "word": "green",
+   "start": 47.16,
+   "end": 47.5
+  },
+  {
+   "word": "while",
+   "start": 47.86,
+   "end": 48.04
+  },
+  {
+   "word": "its",
+   "start": 48.04,
+   "end": 48.2
+  },
+  {
+   "word": "neighbour",
+   "start": 48.2,
+   "end": 48.52
+  },
+  {
+   "word": "turns",
+   "start": 48.52,
+   "end": 48.86
+  },
+  {
+   "word": "red.",
+   "start": 48.86,
+   "end": 49.22
+  },
+  {
+   "word": "But",
+   "start": 49.78,
+   "end": 49.98
+  },
+  {
+   "word": "nobody",
+   "start": 49.98,
+   "end": 50.32
+  },
+  {
+   "word": "can",
+   "start": 50.32,
+   "end": 50.84
+  },
+  {
+   "word": "say",
+   "start": 50.84,
+   "end": 51.14
+  },
+  {
+   "word": "when",
+   "start": 51.14,
+   "end": 51.5
+  },
+  {
+   "word": "the",
+   "start": 51.5,
+   "end": 51.66
+  },
+  {
+   "word": "next",
+   "start": 51.66,
+   "end": 51.96
+  },
+  {
+   "word": "change",
+   "start": 51.96,
+   "end": 52.4
+  },
+  {
+   "word": "will",
+   "start": 52.4,
+   "end": 52.7
+  },
+  {
+   "word": "come.",
+   "start": 52.7,
+   "end": 52.9
+  },
+  {
+   "word": "No",
+   "start": 52.9,
+   "end": 53.96
+  },
+  {
+   "word": "calendar,",
+   "start": 53.96,
+   "end": 54.18
+  },
+  {
+   "word": "no",
+   "start": 54.82,
+   "end": 54.9
+  },
+  {
+   "word": "warning",
+   "start": 54.9,
+   "end": 55.22
+  },
+  {
+   "word": "the",
+   "start": 55.74,
+   "end": 55.8
+  },
+  {
+   "word": "chemistry",
+   "start": 55.8,
+   "end": 56.1
+  },
+  {
+   "word": "keeps",
+   "start": 56.1,
+   "end": 56.46
+  },
+  {
+   "word": "its",
+   "start": 56.46,
+   "end": 56.7
+  },
+  {
+   "word": "own",
+   "start": 56.7,
+   "end": 56.92
+  },
+  {
+   "word": "time.",
+   "start": 56.92,
+   "end": 57.26
+  },
+  {
+   "word": "This",
+   "start": 58.02,
+   "end": 58.22
+  },
+  {
+   "word": "wasn't",
+   "start": 58.22,
+   "end": 58.52
+  },
+  {
+   "word": "magic.",
+   "start": 58.52,
+   "end": 58.86
+  },
+  {
+   "word": "This",
+   "start": 59.38,
+   "end": 59.58
+  },
+  {
+   "word": "was",
+   "start": 59.58,
+   "end": 59.8
+  },
+  {
+   "word": "chemistry",
+   "start": 59.8,
+   "end": 60.14
+  },
+  {
+   "word": "on",
+   "start": 60.86,
+   "end": 60.9
+  },
+  {
+   "word": "a",
+   "start": 60.9,
+   "end": 60.98
+  },
+  {
+   "word": "timer",
+   "start": 60.98,
+   "end": 61.22
+  },
+  {
+   "word": "nobody",
+   "start": 61.66,
+   "end": 61.84
+  },
+  {
+   "word": "can",
+   "start": 61.84,
+   "end": 62.08
+  },
+  {
+   "word": "read.",
+   "start": 62.08,
+   "end": 62.32
+  }
+ ],
+ "chunks": [
+  {
+   "text": "Three lakes.",
+   "sentence": 1,
+   "startMs": 0,
+   "endMs": 1226
+  },
+  {
+   "text": "One volcano.",
+   "sentence": 1,
+   "startMs": 1226,
+   "endMs": 1960
+  },
+  {
+   "text": "Zero warning.",
+   "sentence": 1,
+   "startMs": 2580,
+   "endMs": 3380
+  },
+  {
+   "text": "On Flores,",
+   "sentence": 2,
+   "startMs": 4120,
+   "endMs": 4880
+  },
+  {
+   "text": "in Indonesia,",
+   "sentence": 2,
+   "startMs": 4880,
+   "endMs": 5440
+  },
+  {
+   "text": "Mount Kelimutu holds",
+   "sentence": 2,
+   "startMs": 6080,
+   "endMs": 7240
+  },
+  {
+   "text": "three crater lakes",
+   "sentence": 2,
+   "startMs": 7240,
+   "endMs": 8340
+  },
+  {
+   "text": "and they change colour.",
+   "sentence": 2,
+   "startMs": 8340,
+   "endMs": 9540
+  },
+  {
+   "text": "Tiwu Ata Bupu,",
+   "sentence": 3,
+   "startMs": 10280,
+   "endMs": 11300
+  },
+  {
+   "text": "the Lake",
+   "sentence": 3,
+   "startMs": 11680,
+   "endMs": 12120
+  },
+  {
+   "text": "of Old People,",
+   "sentence": 3,
+   "startMs": 12120,
+   "endMs": 12800
+  },
+  {
+   "text": "usually glows deep blue.",
+   "sentence": 3,
+   "startMs": 13160,
+   "endMs": 14640
+  },
+  {
+   "text": "Beside it,",
+   "sentence": 4,
+   "startMs": 15420,
+   "endMs": 16000
+  },
+  {
+   "text": "Tiwu Ko'o Fai",
+   "sentence": 4,
+   "startMs": 16240,
+   "endMs": 17380
+  },
+  {
+   "text": "Nuwa Muri turns",
+   "sentence": 4,
+   "startMs": 17380,
+   "endMs": 18640
+  },
+  {
+   "text": "green the Lake",
+   "sentence": 4,
+   "startMs": 18640,
+   "endMs": 19800
+  },
+  {
+   "text": "of Young Men",
+   "sentence": 4,
+   "startMs": 19800,
+   "endMs": 20600
+  },
+  {
+   "text": "and Maidens.",
+   "sentence": 4,
+   "startMs": 20600,
+   "endMs": 21280
+  },
+  {
+   "text": "And Tiwu Ata",
+   "sentence": 5,
+   "startMs": 22100,
+   "endMs": 23048
+  },
+  {
+   "text": "Polo, the Bewitched",
+   "sentence": 5,
+   "startMs": 23048,
+   "endMs": 24300
+  },
+  {
+   "text": "Lake, can burn",
+   "sentence": 5,
+   "startMs": 24300,
+   "endMs": 25280
+  },
+  {
+   "text": "red then go dark.",
+   "sentence": 5,
+   "startMs": 25280,
+   "endMs": 27080
+  },
+  {
+   "text": "In one year,",
+   "sentence": 6,
+   "startMs": 27080,
+   "endMs": 28580
+  },
+  {
+   "text": "the lakes changed",
+   "sentence": 6,
+   "startMs": 28960,
+   "endMs": 29640
+  },
+  {
+   "text": "colour six times.",
+   "sentence": 6,
+   "startMs": 29640,
+   "endMs": 30820
+  },
+  {
+   "text": "Under the water,",
+   "sentence": 7,
+   "startMs": 31600,
+   "endMs": 32260
+  },
+  {
+   "text": "volcanic vents pour",
+   "sentence": 7,
+   "startMs": 32520,
+   "endMs": 33840
+  },
+  {
+   "text": "out gas and minerals.",
+   "sentence": 7,
+   "startMs": 33840,
+   "endMs": 35000
+  },
+  {
+   "text": "Iron and manganese",
+   "sentence": 8,
+   "startMs": 35940,
+   "endMs": 37160
+  },
+  {
+   "text": "rust and shift",
+   "sentence": 8,
+   "startMs": 37160,
+   "endMs": 38220
+  },
+  {
+   "text": "and the water",
+   "sentence": 8,
+   "startMs": 38600,
+   "endMs": 39160
+  },
+  {
+   "text": "changes colour with them.",
+   "sentence": 8,
+   "startMs": 39160,
+   "endMs": 40420
+  },
+  {
+   "text": "Each lake has",
+   "sentence": 9,
+   "startMs": 41220,
+   "endMs": 42160
+  },
+  {
+   "text": "its own vents,",
+   "sentence": 9,
+   "startMs": 42160,
+   "endMs": 43020
+  },
+  {
+   "text": "so each lake",
+   "sentence": 9,
+   "startMs": 43460,
+   "endMs": 44340
+  },
+  {
+   "text": "changes on its own.",
+   "sentence": 9,
+   "startMs": 44340,
+   "endMs": 45580
+  },
+  {
+   "text": "One lake can",
+   "sentence": 10,
+   "startMs": 46140,
+   "endMs": 46920
+  },
+  {
+   "text": "glow green while",
+   "sentence": 10,
+   "startMs": 46920,
+   "endMs": 48040
+  },
+  {
+   "text": "its neighbour turns red.",
+   "sentence": 10,
+   "startMs": 48040,
+   "endMs": 49220
+  },
+  {
+   "text": "But nobody can",
+   "sentence": 11,
+   "startMs": 49780,
+   "endMs": 50840
+  },
+  {
+   "text": "say when",
+   "sentence": 11,
+   "startMs": 50840,
+   "endMs": 51500
+  },
+  {
+   "text": "the next change will come.",
+   "sentence": 11,
+   "startMs": 51500,
+   "endMs": 52900
+  },
+  {
+   "text": "No calendar,",
+   "sentence": 12,
+   "startMs": 52900,
+   "endMs": 54180
+  },
+  {
+   "text": "no warning",
+   "sentence": 12,
+   "startMs": 54820,
+   "endMs": 55220
+  },
+  {
+   "text": "the chemistry keeps its",
+   "sentence": 12,
+   "startMs": 55740,
+   "endMs": 56700
+  },
+  {
+   "text": "own time.",
+   "sentence": 12,
+   "startMs": 56700,
+   "endMs": 57260
+  },
+  {
+   "text": "This wasn't magic.",
+   "sentence": 13,
+   "startMs": 58020,
+   "endMs": 58860
+  },
+  {
+   "text": "This was chemistry",
+   "sentence": 13,
+   "startMs": 59380,
+   "endMs": 60140
+  },
+  {
+   "text": "on a timer",
+   "sentence": 13,
+   "startMs": 60860,
+   "endMs": 61220
+  },
+  {
+   "text": "nobody can read.",
+   "sentence": 13,
+   "startMs": 61660,
+   "endMs": 62320
+  }
+ ],
+ "sentenceBounds": [
+  [
+   0.0,
+   3.38
+  ],
+  [
+   4.12,
+   9.54
+  ],
+  [
+   10.28,
+   14.64
+  ],
+  [
+   15.42,
+   21.28
+  ],
+  [
+   22.1,
+   27.08
+  ],
+  [
+   27.08,
+   30.82
+  ],
+  [
+   31.6,
+   35.0
+  ],
+  [
+   35.94,
+   40.42
+  ],
+  [
+   41.22,
+   45.58
+  ],
+  [
+   46.14,
+   49.22
+  ],
+  [
+   49.78,
+   52.9
+  ],
+  [
+   52.9,
+   57.26
+  ],
+  [
+   58.02,
+   62.32
+  ]
+ ]
+}

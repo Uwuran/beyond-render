@@ -28,7 +28,7 @@ if (!Number.isInteger(chunkCount) || chunkCount < 1 || chunkCount > 20) {
   process.exit(1);
 }
 
-const entryPoint = 'src/index.js';
+const entryPoint = process.argv[4] || 'src/index.js';
 
 await ensureBrowser();
 const serveUrl = await bundle({entryPoint});
