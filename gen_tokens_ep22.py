@@ -16,7 +16,7 @@ SCRIPT = [
     "By December, fewer than a thousand emus were dead \u2014 against ten thousand rounds of ammunition.",
     "Their commander admitted the emus could face machine guns with the invulnerability of tanks.",
     "The army went home. The emus stayed.",
-    "Almost a century on, the emus still roam those fields.",
+    "Ninety-four years later, the emus still roam those fields.",
 ]
 GLUE = {"the", "a", "an", "of", "to", "and", "or", "in", "on", "is", "it", "was", "by", "for", "from", "with"}
 
@@ -30,6 +30,7 @@ NUM_PHRASES = [
     ("twenty thousand", "20000"),
     ("ten thousand", "10000"),
     ("a thousand", "1000"),
+    ("ninety-four", "94"),
 ]
 NUM_WORDS = {"one": "1", "two": "2", "three": "3", "ten": "10",
              "forty": "40", "five": "5", "seven": "7", "ninety": "90",
@@ -52,7 +53,7 @@ def norm_entries(words):
     while i < len(words):
         matched = False
         for phrase, digit in NUM_PHRASES:
-            pw = phrase.split()
+            pw = [clean(x) for x in phrase.split()]
             if low[i:i + len(pw)] == pw:
                 entries.append((digit, list(range(i, i + len(pw)))))
                 i += len(pw)

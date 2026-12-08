@@ -260,29 +260,30 @@
   },
   {
    "sentence": 12,
-   "text": "Almost a century on, the emus still roam those fields.",
+   "text": "Ninety-four years later, the emus still roam those fields.",
    "takes": [
     {
      "model": "gemini-3.8-flash-tts",
-     "raw_dur": 3.87,
-     "raw_wpm": 155.03875968992247,
-     "f0_range_st": 14.92,
-     "rms_dyn_db": 5.57,
-     "longest_pause_s": 0.3,
-     "liveliness": 18.77
+     "raw_dur": 4.31,
+     "raw_wpm": 139.21113689095128,
+     "f0_range_st": 21.39,
+     "rms_dyn_db": 5.77,
+     "longest_pause_s": 0.38,
+     "liveliness": 25.24
     }
    ],
    "chosen_model": "gemini-3.8-flash-tts",
-   "atempo": 1.0,
+   "atempo": 1.113,
    "start_sec": 59.667,
-   "dur_sec": 3.863,
+   "dur_sec": 3.876,
    "final_wpm": 155,
    "gap_after_sec": 0.18
   }
  ],
- "total_sec": 63.53,
+ "total_sec": 63.543,
  "gap_sec": 0.18,
  "pause_sec": 0.0,
  "pause_after_sentences": [],
- "s1_redo": "hook re-synth on 3.8 (3.1 takes 80/93 wpm raw, final 97 wpm, 6.80 s \u2014 contradiction landed at ~6 s)"
+ "s1_redo": "hook re-synth on 3.8 (3.1 takes 80/93 wpm raw, final 97 wpm, 6.80 s \u2014 contradiction landed at ~6 s)",
+ "s12_redo": "closing line reworded (slop-smell v: 'Almost a century on' echoed Ep21); re-synth on 3.8"
 }

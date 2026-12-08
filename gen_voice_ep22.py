@@ -47,7 +47,7 @@ SENTENCES = [
     "By December, fewer than a thousand emus were dead \u2014 against ten thousand rounds of ammunition.",
     "Their commander admitted the emus could face machine guns with the invulnerability of tanks.",
     "The army went home. The emus stayed.",
-    "Almost a century on, the emus still roam those fields.",
+    "Ninety-four years later, the emus still roam those fields.",
 ]
 # SPOKEN word counts ("1932" = "nineteen thirty-two" = 3; "a thousand" = 2;
 # "ten thousand" = 2; "twenty thousand" = 2; "second of November" = 4).
