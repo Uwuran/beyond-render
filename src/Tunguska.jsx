@@ -392,7 +392,7 @@ const BeatB6 = ({frame}) => {
       scaleFn={() => punchLvl}
       scene={<Bg src="bgimg-ep24/plate-cross.jpg" />}>
       <ShockRings frame={f} burstF={burstF} />
-      <Ash frame={f} count={24} speed={0.6} />
+      <Ash frame={f} count={36} speed={0.9} />
       <Herder frame={f} small />
       <Chip frame={f} f={rockF} left={36} top={200}>50 M ROCK</Chip>
       <Chip frame={f} f={rockF + 2} left={36} top={260} color="#9FE8C9">27 KM/S</Chip>
