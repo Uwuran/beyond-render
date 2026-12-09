@@ -1,0 +1,1911 @@
+{
+ "totalSec": 62.299,
+ "transcript": "What could flatten a forest the size of a city without leaving a crater? On 30 June 1908, the sky over Siberia split open. A fireball brighter than the sun crossed the sky, then exploded. 2000 square kilometers fell flat. Every tree pointing from one spot. Windows shattered 200 kilometers away. 19 years later, the first scientists arrived. No crater. A comet, some said. A ball of ice from deep space. But a comet should have left water behind. Almost none was found. A volcano, others argued. Gas bursting from below. But no volcanoes stood there. The trees fell in a circle from the sky. The answer came from the sky. A 50 meter rock racing at 27 kilometers a second. 8 kilometers up. The air squeezed it till it burst. 15 megatons, never touching the ground. The center trees never fell. The blast came straight down. What else falls above us? Unseen.",
+ "words": [
+  {
+   "word": "What",
+   "start": 0.0,
+   "end": 0.5
+  },
+  {
+   "word": "could",
+   "start": 0.5,
+   "end": 0.7
+  },
+  {
+   "word": "flatten",
+   "start": 0.7,
+   "end": 1.34
+  },
+  {
+   "word": "a",
+   "start": 1.34,
+   "end": 1.44
+  },
+  {
+   "word": "forest",
+   "start": 1.44,
+   "end": 1.86
+  },
+  {
+   "word": "the",
+   "start": 1.86,
+   "end": 2.22
+  },
+  {
+   "word": "size",
+   "start": 2.22,
+   "end": 2.48
+  },
+  {
+   "word": "of",
+   "start": 2.48,
+   "end": 2.74
+  },
+  {
+   "word": "a",
+   "start": 2.74,
+   "end": 2.8
+  },
+  {
+   "word": "city",
+   "start": 2.8,
+   "end": 3.14
+  },
+  {
+   "word": "without",
+   "start": 3.14,
+   "end": 3.8
+  },
+  {
+   "word": "leaving",
+   "start": 3.8,
+   "end": 4.4
+  },
+  {
+   "word": "a",
+   "start": 4.4,
+   "end": 4.52
+  },
+  {
+   "word": "crater?",
+   "start": 4.52,
+   "end": 4.8
+  },
+  {
+   "word": "On",
+   "start": 5.54,
+   "end": 5.66
+  },
+  {
+   "word": "30",
+   "start": 5.66,
+   "end": 5.92
+  },
+  {
+   "word": "June",
+   "start": 5.92,
+   "end": 6.34
+  },
+  {
+   "word": "1908,",
+   "start": 6.34,
+   "end": 7.14
+  },
+  {
+   "word": "the",
+   "start": 7.76,
+   "end": 7.8
+  },
+  {
+   "word": "sky",
+   "start": 7.8,
+   "end": 8.1
+  },
+  {
+   "word": "over",
+   "start": 8.1,
+   "end": 8.44
+  },
+  {
+   "word": "Siberia",
+   "start": 8.44,
+   "end": 8.7
+  },
+  {
+   "word": "split",
+   "start": 8.7,
+   "end": 9.38
+  },
+  {
+   "word": "open.",
+   "start": 9.38,
+   "end": 9.76
+  },
+  {
+   "word": "A",
+   "start": 10.18,
+   "end": 10.2
+  },
+  {
+   "word": "fireball",
+   "start": 10.2,
+   "end": 10.62
+  },
+  {
+   "word": "brighter",
+   "start": 10.62,
+   "end": 11.18
+  },
+  {
+   "word": "than",
+   "start": 11.18,
+   "end": 11.5
+  },
+  {
+   "word": "the",
+   "start": 11.5,
+   "end": 11.62
+  },
+  {
+   "word": "sun",
+   "start": 11.62,
+   "end": 11.88
+  },
+  {
+   "word": "crossed",
+   "start": 11.88,
+   "end": 12.24
+  },
+  {
+   "word": "the",
+   "start": 12.24,
+   "end": 12.52
+  },
+  {
+   "word": "sky,",
+   "start": 12.52,
+   "end": 12.8
+  },
+  {
+   "word": "then",
+   "start": 13.26,
+   "end": 13.6
+  },
+  {
+   "word": "exploded.",
+   "start": 13.6,
+   "end": 14.04
+  },
+  {
+   "word": "2000",
+   "start": 15.08,
+   "end": 15.08
+  },
+  {
+   "word": "square",
+   "start": 15.08,
+   "end": 15.5
+  },
+  {
+   "word": "kilometers",
+   "start": 15.5,
+   "end": 15.98
+  },
+  {
+   "word": "fell",
+   "start": 15.98,
+   "end": 16.36
+  },
+  {
+   "word": "flat.",
+   "start": 16.36,
+   "end": 16.68
+  },
+  {
+   "word": "Every",
+   "start": 17.28,
+   "end": 17.3
+  },
+  {
+   "word": "tree",
+   "start": 17.3,
+   "end": 17.62
+  },
+  {
+   "word": "pointing",
+   "start": 17.62,
+   "end": 18.0
+  },
+  {
+   "word": "from",
+   "start": 18.0,
+   "end": 18.3
+  },
+  {
+   "word": "one",
+   "start": 18.3,
+   "end": 18.52
+  },
+  {
+   "word": "spot.",
+   "start": 18.52,
+   "end": 18.84
+  },
+  {
+   "word": "Windows",
+   "start": 19.76,
+   "end": 19.76
+  },
+  {
+   "word": "shattered",
+   "start": 19.76,
+   "end": 20.16
+  },
+  {
+   "word": "200",
+   "start": 20.16,
+   "end": 20.62
+  },
+  {
+   "word": "kilometers",
+   "start": 20.62,
+   "end": 21.1
+  },
+  {
+   "word": "away.",
+   "start": 21.1,
+   "end": 21.62
+  },
+  {
+   "word": "19",
+   "start": 22.22,
+   "end": 22.22
+  },
+  {
+   "word": "years",
+   "start": 22.22,
+   "end": 22.46
+  },
+  {
+   "word": "later,",
+   "start": 22.46,
+   "end": 22.76
+  },
+  {
+   "word": "the",
+   "start": 23.12,
+   "end": 23.22
+  },
+  {
+   "word": "first",
+   "start": 23.22,
+   "end": 23.4
+  },
+  {
+   "word": "scientists",
+   "start": 23.4,
+   "end": 23.8
+  },
+  {
+   "word": "arrived.",
+   "start": 23.8,
+   "end": 24.22
+  },
+  {
+   "word": "No",
+   "start": 25.0,
+   "end": 25.06
+  },
+  {
+   "word": "crater.",
+   "start": 25.06,
+   "end": 25.22
+  },
+  {
+   "word": "A",
+   "start": 25.22,
+   "end": 25.68
+  },
+  {
+   "word": "comet,",
+   "start": 25.68,
+   "end": 25.94
+  },
+  {
+   "word": "some",
+   "start": 26.16,
+   "end": 26.42
+  },
+  {
+   "word": "said.",
+   "start": 26.42,
+   "end": 26.72
+  },
+  {
+   "word": "A",
+   "start": 27.4,
+   "end": 27.56
+  },
+  {
+   "word": "ball",
+   "start": 27.56,
+   "end": 27.8
+  },
+  {
+   "word": "of",
+   "start": 27.8,
+   "end": 28.08
+  },
+  {
+   "word": "ice",
+   "start": 28.08,
+   "end": 28.34
+  },
+  {
+   "word": "from",
+   "start": 28.34,
+   "end": 28.78
+  },
+  {
+   "word": "deep",
+   "start": 28.78,
+   "end": 29.04
+  },
+  {
+   "word": "space.",
+   "start": 29.04,
+   "end": 29.48
+  },
+  {
+   "word": "But",
+   "start": 30.22,
+   "end": 30.42
+  },
+  {
+   "word": "a",
+   "start": 30.42,
+   "end": 30.52
+  },
+  {
+   "word": "comet",
+   "start": 30.52,
+   "end": 30.84
+  },
+  {
+   "word": "should",
+   "start": 30.84,
+   "end": 31.32
+  },
+  {
+   "word": "have",
+   "start": 31.32,
+   "end": 31.46
+  },
+  {
+   "word": "left",
+   "start": 31.46,
+   "end": 31.68
+  },
+  {
+   "word": "water",
+   "start": 31.68,
+   "end": 32.08
+  },
+  {
+   "word": "behind.",
+   "start": 32.08,
+   "end": 32.48
+  },
+  {
+   "word": "Almost",
+   "start": 32.9,
+   "end": 33.18
+  },
+  {
+   "word": "none",
+   "start": 33.18,
+   "end": 33.6
+  },
+  {
+   "word": "was",
+   "start": 33.6,
+   "end": 33.96
+  },
+  {
+   "word": "found.",
+   "start": 33.96,
+   "end": 34.22
+  },
+  {
+   "word": "A",
+   "start": 34.84,
+   "end": 34.9
+  },
+  {
+   "word": "volcano,",
+   "start": 34.9,
+   "end": 35.18
+  },
+  {
+   "word": "others",
+   "start": 35.18,
+   "end": 35.82
+  },
+  {
+   "word": "argued.",
+   "start": 35.82,
+   "end": 36.14
+  },
+  {
+   "word": "Gas",
+   "start": 36.44,
+   "end": 36.72
+  },
+  {
+   "word": "bursting",
+   "start": 36.72,
+   "end": 37.08
+  },
+  {
+   "word": "from",
+   "start": 37.08,
+   "end": 37.48
+  },
+  {
+   "word": "below.",
+   "start": 37.48,
+   "end": 37.76
+  },
+  {
+   "word": "But",
+   "start": 38.18,
+   "end": 38.28
+  },
+  {
+   "word": "no",
+   "start": 38.28,
+   "end": 38.42
+  },
+  {
+   "word": "volcanoes",
+   "start": 38.42,
+   "end": 39.14
+  },
+  {
+   "word": "stood",
+   "start": 39.14,
+   "end": 39.4
+  },
+  {
+   "word": "there.",
+   "start": 39.4,
+   "end": 39.72
+  },
+  {
+   "word": "The",
+   "start": 40.28,
+   "end": 40.32
+  },
+  {
+   "word": "trees",
+   "start": 40.32,
+   "end": 40.6
+  },
+  {
+   "word": "fell",
+   "start": 40.6,
+   "end": 40.96
+  },
+  {
+   "word": "in",
+   "start": 40.96,
+   "end": 41.22
+  },
+  {
+   "word": "a",
+   "start": 41.22,
+   "end": 41.3
+  },
+  {
+   "word": "circle",
+   "start": 41.3,
+   "end": 41.64
+  },
+  {
+   "word": "from",
+   "start": 41.64,
+   "end": 42.0
+  },
+  {
+   "word": "the",
+   "start": 42.0,
+   "end": 42.14
+  },
+  {
+   "word": "sky.",
+   "start": 42.14,
+   "end": 42.38
+  },
+  {
+   "word": "The",
+   "start": 42.96,
+   "end": 43.04
+  },
+  {
+   "word": "answer",
+   "start": 43.04,
+   "end": 43.24
+  },
+  {
+   "word": "came",
+   "start": 43.24,
+   "end": 43.64
+  },
+  {
+   "word": "from",
+   "start": 43.64,
+   "end": 44.02
+  },
+  {
+   "word": "the",
+   "start": 44.02,
+   "end": 44.22
+  },
+  {
+   "word": "sky.",
+   "start": 44.22,
+   "end": 44.5
+  },
+  {
+   "word": "A",
+   "start": 45.24,
+   "end": 45.38
+  },
+  {
+   "word": "50",
+   "start": 45.38,
+   "end": 45.68
+  },
+  {
+   "word": "meter",
+   "start": 45.68,
+   "end": 45.96
+  },
+  {
+   "word": "rock",
+   "start": 45.96,
+   "end": 46.32
+  },
+  {
+   "word": "racing",
+   "start": 46.32,
+   "end": 46.8
+  },
+  {
+   "word": "at",
+   "start": 46.8,
+   "end": 47.1
+  },
+  {
+   "word": "27",
+   "start": 47.1,
+   "end": 47.54
+  },
+  {
+   "word": "kilometers",
+   "start": 47.54,
+   "end": 48.3
+  },
+  {
+   "word": "a",
+   "start": 48.3,
+   "end": 48.9
+  },
+  {
+   "word": "second.",
+   "start": 48.9,
+   "end": 49.34
+  },
+  {
+   "word": "8",
+   "start": 49.8,
+   "end": 49.94
+  },
+  {
+   "word": "kilometers",
+   "start": 49.94,
+   "end": 50.38
+  },
+  {
+   "word": "up.",
+   "start": 50.38,
+   "end": 50.78
+  },
+  {
+   "word": "The",
+   "start": 51.12,
+   "end": 51.14
+  },
+  {
+   "word": "air",
+   "start": 51.14,
+   "end": 51.36
+  },
+  {
+   "word": "squeezed",
+   "start": 51.36,
+   "end": 51.72
+  },
+  {
+   "word": "it",
+   "start": 51.72,
+   "end": 52.08
+  },
+  {
+   "word": "till",
+   "start": 52.08,
+   "end": 52.3
+  },
+  {
+   "word": "it",
+   "start": 52.3,
+   "end": 52.42
+  },
+  {
+   "word": "burst.",
+   "start": 52.42,
+   "end": 52.62
+  },
+  {
+   "word": "15",
+   "start": 52.62,
+   "end": 53.7
+  },
+  {
+   "word": "megatons,",
+   "start": 53.7,
+   "end": 54.42
+  },
+  {
+   "word": "never",
+   "start": 54.76,
+   "end": 55.08
+  },
+  {
+   "word": "touching",
+   "start": 55.08,
+   "end": 55.32
+  },
+  {
+   "word": "the",
+   "start": 55.32,
+   "end": 55.54
+  },
+  {
+   "word": "ground.",
+   "start": 55.54,
+   "end": 55.78
+  },
+  {
+   "word": "The",
+   "start": 56.32,
+   "end": 56.4
+  },
+  {
+   "word": "center",
+   "start": 56.4,
+   "end": 56.6
+  },
+  {
+   "word": "trees",
+   "start": 56.6,
+   "end": 56.96
+  },
+  {
+   "word": "never",
+   "start": 56.96,
+   "end": 57.32
+  },
+  {
+   "word": "fell.",
+   "start": 57.32,
+   "end": 57.62
+  },
+  {
+   "word": "The",
+   "start": 58.14,
+   "end": 58.16
+  },
+  {
+   "word": "blast",
+   "start": 58.16,
+   "end": 58.42
+  },
+  {
+   "word": "came",
+   "start": 58.42,
+   "end": 58.74
+  },
+  {
+   "word": "straight",
+   "start": 58.74,
+   "end": 59.04
+  },
+  {
+   "word": "down.",
+   "start": 59.04,
+   "end": 59.36
+  },
+  {
+   "word": "What",
+   "start": 59.96,
+   "end": 60.14
+  },
+  {
+   "word": "else",
+   "start": 60.14,
+   "end": 60.28
+  },
+  {
+   "word": "falls",
+   "start": 60.28,
+   "end": 60.54
+  },
+  {
+   "word": "above",
+   "start": 60.54,
+   "end": 60.82
+  },
+  {
+   "word": "us?",
+   "start": 60.82,
+   "end": 61.1
+  },
+  {
+   "word": "Unseen.",
+   "start": 61.56,
+   "end": 61.86
+  }
+ ],
+ "alignedWords": [
+  {
+   "word": "What",
+   "start": 0.0,
+   "end": 0.5
+  },
+  {
+   "word": "could",
+   "start": 0.5,
+   "end": 0.7
+  },
+  {
+   "word": "flatten",
+   "start": 0.7,
+   "end": 1.34
+  },
+  {
+   "word": "a",
+   "start": 1.34,
+   "end": 1.44
+  },
+  {
+   "word": "forest",
+   "start": 1.44,
+   "end": 1.86
+  },
+  {
+   "word": "the",
+   "start": 1.86,
+   "end": 2.22
+  },
+  {
+   "word": "size",
+   "start": 2.22,
+   "end": 2.48
+  },
+  {
+   "word": "of",
+   "start": 2.48,
+   "end": 2.74
+  },
+  {
+   "word": "a",
+   "start": 2.74,
+   "end": 2.8
+  },
+  {
+   "word": "city",
+   "start": 2.8,
+   "end": 3.14
+  },
+  {
+   "word": "without",
+   "start": 3.14,
+   "end": 3.8
+  },
+  {
+   "word": "leaving",
+   "start": 3.8,
+   "end": 4.4
+  },
+  {
+   "word": "a",
+   "start": 4.4,
+   "end": 4.52
+  },
+  {
+   "word": "crater?",
+   "start": 4.52,
+   "end": 4.8
+  },
+  {
+   "word": "On",
+   "start": 5.54,
+   "end": 5.66
+  },
+  {
+   "word": "30",
+   "start": 5.66,
+   "end": 5.92
+  },
+  {
+   "word": "June",
+   "start": 5.92,
+   "end": 6.34
+  },
+  {
+   "word": "1908,",
+   "start": 6.34,
+   "end": 7.14
+  },
+  {
+   "word": "the",
+   "start": 7.76,
+   "end": 7.8
+  },
+  {
+   "word": "sky",
+   "start": 7.8,
+   "end": 8.1
+  },
+  {
+   "word": "over",
+   "start": 8.1,
+   "end": 8.44
+  },
+  {
+   "word": "Siberia",
+   "start": 8.44,
+   "end": 8.7
+  },
+  {
+   "word": "split",
+   "start": 8.7,
+   "end": 9.38
+  },
+  {
+   "word": "open.",
+   "start": 9.38,
+   "end": 9.76
+  },
+  {
+   "word": "A",
+   "start": 10.18,
+   "end": 10.2
+  },
+  {
+   "word": "fireball",
+   "start": 10.2,
+   "end": 10.62
+  },
+  {
+   "word": "brighter",
+   "start": 10.62,
+   "end": 11.18
+  },
+  {
+   "word": "than",
+   "start": 11.18,
+   "end": 11.5
+  },
+  {
+   "word": "the",
+   "start": 11.5,
+   "end": 11.62
+  },
+  {
+   "word": "Sun",
+   "start": 11.62,
+   "end": 11.88
+  },
+  {
+   "word": "crossed",
+   "start": 11.88,
+   "end": 12.24
+  },
+  {
+   "word": "the",
+   "start": 12.24,
+   "end": 12.52
+  },
+  {
+   "word": "sky",
+   "start": 12.52,
+   "end": 12.8
+  },
+  {
+   "word": "then",
+   "start": 13.26,
+   "end": 13.6
+  },
+  {
+   "word": "exploded.",
+   "start": 13.6,
+   "end": 14.04
+  },
+  {
+   "word": "Two",
+   "start": 14.04,
+   "end": 14.34
+  },
+  {
+   "word": "thousand",
+   "start": 14.34,
+   "end": 14.64
+  },
+  {
+   "word": "square",
+   "start": 15.08,
+   "end": 15.5
+  },
+  {
+   "word": "kilometres",
+   "start": 15.5,
+   "end": 15.98
+  },
+  {
+   "word": "fell",
+   "start": 15.98,
+   "end": 16.36
+  },
+  {
+   "word": "flat,",
+   "start": 16.36,
+   "end": 16.68
+  },
+  {
+   "word": "every",
+   "start": 17.28,
+   "end": 17.3
+  },
+  {
+   "word": "tree",
+   "start": 17.3,
+   "end": 17.62
+  },
+  {
+   "word": "pointing",
+   "start": 17.62,
+   "end": 18.0
+  },
+  {
+   "word": "from",
+   "start": 18.0,
+   "end": 18.3
+  },
+  {
+   "word": "one",
+   "start": 18.3,
+   "end": 18.52
+  },
+  {
+   "word": "spot.",
+   "start": 18.52,
+   "end": 18.84
+  },
+  {
+   "word": "Windows",
+   "start": 18.84,
+   "end": 19.14
+  },
+  {
+   "word": "shattered",
+   "start": 19.76,
+   "end": 20.16
+  },
+  {
+   "word": "two",
+   "start": 20.16,
+   "end": 20.298
+  },
+  {
+   "word": "hundred",
+   "start": 20.298,
+   "end": 20.62
+  },
+  {
+   "word": "kilometres",
+   "start": 20.62,
+   "end": 21.1
+  },
+  {
+   "word": "away.",
+   "start": 21.1,
+   "end": 21.62
+  },
+  {
+   "word": "Nineteen",
+   "start": 21.62,
+   "end": 21.92
+  },
+  {
+   "word": "years",
+   "start": 22.22,
+   "end": 22.46
+  },
+  {
+   "word": "later,",
+   "start": 22.46,
+   "end": 22.76
+  },
+  {
+   "word": "the",
+   "start": 23.12,
+   "end": 23.22
+  },
+  {
+   "word": "first",
+   "start": 23.22,
+   "end": 23.4
+  },
+  {
+   "word": "scientist",
+   "start": 23.4,
+   "end": 23.8
+  },
+  {
+   "word": "arrived",
+   "start": 23.8,
+   "end": 24.22
+  },
+  {
+   "word": "no",
+   "start": 25.0,
+   "end": 25.06
+  },
+  {
+   "word": "crater.",
+   "start": 25.06,
+   "end": 25.22
+  },
+  {
+   "word": "A",
+   "start": 25.22,
+   "end": 25.68
+  },
+  {
+   "word": "comet,",
+   "start": 25.68,
+   "end": 25.94
+  },
+  {
+   "word": "some",
+   "start": 26.16,
+   "end": 26.42
+  },
+  {
+   "word": "said",
+   "start": 26.42,
+   "end": 26.72
+  },
+  {
+   "word": "a",
+   "start": 27.4,
+   "end": 27.56
+  },
+  {
+   "word": "ball",
+   "start": 27.56,
+   "end": 27.8
+  },
+  {
+   "word": "of",
+   "start": 27.8,
+   "end": 28.08
+  },
+  {
+   "word": "ice",
+   "start": 28.08,
+   "end": 28.34
+  },
+  {
+   "word": "from",
+   "start": 28.34,
+   "end": 28.78
+  },
+  {
+   "word": "deep",
+   "start": 28.78,
+   "end": 29.04
+  },
+  {
+   "word": "space.",
+   "start": 29.04,
+   "end": 29.48
+  },
+  {
+   "word": "But",
+   "start": 30.22,
+   "end": 30.42
+  },
+  {
+   "word": "a",
+   "start": 30.42,
+   "end": 30.52
+  },
+  {
+   "word": "comet",
+   "start": 30.52,
+   "end": 30.84
+  },
+  {
+   "word": "should",
+   "start": 30.84,
+   "end": 31.32
+  },
+  {
+   "word": "have",
+   "start": 31.32,
+   "end": 31.46
+  },
+  {
+   "word": "left",
+   "start": 31.46,
+   "end": 31.68
+  },
+  {
+   "word": "water",
+   "start": 31.68,
+   "end": 32.08
+  },
+  {
+   "word": "behind",
+   "start": 32.08,
+   "end": 32.48
+  },
+  {
+   "word": "almost",
+   "start": 32.9,
+   "end": 33.18
+  },
+  {
+   "word": "none",
+   "start": 33.18,
+   "end": 33.6
+  },
+  {
+   "word": "was",
+   "start": 33.6,
+   "end": 33.96
+  },
+  {
+   "word": "found.",
+   "start": 33.96,
+   "end": 34.22
+  },
+  {
+   "word": "A",
+   "start": 34.84,
+   "end": 34.9
+  },
+  {
+   "word": "volcano,",
+   "start": 34.9,
+   "end": 35.18
+  },
+  {
+   "word": "others",
+   "start": 35.18,
+   "end": 35.82
+  },
+  {
+   "word": "argued",
+   "start": 35.82,
+   "end": 36.14
+  },
+  {
+   "word": "gas",
+   "start": 36.44,
+   "end": 36.72
+  },
+  {
+   "word": "bursting",
+   "start": 36.72,
+   "end": 37.08
+  },
+  {
+   "word": "from",
+   "start": 37.08,
+   "end": 37.48
+  },
+  {
+   "word": "below.",
+   "start": 37.48,
+   "end": 37.76
+  },
+  {
+   "word": "But",
+   "start": 38.18,
+   "end": 38.28
+  },
+  {
+   "word": "no",
+   "start": 38.28,
+   "end": 38.42
+  },
+  {
+   "word": "volcano",
+   "start": 38.42,
+   "end": 39.14
+  },
+  {
+   "word": "stood",
+   "start": 39.14,
+   "end": 39.4
+  },
+  {
+   "word": "there",
+   "start": 39.4,
+   "end": 39.72
+  },
+  {
+   "word": "the",
+   "start": 40.28,
+   "end": 40.32
+  },
+  {
+   "word": "trees",
+   "start": 40.32,
+   "end": 40.6
+  },
+  {
+   "word": "fell",
+   "start": 40.6,
+   "end": 40.96
+  },
+  {
+   "word": "in",
+   "start": 40.96,
+   "end": 41.22
+  },
+  {
+   "word": "a",
+   "start": 41.22,
+   "end": 41.3
+  },
+  {
+   "word": "circle",
+   "start": 41.3,
+   "end": 41.64
+  },
+  {
+   "word": "from",
+   "start": 41.64,
+   "end": 42.0
+  },
+  {
+   "word": "the",
+   "start": 42.0,
+   "end": 42.14
+  },
+  {
+   "word": "sky.",
+   "start": 42.14,
+   "end": 42.38
+  },
+  {
+   "word": "The",
+   "start": 42.96,
+   "end": 43.04
+  },
+  {
+   "word": "answer",
+   "start": 43.04,
+   "end": 43.24
+  },
+  {
+   "word": "came",
+   "start": 43.24,
+   "end": 43.64
+  },
+  {
+   "word": "from",
+   "start": 43.64,
+   "end": 44.02
+  },
+  {
+   "word": "the",
+   "start": 44.02,
+   "end": 44.22
+  },
+  {
+   "word": "sky:",
+   "start": 44.22,
+   "end": 44.5
+  },
+  {
+   "word": "a",
+   "start": 45.24,
+   "end": 45.38
+  },
+  {
+   "word": "fifty-metre",
+   "start": 45.38,
+   "end": 45.68
+  },
+  {
+   "word": "rock,",
+   "start": 45.96,
+   "end": 46.32
+  },
+  {
+   "word": "racing",
+   "start": 46.32,
+   "end": 46.8
+  },
+  {
+   "word": "at",
+   "start": 46.8,
+   "end": 47.1
+  },
+  {
+   "word": "twenty-seven",
+   "start": 47.1,
+   "end": 47.54
+  },
+  {
+   "word": "kilometres",
+   "start": 47.54,
+   "end": 48.3
+  },
+  {
+   "word": "a",
+   "start": 48.3,
+   "end": 48.9
+  },
+  {
+   "word": "second.",
+   "start": 48.9,
+   "end": 49.34
+  },
+  {
+   "word": "Eight",
+   "start": 49.8,
+   "end": 49.94
+  },
+  {
+   "word": "kilometres",
+   "start": 49.94,
+   "end": 50.38
+  },
+  {
+   "word": "up,",
+   "start": 50.38,
+   "end": 50.78
+  },
+  {
+   "word": "the",
+   "start": 51.12,
+   "end": 51.14
+  },
+  {
+   "word": "air",
+   "start": 51.14,
+   "end": 51.36
+  },
+  {
+   "word": "squeezed",
+   "start": 51.36,
+   "end": 51.72
+  },
+  {
+   "word": "it",
+   "start": 51.72,
+   "end": 52.08
+  },
+  {
+   "word": "till",
+   "start": 52.08,
+   "end": 52.3
+  },
+  {
+   "word": "it",
+   "start": 52.3,
+   "end": 52.42
+  },
+  {
+   "word": "burst",
+   "start": 52.42,
+   "end": 52.62
+  },
+  {
+   "word": "fifteen",
+   "start": 52.62,
+   "end": 53.7
+  },
+  {
+   "word": "megatons,",
+   "start": 53.7,
+   "end": 54.42
+  },
+  {
+   "word": "never",
+   "start": 54.76,
+   "end": 55.08
+  },
+  {
+   "word": "touching",
+   "start": 55.08,
+   "end": 55.32
+  },
+  {
+   "word": "the",
+   "start": 55.32,
+   "end": 55.54
+  },
+  {
+   "word": "ground.",
+   "start": 55.54,
+   "end": 55.78
+  },
+  {
+   "word": "The",
+   "start": 56.32,
+   "end": 56.4
+  },
+  {
+   "word": "centre",
+   "start": 56.4,
+   "end": 56.6
+  },
+  {
+   "word": "trees",
+   "start": 56.6,
+   "end": 56.96
+  },
+  {
+   "word": "never",
+   "start": 56.96,
+   "end": 57.32
+  },
+  {
+   "word": "fell",
+   "start": 57.32,
+   "end": 57.62
+  },
+  {
+   "word": "the",
+   "start": 58.14,
+   "end": 58.16
+  },
+  {
+   "word": "blast",
+   "start": 58.16,
+   "end": 58.42
+  },
+  {
+   "word": "came",
+   "start": 58.42,
+   "end": 58.74
+  },
+  {
+   "word": "straight",
+   "start": 58.74,
+   "end": 59.04
+  },
+  {
+   "word": "down.",
+   "start": 59.04,
+   "end": 59.36
+  },
+  {
+   "word": "What",
+   "start": 59.96,
+   "end": 60.14
+  },
+  {
+   "word": "else",
+   "start": 60.14,
+   "end": 60.28
+  },
+  {
+   "word": "falls",
+   "start": 60.28,
+   "end": 60.54
+  },
+  {
+   "word": "above",
+   "start": 60.54,
+   "end": 60.82
+  },
+  {
+   "word": "us,",
+   "start": 60.82,
+   "end": 61.1
+  },
+  {
+   "word": "unseen?",
+   "start": 61.56,
+   "end": 61.86
+  }
+ ],
+ "chunks": [
+  {
+   "text": "What could flatten",
+   "sentence": 1,
+   "startMs": 0,
+   "endMs": 1340
+  },
+  {
+   "text": "a forest",
+   "sentence": 1,
+   "startMs": 1340,
+   "endMs": 1860
+  },
+  {
+   "text": "the size",
+   "sentence": 1,
+   "startMs": 1860,
+   "endMs": 2480
+  },
+  {
+   "text": "of a city without leaving",
+   "sentence": 1,
+   "startMs": 2480,
+   "endMs": 4400
+  },
+  {
+   "text": "a crater?",
+   "sentence": 1,
+   "startMs": 4400,
+   "endMs": 4800
+  },
+  {
+   "text": "On 30 June",
+   "sentence": 2,
+   "startMs": 5540,
+   "endMs": 6340
+  },
+  {
+   "text": "1908, the sky",
+   "sentence": 2,
+   "startMs": 6340,
+   "endMs": 8100
+  },
+  {
+   "text": "over Siberia split open.",
+   "sentence": 2,
+   "startMs": 8100,
+   "endMs": 9760
+  },
+  {
+   "text": "A fireball brighter",
+   "sentence": 3,
+   "startMs": 10180,
+   "endMs": 11180
+  },
+  {
+   "text": "than the Sun",
+   "sentence": 3,
+   "startMs": 11180,
+   "endMs": 11880
+  },
+  {
+   "text": "crossed the sky",
+   "sentence": 3,
+   "startMs": 11880,
+   "endMs": 12800
+  },
+  {
+   "text": "then exploded.",
+   "sentence": 3,
+   "startMs": 13260,
+   "endMs": 14040
+  },
+  {
+   "text": "Two thousand square",
+   "sentence": 4,
+   "startMs": 14040,
+   "endMs": 15500
+  },
+  {
+   "text": "kilometres fell flat,",
+   "sentence": 4,
+   "startMs": 15500,
+   "endMs": 16680
+  },
+  {
+   "text": "every tree pointing",
+   "sentence": 4,
+   "startMs": 17280,
+   "endMs": 18000
+  },
+  {
+   "text": "from one spot.",
+   "sentence": 4,
+   "startMs": 18000,
+   "endMs": 18840
+  },
+  {
+   "text": "Windows shattered two",
+   "sentence": 5,
+   "startMs": 18840,
+   "endMs": 20298
+  },
+  {
+   "text": "hundred kilometres away.",
+   "sentence": 5,
+   "startMs": 20298,
+   "endMs": 21620
+  },
+  {
+   "text": "Nineteen years later,",
+   "sentence": 6,
+   "startMs": 21620,
+   "endMs": 22760
+  },
+  {
+   "text": "the first scientist",
+   "sentence": 6,
+   "startMs": 23120,
+   "endMs": 23800
+  },
+  {
+   "text": "arrived no crater.",
+   "sentence": 6,
+   "startMs": 23800,
+   "endMs": 25220
+  },
+  {
+   "text": "A comet,",
+   "sentence": 7,
+   "startMs": 25220,
+   "endMs": 25940
+  },
+  {
+   "text": "some said",
+   "sentence": 7,
+   "startMs": 26160,
+   "endMs": 26720
+  },
+  {
+   "text": "a ball of ice",
+   "sentence": 7,
+   "startMs": 27400,
+   "endMs": 28340
+  },
+  {
+   "text": "from deep space.",
+   "sentence": 7,
+   "startMs": 28340,
+   "endMs": 29480
+  },
+  {
+   "text": "But a comet",
+   "sentence": 8,
+   "startMs": 30220,
+   "endMs": 30840
+  },
+  {
+   "text": "should have left",
+   "sentence": 8,
+   "startMs": 30840,
+   "endMs": 31680
+  },
+  {
+   "text": "water behind almost",
+   "sentence": 8,
+   "startMs": 31680,
+   "endMs": 33180
+  },
+  {
+   "text": "none was found.",
+   "sentence": 8,
+   "startMs": 33180,
+   "endMs": 34220
+  },
+  {
+   "text": "A volcano,",
+   "sentence": 9,
+   "startMs": 34840,
+   "endMs": 35180
+  },
+  {
+   "text": "others argued gas",
+   "sentence": 9,
+   "startMs": 35180,
+   "endMs": 36720
+  },
+  {
+   "text": "bursting from below.",
+   "sentence": 9,
+   "startMs": 36720,
+   "endMs": 37760
+  },
+  {
+   "text": "But no volcano",
+   "sentence": 10,
+   "startMs": 38180,
+   "endMs": 39140
+  },
+  {
+   "text": "stood there",
+   "sentence": 10,
+   "startMs": 39140,
+   "endMs": 39720
+  },
+  {
+   "text": "the trees fell",
+   "sentence": 10,
+   "startMs": 40280,
+   "endMs": 40960
+  },
+  {
+   "text": "in a circle",
+   "sentence": 10,
+   "startMs": 40960,
+   "endMs": 41640
+  },
+  {
+   "text": "from the sky.",
+   "sentence": 10,
+   "startMs": 41640,
+   "endMs": 42380
+  },
+  {
+   "text": "The answer came",
+   "sentence": 11,
+   "startMs": 42960,
+   "endMs": 43640
+  },
+  {
+   "text": "from the sky:",
+   "sentence": 11,
+   "startMs": 43640,
+   "endMs": 44500
+  },
+  {
+   "text": "a fifty-metre rock,",
+   "sentence": 11,
+   "startMs": 45240,
+   "endMs": 46320
+  },
+  {
+   "text": "racing at twenty-seven",
+   "sentence": 11,
+   "startMs": 46320,
+   "endMs": 47540
+  },
+  {
+   "text": "kilometres a second.",
+   "sentence": 11,
+   "startMs": 47540,
+   "endMs": 49340
+  },
+  {
+   "text": "Eight kilometres up,",
+   "sentence": 12,
+   "startMs": 49800,
+   "endMs": 50780
+  },
+  {
+   "text": "the air squeezed",
+   "sentence": 12,
+   "startMs": 51120,
+   "endMs": 51720
+  },
+  {
+   "text": "it till",
+   "sentence": 12,
+   "startMs": 51720,
+   "endMs": 52300
+  },
+  {
+   "text": "it burst fifteen megatons,",
+   "sentence": 12,
+   "startMs": 52300,
+   "endMs": 54420
+  },
+  {
+   "text": "never touching the ground.",
+   "sentence": 12,
+   "startMs": 54760,
+   "endMs": 55780
+  },
+  {
+   "text": "The centre trees",
+   "sentence": 13,
+   "startMs": 56320,
+   "endMs": 56960
+  },
+  {
+   "text": "never fell",
+   "sentence": 13,
+   "startMs": 56960,
+   "endMs": 57620
+  },
+  {
+   "text": "the blast came straight",
+   "sentence": 13,
+   "startMs": 58140,
+   "endMs": 59040
+  },
+  {
+   "text": "down. What else",
+   "sentence": 13,
+   "startMs": 59040,
+   "endMs": 60280
+  },
+  {
+   "text": "falls above us, unseen?",
+   "sentence": 13,
+   "startMs": 60280,
+   "endMs": 61860
+  }
+ ],
+ "sentenceBounds": [
+  [
+   0.0,
+   4.8
+  ],
+  [
+   5.54,
+   9.76
+  ],
+  [
+   10.18,
+   14.04
+  ],
+  [
+   14.04,
+   18.84
+  ],
+  [
+   18.84,
+   21.62
+  ],
+  [
+   21.62,
+   25.22
+  ],
+  [
+   25.22,
+   29.48
+  ],
+  [
+   30.22,
+   34.22
+  ],
+  [
+   34.84,
+   37.76
+  ],
+  [
+   38.18,
+   42.38
+  ],
+  [
+   42.96,
+   49.34
+  ],
+  [
+   49.8,
+   55.78
+  ],
+  [
+   56.32,
+   61.86
+  ]
+ ]
+}

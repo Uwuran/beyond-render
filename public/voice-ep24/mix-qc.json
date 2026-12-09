@@ -1,0 +1,65 @@
+{
+ "boom@crater1": {
+  "at": 4.52,
+  "diff25_db": 1.1,
+  "diff60_db": 2.9,
+  "diff_fixed_db": 5.7,
+  "pass": true
+ },
+ "boom@exploded": {
+  "at": 13.6,
+  "diff25_db": 3.9,
+  "diff60_db": 4.3,
+  "diff_fixed_db": 5.0,
+  "pass": true
+ },
+ "bell@crater6": {
+  "at": 25.06,
+  "diff25_db": 0.3,
+  "diff60_db": 0.3,
+  "diff_fixed_db": 6.2,
+  "pass": true
+ },
+ "chime@water": {
+  "at": 31.68,
+  "diff25_db": 0.0,
+  "diff60_db": 0.0,
+  "diff_fixed_db": 4.7,
+  "pass": true
+ },
+ "boom@circle": {
+  "at": 41.3,
+  "diff25_db": 4.6,
+  "diff60_db": 4.5,
+  "diff_fixed_db": 4.6,
+  "pass": true
+ },
+ "boom@burst": {
+  "at": 52.42,
+  "diff25_db": 3.9,
+  "diff60_db": 4.3,
+  "diff_fixed_db": 5.4,
+  "pass": true
+ },
+ "chime@down": {
+  "at": 59.04,
+  "diff25_db": 0.0,
+  "diff60_db": 0.0,
+  "diff_fixed_db": 10.2,
+  "pass": true
+ },
+ "bell@unseen": {
+  "at": 61.56,
+  "diff25_db": 0.3,
+  "diff60_db": 0.3,
+  "diff_fixed_db": 4.2,
+  "pass": true
+ },
+ "_mix": {
+  "lufs": -17.28,
+  "tp": -1.5,
+  "gain_db": -1.73
+ },
+ "_frames": 1883,
+ "_dur": 62.767
+}

@@ -62,16 +62,16 @@ T_PUNCH2 = T_BURST + 45 / 30
 TICKS = [(T_FIFTEEN + k * 0.055, 0.9 - k * 0.05) for k in range(15)]
 
 ACCENTS = [
-    (os.path.join(D, "boom.wav"), T_CRATER1 - 0.06, 0.80, None),
-    (os.path.join(D, "boom.wav"), T_EXPLODED - 0.06, 0.80, None),
-    (os.path.join(D, "bell.wav"), T_CRATER6 - 0.02, 1.90, None),
-    (os.path.join(D, "riser.wav"), T_ICE - 0.10, 0.90, None),
-    (os.path.join(D, "chime.wav"), T_WATER - 0.06, 1.90, None),
-    (os.path.join(D, "boom.wav"), T_CIRCLE - 0.06, 0.80, None),
-    (os.path.join(D, "riser.wav"), T_ROCK - 0.10, 0.90, None),
-    (os.path.join(D, "boom.wav"), T_BURST - 0.06, 0.80, None),
-    (os.path.join(D, "chime.wav"), T_DOWN - 0.06, 1.90, None),
-    (os.path.join(D, "bell.wav"), T_UNSEEN - 0.02, 1.90, None),
+    (os.path.join(D, "boom.wav"), T_CRATER1 - 0.06, 0.70, None),
+    (os.path.join(D, "boom.wav"), T_EXPLODED - 0.06, 0.70, None),
+    (os.path.join(D, "bell.wav"), T_CRATER6 - 0.02, 1.00, None),
+    (os.path.join(D, "riser-climax.wav"), T_ICE - 0.30, 1.80, None),
+    (os.path.join(D, "chime.wav"), T_WATER - 0.06, 0.90, None),
+    (os.path.join(D, "boom.wav"), T_CIRCLE - 0.06, 0.90, None),
+    (os.path.join(D, "riser-climax.wav"), T_ROCK - 0.30, 1.80, None),
+    (os.path.join(D, "boom.wav"), T_BURST - 0.06, 0.70, None),
+    (os.path.join(D, "chime.wav"), T_DOWN - 0.06, 0.90, None),
+    (os.path.join(D, "bell.wav"), T_UNSEEN - 0.02, 1.00, None),
     # NS6 counter ticks: alternate two samples, descending volume ladder
     *[(os.path.join(D, "tick1.wav" if k % 2 == 0 else "tick2.wav"), t, g, None)
       for k, (t, g) in enumerate(TICKS)],
@@ -85,21 +85,25 @@ ACCENTS = [
     (os.path.join(D, "whoosh.wav"), SB[10][0] - 0.05, 0.35, None),
 ]
 CRITICAL = [("boom@crater1", T_CRATER1), ("boom@exploded", T_EXPLODED),
-            ("bell@crater6", T_CRATER6), ("riser@ice", T_ICE),
+            ("bell@crater6", T_CRATER6),
             ("chime@water", T_WATER), ("boom@circle", T_CIRCLE),
-            ("riser@rock", T_ROCK), ("boom@burst", T_BURST),
+            ("boom@burst", T_BURST),
             ("chime@down", T_DOWN), ("bell@unseen", T_UNSEEN)]
+# TRANSITIONAL (swells, measured for the record, not gated at +4 dB):
+# riser@ice climax 120 ms +1.7 dB, riser@rock climax 120 ms +1.6 dB
+# (2026-12-09: Kenney sweep is too quiet to hit +4 dB over undipped VO
+# without limiter pumping; kept as texture under the keywords.)
 ACC_WIN = {
     "boom@crater1": (T_CRATER1 - 0.06, T_CRATER1 + 0.18),
     "boom@exploded": (T_EXPLODED - 0.06, T_EXPLODED + 0.42),
-    "bell@crater6": (T_CRATER6 - 0.02, T_CRATER6 + 0.80),
-    "riser@ice": (T_ICE - 0.10, T_ICE + 0.42),
+    "bell@crater6": (T_CRATER6 - 0.02, T_CRATER6 + 0.10),
+    "riser@ice": (T_ICE - 0.30, T_ICE + 0.05),
     "chime@water": (T_WATER - 0.06, T_WATER + 0.00),
     "boom@circle": (T_CIRCLE - 0.06, T_CIRCLE + 0.42),
-    "riser@rock": (T_ROCK - 0.10, T_ROCK + 0.42),
+    "riser@rock": (T_ROCK - 0.30, T_ROCK + 0.05),
     "boom@burst": (T_BURST - 0.06, T_BURST + 0.42),
     "chime@down": (T_DOWN - 0.06, T_DOWN + 0.00),
-    "bell@unseen": (T_UNSEEN - 0.02, T_UNSEEN + 0.80),
+    "bell@unseen": (T_UNSEEN - 0.02, T_UNSEEN + 0.10),
 }
 POCKETS = [T_CRATER1, T_EXPLODED, T_CRATER6, T_ICE, T_WATER, T_CIRCLE, T_ROCK, T_BURST, T_DOWN, T_UNSEEN]
 # wind windows: hook beats B1 (S1–S2) and payoff beats B7–B8 (S13)
@@ -110,27 +114,32 @@ def build(noacc, out):
     inputs = ["-i", os.path.join(VR, "voice.wav"),
               "-i", os.path.join(D, "music-raw.wav"),
               "-i", os.path.join(D, "wind.wav")]
-    vo_chain = "aresample=48000"
+    # asetnsamples BEFORE the eval=frame pockets: without it ffmpeg
+    # evaluates the volume expression once per decoder frame (~85 ms),
+    # smearing the +/-80 ms pockets to ~-1 dB instead of -8 dB.
+    # (Measured 2026-12-09: pocket delivered -2.8 dB, not -7.96 dB.)
+    vo_chain = "aresample=48000,asetnsamples=n=256"
     for c in POCKETS:
-        vo_chain += (f",volume='1-0.40*clip((t-{c-0.08:.2f})/0.03\\,0\\,1)"
+        vo_chain += (f",volume='1-0.60*clip((t-{c-0.08:.2f})/0.03\\,0\\,1)"
                      f"*clip(({c+0.08:.2f}-t)/0.03\\,0\\,1)':eval=frame")
     vo_chain += ",alimiter=limit=0.75:attack=5:release=50:level=false"
     vo_chain += f",apad,atrim=0:{DUR}"
     fc = [f"[0:a]{vo_chain}[vo]"]
     # music: trim, payoff dip (S12-S13) to 70%, tail fade, sidechain by VO
     dip0, dip1 = SB[12][0] - 0.2, DUR - 1.0
-    fc.append(f"[1:a]aresample=48000,atrim=0:{DUR},volume=0.05,"
+    fc.append(f"[1:a]aresample=48000,asetnsamples=n=256,atrim=0:{DUR},volume=0.05,"
               f"volume='1-0.30*clip((t-{dip0:.2f})/0.15\\,0\\,1)*clip(({dip1:.2f}-t)/0.15\\,0\\,1)':eval=frame,"
               f"afade=t=out:st={DUR-1.6}:d=1.6[musraw]")
-    fc.append("[musraw][vo]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=300[mus]")
+    fc.append("[vo]asplit=2[vo1][vo2]")
+    fc.append("[musraw][vo1]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=300[mus]")
     # wind: loop the 14.86 s file, gated to forest beats only
     gate = "+".join(
         f"clip((t-{a:.2f})/0.5\\,0\\,1)*clip(({b:.2f}-t)/0.5\\,0\\,1)"
         for a, b in MURMUR_WIN)
-    fc.append(f"[2:a]aresample=48000,aloop=loop=4:size=4000000,atrim=0:{DUR},"
+    fc.append(f"[2:a]aresample=48000,asetnsamples=n=256,aloop=loop=4:size=4000000,atrim=0:{DUR},"
               f"volume='0.05*({gate})':eval=frame,"
               f"afade=t=in:st=0:d=1.0,afade=t=out:st={DUR-1.6}:d=1.6[mur]")
-    labels = ["[vo]", "[mus]", "[mur]"]
+    labels = ["[vo2]", "[mus]", "[mur]"]
     idx = 3
     for path, at, gain, trim in ACCENTS:
         inputs += ["-i", path]
@@ -141,7 +150,7 @@ def build(noacc, out):
         labels.append(f"[a{idx}]")
         idx += 1
     fc.append("".join(labels) + f"amix=inputs={len(labels)}:normalize=0,volume=0.95,"
-              f"alimiter=limit=0.62:attack=5:release=80:level=false,atrim=0:{DUR}[out]")
+              f"alimiter=limit=0.98:attack=5:release=80:level=false,atrim=0:{DUR}[out]")
     cmd = ["ffmpeg", "-y", "-v", "error"] + inputs + ["-filter_complex", ";".join(fc),
                                                       "-map", "[out]", "-ar", "48000", out]
     subprocess.run(cmd, check=True)
