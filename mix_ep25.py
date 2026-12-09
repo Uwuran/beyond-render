@@ -19,7 +19,14 @@ steps across 0.8 s), bell @ "climbing" (S13).
 RS1 punch-in ticks in B4 (mechanism beat, starts at S6): jumps at +40f, +85f.
 DRIFT_ATEMPO: if the Actions render drifts, rebuild with the measured drift
 factor here (voice.wav atempo'd in the mix; tokens stay valid for captions
-because the composition ships mix-final.wav, not voice.wav).
+because the composition ships mix-final.wav, not voice.wav). NOTE 2026-12-09
+(Ep25 run 1): DO NOT USE this VO-only parameter — it desyncs the accents
+and VO pockets from the sped VO. The PROVEN method (Ep21, ratio 1.00690)
+is whole-mix atempo: `ffmpeg -i mix-orig.wav -af atempo=RATIO
+mix-final.wav` (RATIO = final-len/mix-len from the drift check), applied
+to the finished mix so VO + accents + music + wind all scale together.
+Ep25 run 1: ratio 1.00807, mix-final.wav 62.133 -> 61.647 s. mix-orig.wav
+is the uncompensated reference (kept locally, NOT committed).
 J-cut: audio is NOT shifted in this mix — caption sync depends on
 voice.wav tokens; the composition implements J-cut via beat boundaries.
 VO dominance gate: >=20 dB per sentence, true-bed method (ducked bed rebuilt
