@@ -1,0 +1,1907 @@
+{
+ "totalSec": 61.513,
+ "transcript": "You climb a volcano at two in the morning, and the mountain is on fire. Blue fire. This is Kawahijen, East Java, Indonesia, up the dark trail, masks on, the air stinging your eyes. Then you reach the rim, and the crater floor is burning blue. It looks like lava. It is not lava. Under the rock, sulfur gas escapes at 600 degrees. Touch air, and it ignites. Burning sulfur glows electric blue. Flames, five meters high. Rivers of molten sulfur still burning as they flow. By day, it burns on. But sunlight washes it out, and men work inside it. Miners breaking sulfur, carrying it out by hand. 90 kilograms on their shoulders. Up a crater wall, twice a day. Beside the flames, a lake a kilometer wide. PH 0.3, the largest acid lake on Earth. Tonight, the blue fire is still burning, and the miners are still climbing.",
+ "words": [
+  {
+   "word": "You",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "word": "climb",
+   "start": 0.14,
+   "end": 0.36
+  },
+  {
+   "word": "a",
+   "start": 0.36,
+   "end": 0.54
+  },
+  {
+   "word": "volcano",
+   "start": 0.54,
+   "end": 0.74
+  },
+  {
+   "word": "at",
+   "start": 0.74,
+   "end": 1.26
+  },
+  {
+   "word": "two",
+   "start": 1.26,
+   "end": 1.58
+  },
+  {
+   "word": "in",
+   "start": 1.58,
+   "end": 1.76
+  },
+  {
+   "word": "the",
+   "start": 1.76,
+   "end": 1.82
+  },
+  {
+   "word": "morning,",
+   "start": 1.82,
+   "end": 2.1
+  },
+  {
+   "word": "and",
+   "start": 2.54,
+   "end": 2.74
+  },
+  {
+   "word": "the",
+   "start": 2.74,
+   "end": 2.82
+  },
+  {
+   "word": "mountain",
+   "start": 2.82,
+   "end": 3.24
+  },
+  {
+   "word": "is",
+   "start": 3.24,
+   "end": 3.72
+  },
+  {
+   "word": "on",
+   "start": 3.72,
+   "end": 4.0
+  },
+  {
+   "word": "fire.",
+   "start": 4.0,
+   "end": 4.42
+  },
+  {
+   "word": "Blue",
+   "start": 5.18,
+   "end": 5.4
+  },
+  {
+   "word": "fire.",
+   "start": 5.4,
+   "end": 5.72
+  },
+  {
+   "word": "This",
+   "start": 6.04,
+   "end": 6.16
+  },
+  {
+   "word": "is",
+   "start": 6.16,
+   "end": 6.38
+  },
+  {
+   "word": "Kawahijen,",
+   "start": 6.38,
+   "end": 7.18
+  },
+  {
+   "word": "East",
+   "start": 7.4,
+   "end": 7.62
+  },
+  {
+   "word": "Java,",
+   "start": 7.62,
+   "end": 7.9
+  },
+  {
+   "word": "Indonesia,",
+   "start": 8.3,
+   "end": 8.56
+  },
+  {
+   "word": "up",
+   "start": 8.98,
+   "end": 9.04
+  },
+  {
+   "word": "the",
+   "start": 9.04,
+   "end": 9.26
+  },
+  {
+   "word": "dark",
+   "start": 9.26,
+   "end": 9.48
+  },
+  {
+   "word": "trail,",
+   "start": 9.48,
+   "end": 9.9
+  },
+  {
+   "word": "masks",
+   "start": 10.38,
+   "end": 10.5
+  },
+  {
+   "word": "on,",
+   "start": 10.5,
+   "end": 10.94
+  },
+  {
+   "word": "the",
+   "start": 11.62,
+   "end": 11.74
+  },
+  {
+   "word": "air",
+   "start": 11.74,
+   "end": 11.92
+  },
+  {
+   "word": "stinging",
+   "start": 11.92,
+   "end": 12.38
+  },
+  {
+   "word": "your",
+   "start": 12.38,
+   "end": 12.64
+  },
+  {
+   "word": "eyes.",
+   "start": 12.64,
+   "end": 12.9
+  },
+  {
+   "word": "Then",
+   "start": 13.58,
+   "end": 13.8
+  },
+  {
+   "word": "you",
+   "start": 13.8,
+   "end": 14.14
+  },
+  {
+   "word": "reach",
+   "start": 14.14,
+   "end": 14.36
+  },
+  {
+   "word": "the",
+   "start": 14.36,
+   "end": 14.64
+  },
+  {
+   "word": "rim,",
+   "start": 14.64,
+   "end": 14.86
+  },
+  {
+   "word": "and",
+   "start": 15.26,
+   "end": 15.42
+  },
+  {
+   "word": "the",
+   "start": 15.42,
+   "end": 15.52
+  },
+  {
+   "word": "crater",
+   "start": 15.52,
+   "end": 15.74
+  },
+  {
+   "word": "floor",
+   "start": 15.74,
+   "end": 16.2
+  },
+  {
+   "word": "is",
+   "start": 16.2,
+   "end": 16.6
+  },
+  {
+   "word": "burning",
+   "start": 16.6,
+   "end": 17.0
+  },
+  {
+   "word": "blue.",
+   "start": 17.0,
+   "end": 17.48
+  },
+  {
+   "word": "It",
+   "start": 18.18,
+   "end": 18.32
+  },
+  {
+   "word": "looks",
+   "start": 18.32,
+   "end": 18.62
+  },
+  {
+   "word": "like",
+   "start": 18.62,
+   "end": 18.94
+  },
+  {
+   "word": "lava.",
+   "start": 18.94,
+   "end": 19.18
+  },
+  {
+   "word": "It",
+   "start": 19.46,
+   "end": 19.56
+  },
+  {
+   "word": "is",
+   "start": 19.56,
+   "end": 19.68
+  },
+  {
+   "word": "not",
+   "start": 19.68,
+   "end": 19.9
+  },
+  {
+   "word": "lava.",
+   "start": 19.9,
+   "end": 20.3
+  },
+  {
+   "word": "Under",
+   "start": 20.82,
+   "end": 20.96
+  },
+  {
+   "word": "the",
+   "start": 20.96,
+   "end": 21.16
+  },
+  {
+   "word": "rock,",
+   "start": 21.16,
+   "end": 21.36
+  },
+  {
+   "word": "sulfur",
+   "start": 21.64,
+   "end": 21.9
+  },
+  {
+   "word": "gas",
+   "start": 21.9,
+   "end": 22.24
+  },
+  {
+   "word": "escapes",
+   "start": 22.24,
+   "end": 22.66
+  },
+  {
+   "word": "at",
+   "start": 22.66,
+   "end": 23.4
+  },
+  {
+   "word": "600",
+   "start": 23.4,
+   "end": 23.76
+  },
+  {
+   "word": "degrees.",
+   "start": 23.76,
+   "end": 24.32
+  },
+  {
+   "word": "Touch",
+   "start": 24.92,
+   "end": 25.08
+  },
+  {
+   "word": "air,",
+   "start": 25.08,
+   "end": 25.34
+  },
+  {
+   "word": "and",
+   "start": 25.72,
+   "end": 25.96
+  },
+  {
+   "word": "it",
+   "start": 25.96,
+   "end": 26.06
+  },
+  {
+   "word": "ignites.",
+   "start": 26.06,
+   "end": 26.38
+  },
+  {
+   "word": "Burning",
+   "start": 27.12,
+   "end": 27.28
+  },
+  {
+   "word": "sulfur",
+   "start": 27.28,
+   "end": 27.7
+  },
+  {
+   "word": "glows",
+   "start": 27.7,
+   "end": 28.14
+  },
+  {
+   "word": "electric",
+   "start": 28.14,
+   "end": 28.48
+  },
+  {
+   "word": "blue.",
+   "start": 28.48,
+   "end": 28.92
+  },
+  {
+   "word": "Flames,",
+   "start": 28.92,
+   "end": 29.72
+  },
+  {
+   "word": "five",
+   "start": 29.72,
+   "end": 30.42
+  },
+  {
+   "word": "meters",
+   "start": 30.42,
+   "end": 30.82
+  },
+  {
+   "word": "high.",
+   "start": 30.82,
+   "end": 31.2
+  },
+  {
+   "word": "Rivers",
+   "start": 31.76,
+   "end": 32.06
+  },
+  {
+   "word": "of",
+   "start": 32.06,
+   "end": 32.42
+  },
+  {
+   "word": "molten",
+   "start": 32.42,
+   "end": 32.7
+  },
+  {
+   "word": "sulfur",
+   "start": 32.7,
+   "end": 33.36
+  },
+  {
+   "word": "still",
+   "start": 33.36,
+   "end": 33.88
+  },
+  {
+   "word": "burning",
+   "start": 33.88,
+   "end": 34.36
+  },
+  {
+   "word": "as",
+   "start": 34.36,
+   "end": 34.64
+  },
+  {
+   "word": "they",
+   "start": 34.64,
+   "end": 34.76
+  },
+  {
+   "word": "flow.",
+   "start": 34.76,
+   "end": 35.04
+  },
+  {
+   "word": "By",
+   "start": 35.64,
+   "end": 35.84
+  },
+  {
+   "word": "day,",
+   "start": 35.84,
+   "end": 36.12
+  },
+  {
+   "word": "it",
+   "start": 36.28,
+   "end": 36.38
+  },
+  {
+   "word": "burns",
+   "start": 36.38,
+   "end": 36.72
+  },
+  {
+   "word": "on.",
+   "start": 36.72,
+   "end": 37.14
+  },
+  {
+   "word": "But",
+   "start": 37.72,
+   "end": 37.86
+  },
+  {
+   "word": "sunlight",
+   "start": 37.86,
+   "end": 38.18
+  },
+  {
+   "word": "washes",
+   "start": 38.18,
+   "end": 38.88
+  },
+  {
+   "word": "it",
+   "start": 38.88,
+   "end": 39.1
+  },
+  {
+   "word": "out,",
+   "start": 39.1,
+   "end": 39.26
+  },
+  {
+   "word": "and",
+   "start": 39.4,
+   "end": 39.58
+  },
+  {
+   "word": "men",
+   "start": 39.58,
+   "end": 39.78
+  },
+  {
+   "word": "work",
+   "start": 39.78,
+   "end": 40.06
+  },
+  {
+   "word": "inside",
+   "start": 40.06,
+   "end": 40.46
+  },
+  {
+   "word": "it.",
+   "start": 40.46,
+   "end": 40.68
+  },
+  {
+   "word": "Miners",
+   "start": 41.2,
+   "end": 41.66
+  },
+  {
+   "word": "breaking",
+   "start": 41.66,
+   "end": 42.0
+  },
+  {
+   "word": "sulfur,",
+   "start": 42.0,
+   "end": 42.44
+  },
+  {
+   "word": "carrying",
+   "start": 42.9,
+   "end": 43.22
+  },
+  {
+   "word": "it",
+   "start": 43.22,
+   "end": 43.48
+  },
+  {
+   "word": "out",
+   "start": 43.48,
+   "end": 43.6
+  },
+  {
+   "word": "by",
+   "start": 43.6,
+   "end": 43.8
+  },
+  {
+   "word": "hand.",
+   "start": 43.8,
+   "end": 44.06
+  },
+  {
+   "word": "90",
+   "start": 44.54,
+   "end": 44.9
+  },
+  {
+   "word": "kilograms",
+   "start": 44.9,
+   "end": 45.4
+  },
+  {
+   "word": "on",
+   "start": 45.4,
+   "end": 46.08
+  },
+  {
+   "word": "their",
+   "start": 46.08,
+   "end": 46.22
+  },
+  {
+   "word": "shoulders.",
+   "start": 46.22,
+   "end": 46.54
+  },
+  {
+   "word": "Up",
+   "start": 47.2,
+   "end": 47.26
+  },
+  {
+   "word": "a",
+   "start": 47.26,
+   "end": 47.38
+  },
+  {
+   "word": "crater",
+   "start": 47.38,
+   "end": 47.7
+  },
+  {
+   "word": "wall,",
+   "start": 47.7,
+   "end": 48.1
+  },
+  {
+   "word": "twice",
+   "start": 48.44,
+   "end": 48.68
+  },
+  {
+   "word": "a",
+   "start": 48.68,
+   "end": 48.94
+  },
+  {
+   "word": "day.",
+   "start": 48.94,
+   "end": 49.04
+  },
+  {
+   "word": "Beside",
+   "start": 49.38,
+   "end": 49.64
+  },
+  {
+   "word": "the",
+   "start": 49.64,
+   "end": 49.76
+  },
+  {
+   "word": "flames,",
+   "start": 49.76,
+   "end": 50.04
+  },
+  {
+   "word": "a",
+   "start": 50.38,
+   "end": 50.4
+  },
+  {
+   "word": "lake",
+   "start": 50.4,
+   "end": 50.62
+  },
+  {
+   "word": "a",
+   "start": 50.62,
+   "end": 50.84
+  },
+  {
+   "word": "kilometer",
+   "start": 50.84,
+   "end": 51.42
+  },
+  {
+   "word": "wide.",
+   "start": 51.42,
+   "end": 51.62
+  },
+  {
+   "word": "PH",
+   "start": 52.36,
+   "end": 52.46
+  },
+  {
+   "word": "0",
+   "start": 52.46,
+   "end": 53.04
+  },
+  {
+   "word": ".3,",
+   "start": 53.04,
+   "end": 53.84
+  },
+  {
+   "word": "the",
+   "start": 54.18,
+   "end": 54.34
+  },
+  {
+   "word": "largest",
+   "start": 54.34,
+   "end": 54.7
+  },
+  {
+   "word": "acid",
+   "start": 54.7,
+   "end": 55.08
+  },
+  {
+   "word": "lake",
+   "start": 55.08,
+   "end": 55.42
+  },
+  {
+   "word": "on",
+   "start": 55.42,
+   "end": 55.68
+  },
+  {
+   "word": "Earth.",
+   "start": 55.68,
+   "end": 56.04
+  },
+  {
+   "word": "Tonight,",
+   "start": 56.04,
+   "end": 56.74
+  },
+  {
+   "word": "the",
+   "start": 57.22,
+   "end": 57.24
+  },
+  {
+   "word": "blue",
+   "start": 57.24,
+   "end": 57.5
+  },
+  {
+   "word": "fire",
+   "start": 57.5,
+   "end": 57.84
+  },
+  {
+   "word": "is",
+   "start": 57.84,
+   "end": 58.24
+  },
+  {
+   "word": "still",
+   "start": 58.24,
+   "end": 58.52
+  },
+  {
+   "word": "burning,",
+   "start": 58.52,
+   "end": 58.92
+  },
+  {
+   "word": "and",
+   "start": 59.62,
+   "end": 59.68
+  },
+  {
+   "word": "the",
+   "start": 59.68,
+   "end": 59.8
+  },
+  {
+   "word": "miners",
+   "start": 59.8,
+   "end": 60.1
+  },
+  {
+   "word": "are",
+   "start": 60.1,
+   "end": 60.54
+  },
+  {
+   "word": "still",
+   "start": 60.54,
+   "end": 60.84
+  },
+  {
+   "word": "climbing.",
+   "start": 60.84,
+   "end": 61.24
+  }
+ ],
+ "alignedWords": [
+  {
+   "word": "You",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "word": "climb",
+   "start": 0.14,
+   "end": 0.36
+  },
+  {
+   "word": "a",
+   "start": 0.36,
+   "end": 0.54
+  },
+  {
+   "word": "volcano",
+   "start": 0.54,
+   "end": 0.74
+  },
+  {
+   "word": "at",
+   "start": 0.74,
+   "end": 1.26
+  },
+  {
+   "word": "two",
+   "start": 1.26,
+   "end": 1.58
+  },
+  {
+   "word": "in",
+   "start": 1.58,
+   "end": 1.76
+  },
+  {
+   "word": "the",
+   "start": 1.76,
+   "end": 1.82
+  },
+  {
+   "word": "morning",
+   "start": 1.82,
+   "end": 2.1
+  },
+  {
+   "word": "and",
+   "start": 2.54,
+   "end": 2.74
+  },
+  {
+   "word": "the",
+   "start": 2.74,
+   "end": 2.82
+  },
+  {
+   "word": "mountain",
+   "start": 2.82,
+   "end": 3.24
+  },
+  {
+   "word": "is",
+   "start": 3.24,
+   "end": 3.72
+  },
+  {
+   "word": "on",
+   "start": 3.72,
+   "end": 4.0
+  },
+  {
+   "word": "fire.",
+   "start": 4.0,
+   "end": 4.42
+  },
+  {
+   "word": "Blue",
+   "start": 5.18,
+   "end": 5.4
+  },
+  {
+   "word": "fire.",
+   "start": 5.4,
+   "end": 5.72
+  },
+  {
+   "word": "This",
+   "start": 6.04,
+   "end": 6.16
+  },
+  {
+   "word": "is",
+   "start": 6.16,
+   "end": 6.38
+  },
+  {
+   "word": "Kawah",
+   "start": 6.38,
+   "end": 6.78
+  },
+  {
+   "word": "Ijen,",
+   "start": 6.78,
+   "end": 7.18
+  },
+  {
+   "word": "East",
+   "start": 7.4,
+   "end": 7.62
+  },
+  {
+   "word": "Java,",
+   "start": 7.62,
+   "end": 7.9
+  },
+  {
+   "word": "Indonesia.",
+   "start": 8.3,
+   "end": 8.56
+  },
+  {
+   "word": "Up",
+   "start": 8.98,
+   "end": 9.04
+  },
+  {
+   "word": "the",
+   "start": 9.04,
+   "end": 9.26
+  },
+  {
+   "word": "dark",
+   "start": 9.26,
+   "end": 9.48
+  },
+  {
+   "word": "trail,",
+   "start": 9.48,
+   "end": 9.9
+  },
+  {
+   "word": "masks",
+   "start": 10.38,
+   "end": 10.5
+  },
+  {
+   "word": "on,",
+   "start": 10.5,
+   "end": 10.94
+  },
+  {
+   "word": "the",
+   "start": 11.62,
+   "end": 11.74
+  },
+  {
+   "word": "air",
+   "start": 11.74,
+   "end": 11.92
+  },
+  {
+   "word": "stinging",
+   "start": 11.92,
+   "end": 12.38
+  },
+  {
+   "word": "your",
+   "start": 12.38,
+   "end": 12.64
+  },
+  {
+   "word": "eyes.",
+   "start": 12.64,
+   "end": 12.9
+  },
+  {
+   "word": "Then",
+   "start": 13.58,
+   "end": 13.8
+  },
+  {
+   "word": "you",
+   "start": 13.8,
+   "end": 14.14
+  },
+  {
+   "word": "reach",
+   "start": 14.14,
+   "end": 14.36
+  },
+  {
+   "word": "the",
+   "start": 14.36,
+   "end": 14.64
+  },
+  {
+   "word": "rim",
+   "start": 14.64,
+   "end": 14.86
+  },
+  {
+   "word": "and",
+   "start": 15.26,
+   "end": 15.42
+  },
+  {
+   "word": "the",
+   "start": 15.42,
+   "end": 15.52
+  },
+  {
+   "word": "crater",
+   "start": 15.52,
+   "end": 15.74
+  },
+  {
+   "word": "floor",
+   "start": 15.74,
+   "end": 16.2
+  },
+  {
+   "word": "is",
+   "start": 16.2,
+   "end": 16.6
+  },
+  {
+   "word": "burning",
+   "start": 16.6,
+   "end": 17.0
+  },
+  {
+   "word": "blue.",
+   "start": 17.0,
+   "end": 17.48
+  },
+  {
+   "word": "It",
+   "start": 18.18,
+   "end": 18.32
+  },
+  {
+   "word": "looks",
+   "start": 18.32,
+   "end": 18.62
+  },
+  {
+   "word": "like",
+   "start": 18.62,
+   "end": 18.94
+  },
+  {
+   "word": "lava.",
+   "start": 18.94,
+   "end": 19.18
+  },
+  {
+   "word": "It",
+   "start": 19.46,
+   "end": 19.56
+  },
+  {
+   "word": "is",
+   "start": 19.56,
+   "end": 19.68
+  },
+  {
+   "word": "not",
+   "start": 19.68,
+   "end": 19.9
+  },
+  {
+   "word": "lava.",
+   "start": 19.9,
+   "end": 20.3
+  },
+  {
+   "word": "Under",
+   "start": 20.82,
+   "end": 20.96
+  },
+  {
+   "word": "the",
+   "start": 20.96,
+   "end": 21.16
+  },
+  {
+   "word": "rock,",
+   "start": 21.16,
+   "end": 21.36
+  },
+  {
+   "word": "sulfur",
+   "start": 21.64,
+   "end": 21.9
+  },
+  {
+   "word": "gas",
+   "start": 21.9,
+   "end": 22.24
+  },
+  {
+   "word": "escapes",
+   "start": 22.24,
+   "end": 22.66
+  },
+  {
+   "word": "at",
+   "start": 22.66,
+   "end": 23.4
+  },
+  {
+   "word": "six",
+   "start": 23.4,
+   "end": 23.508
+  },
+  {
+   "word": "hundred",
+   "start": 23.508,
+   "end": 23.76
+  },
+  {
+   "word": "degrees.",
+   "start": 23.76,
+   "end": 24.32
+  },
+  {
+   "word": "Touch",
+   "start": 24.92,
+   "end": 25.08
+  },
+  {
+   "word": "air,",
+   "start": 25.08,
+   "end": 25.34
+  },
+  {
+   "word": "and",
+   "start": 25.72,
+   "end": 25.96
+  },
+  {
+   "word": "it",
+   "start": 25.96,
+   "end": 26.06
+  },
+  {
+   "word": "ignites",
+   "start": 26.06,
+   "end": 26.38
+  },
+  {
+   "word": "burning",
+   "start": 27.12,
+   "end": 27.28
+  },
+  {
+   "word": "sulfur",
+   "start": 27.28,
+   "end": 27.7
+  },
+  {
+   "word": "glows",
+   "start": 27.7,
+   "end": 28.14
+  },
+  {
+   "word": "electric",
+   "start": 28.14,
+   "end": 28.48
+  },
+  {
+   "word": "blue.",
+   "start": 28.48,
+   "end": 28.92
+  },
+  {
+   "word": "Flames",
+   "start": 28.92,
+   "end": 29.72
+  },
+  {
+   "word": "five",
+   "start": 29.72,
+   "end": 30.42
+  },
+  {
+   "word": "metres",
+   "start": 30.42,
+   "end": 30.82
+  },
+  {
+   "word": "high.",
+   "start": 30.82,
+   "end": 31.2
+  },
+  {
+   "word": "Rivers",
+   "start": 31.76,
+   "end": 32.06
+  },
+  {
+   "word": "of",
+   "start": 32.06,
+   "end": 32.42
+  },
+  {
+   "word": "molten",
+   "start": 32.42,
+   "end": 32.7
+  },
+  {
+   "word": "sulfur,",
+   "start": 32.7,
+   "end": 33.36
+  },
+  {
+   "word": "still",
+   "start": 33.36,
+   "end": 33.88
+  },
+  {
+   "word": "burning",
+   "start": 33.88,
+   "end": 34.36
+  },
+  {
+   "word": "as",
+   "start": 34.36,
+   "end": 34.64
+  },
+  {
+   "word": "they",
+   "start": 34.64,
+   "end": 34.76
+  },
+  {
+   "word": "flow.",
+   "start": 34.76,
+   "end": 35.04
+  },
+  {
+   "word": "By",
+   "start": 35.64,
+   "end": 35.84
+  },
+  {
+   "word": "day",
+   "start": 35.84,
+   "end": 36.12
+  },
+  {
+   "word": "it",
+   "start": 36.28,
+   "end": 36.38
+  },
+  {
+   "word": "burns",
+   "start": 36.38,
+   "end": 36.72
+  },
+  {
+   "word": "on",
+   "start": 36.72,
+   "end": 37.14
+  },
+  {
+   "word": "but",
+   "start": 37.72,
+   "end": 37.86
+  },
+  {
+   "word": "sunlight",
+   "start": 37.86,
+   "end": 38.18
+  },
+  {
+   "word": "washes",
+   "start": 38.18,
+   "end": 38.88
+  },
+  {
+   "word": "it",
+   "start": 38.88,
+   "end": 39.1
+  },
+  {
+   "word": "out.",
+   "start": 39.1,
+   "end": 39.26
+  },
+  {
+   "word": "And",
+   "start": 39.4,
+   "end": 39.58
+  },
+  {
+   "word": "men",
+   "start": 39.58,
+   "end": 39.78
+  },
+  {
+   "word": "work",
+   "start": 39.78,
+   "end": 40.06
+  },
+  {
+   "word": "inside",
+   "start": 40.06,
+   "end": 40.46
+  },
+  {
+   "word": "it",
+   "start": 40.46,
+   "end": 40.68
+  },
+  {
+   "word": "miners",
+   "start": 41.2,
+   "end": 41.66
+  },
+  {
+   "word": "breaking",
+   "start": 41.66,
+   "end": 42.0
+  },
+  {
+   "word": "sulfur,",
+   "start": 42.0,
+   "end": 42.44
+  },
+  {
+   "word": "carrying",
+   "start": 42.9,
+   "end": 43.22
+  },
+  {
+   "word": "it",
+   "start": 43.22,
+   "end": 43.48
+  },
+  {
+   "word": "out",
+   "start": 43.48,
+   "end": 43.6
+  },
+  {
+   "word": "by",
+   "start": 43.6,
+   "end": 43.8
+  },
+  {
+   "word": "hand.",
+   "start": 43.8,
+   "end": 44.06
+  },
+  {
+   "word": "Ninety",
+   "start": 44.54,
+   "end": 44.9
+  },
+  {
+   "word": "kilograms",
+   "start": 44.9,
+   "end": 45.4
+  },
+  {
+   "word": "on",
+   "start": 45.4,
+   "end": 46.08
+  },
+  {
+   "word": "their",
+   "start": 46.08,
+   "end": 46.22
+  },
+  {
+   "word": "shoulders",
+   "start": 46.22,
+   "end": 46.54
+  },
+  {
+   "word": "up",
+   "start": 47.2,
+   "end": 47.26
+  },
+  {
+   "word": "a",
+   "start": 47.26,
+   "end": 47.38
+  },
+  {
+   "word": "crater",
+   "start": 47.38,
+   "end": 47.7
+  },
+  {
+   "word": "wall,",
+   "start": 47.7,
+   "end": 48.1
+  },
+  {
+   "word": "twice",
+   "start": 48.44,
+   "end": 48.68
+  },
+  {
+   "word": "a",
+   "start": 48.68,
+   "end": 48.94
+  },
+  {
+   "word": "day.",
+   "start": 48.94,
+   "end": 49.04
+  },
+  {
+   "word": "Beside",
+   "start": 49.38,
+   "end": 49.64
+  },
+  {
+   "word": "the",
+   "start": 49.64,
+   "end": 49.76
+  },
+  {
+   "word": "flames,",
+   "start": 49.76,
+   "end": 50.04
+  },
+  {
+   "word": "a",
+   "start": 50.38,
+   "end": 50.4
+  },
+  {
+   "word": "lake",
+   "start": 50.4,
+   "end": 50.62
+  },
+  {
+   "word": "a",
+   "start": 50.62,
+   "end": 50.84
+  },
+  {
+   "word": "kilometre",
+   "start": 50.84,
+   "end": 51.42
+  },
+  {
+   "word": "wide",
+   "start": 51.42,
+   "end": 51.62
+  },
+  {
+   "word": "pH",
+   "start": 52.36,
+   "end": 52.46
+  },
+  {
+   "word": "zero",
+   "start": 52.46,
+   "end": 52.828
+  },
+  {
+   "word": "point",
+   "start": 52.828,
+   "end": 53.288
+  },
+  {
+   "word": "three,",
+   "start": 53.288,
+   "end": 53.84
+  },
+  {
+   "word": "the",
+   "start": 54.18,
+   "end": 54.34
+  },
+  {
+   "word": "largest",
+   "start": 54.34,
+   "end": 54.7
+  },
+  {
+   "word": "acid",
+   "start": 54.7,
+   "end": 55.08
+  },
+  {
+   "word": "lake",
+   "start": 55.08,
+   "end": 55.42
+  },
+  {
+   "word": "on",
+   "start": 55.42,
+   "end": 55.68
+  },
+  {
+   "word": "Earth.",
+   "start": 55.68,
+   "end": 56.04
+  },
+  {
+   "word": "Tonight",
+   "start": 56.04,
+   "end": 56.74
+  },
+  {
+   "word": "the",
+   "start": 57.22,
+   "end": 57.24
+  },
+  {
+   "word": "blue",
+   "start": 57.24,
+   "end": 57.5
+  },
+  {
+   "word": "fire",
+   "start": 57.5,
+   "end": 57.84
+  },
+  {
+   "word": "is",
+   "start": 57.84,
+   "end": 58.24
+  },
+  {
+   "word": "still",
+   "start": 58.24,
+   "end": 58.52
+  },
+  {
+   "word": "burning",
+   "start": 58.52,
+   "end": 58.92
+  },
+  {
+   "word": "and",
+   "start": 59.62,
+   "end": 59.68
+  },
+  {
+   "word": "the",
+   "start": 59.68,
+   "end": 59.8
+  },
+  {
+   "word": "miners",
+   "start": 59.8,
+   "end": 60.1
+  },
+  {
+   "word": "are",
+   "start": 60.1,
+   "end": 60.54
+  },
+  {
+   "word": "still",
+   "start": 60.54,
+   "end": 60.84
+  },
+  {
+   "word": "climbing.",
+   "start": 60.84,
+   "end": 61.24
+  }
+ ],
+ "chunks": [
+  {
+   "text": "You climb",
+   "sentence": 1,
+   "startMs": 0,
+   "endMs": 360
+  },
+  {
+   "text": "a volcano at two",
+   "sentence": 1,
+   "startMs": 360,
+   "endMs": 1580
+  },
+  {
+   "text": "in the morning",
+   "sentence": 1,
+   "startMs": 1580,
+   "endMs": 2100
+  },
+  {
+   "text": "and the mountain",
+   "sentence": 1,
+   "startMs": 2540,
+   "endMs": 3240
+  },
+  {
+   "text": "is on fire.",
+   "sentence": 1,
+   "startMs": 3240,
+   "endMs": 4420
+  },
+  {
+   "text": "Blue fire.",
+   "sentence": 1,
+   "startMs": 5180,
+   "endMs": 5720
+  },
+  {
+   "text": "This is Kawah",
+   "sentence": 2,
+   "startMs": 6040,
+   "endMs": 6780
+  },
+  {
+   "text": "Ijen, East Java, Indonesia.",
+   "sentence": 2,
+   "startMs": 6780,
+   "endMs": 8560
+  },
+  {
+   "text": "Up the dark",
+   "sentence": 3,
+   "startMs": 8980,
+   "endMs": 9480
+  },
+  {
+   "text": "trail, masks",
+   "sentence": 3,
+   "startMs": 9480,
+   "endMs": 10500
+  },
+  {
+   "text": "on, the air stinging",
+   "sentence": 3,
+   "startMs": 10500,
+   "endMs": 12380
+  },
+  {
+   "text": "your eyes.",
+   "sentence": 3,
+   "startMs": 12380,
+   "endMs": 12900
+  },
+  {
+   "text": "Then you reach",
+   "sentence": 4,
+   "startMs": 13580,
+   "endMs": 14360
+  },
+  {
+   "text": "the rim",
+   "sentence": 4,
+   "startMs": 14360,
+   "endMs": 14860
+  },
+  {
+   "text": "and the crater floor",
+   "sentence": 4,
+   "startMs": 15260,
+   "endMs": 16200
+  },
+  {
+   "text": "is burning blue.",
+   "sentence": 4,
+   "startMs": 16200,
+   "endMs": 17480
+  },
+  {
+   "text": "It looks like",
+   "sentence": 5,
+   "startMs": 18180,
+   "endMs": 18940
+  },
+  {
+   "text": "lava. It",
+   "sentence": 5,
+   "startMs": 18940,
+   "endMs": 19560
+  },
+  {
+   "text": "is not lava.",
+   "sentence": 5,
+   "startMs": 19560,
+   "endMs": 20300
+  },
+  {
+   "text": "Under the rock,",
+   "sentence": 6,
+   "startMs": 20820,
+   "endMs": 21360
+  },
+  {
+   "text": "sulfur gas escapes",
+   "sentence": 6,
+   "startMs": 21640,
+   "endMs": 22660
+  },
+  {
+   "text": "at six hundred degrees.",
+   "sentence": 6,
+   "startMs": 22660,
+   "endMs": 24320
+  },
+  {
+   "text": "Touch air,",
+   "sentence": 7,
+   "startMs": 24920,
+   "endMs": 25340
+  },
+  {
+   "text": "and it ignites",
+   "sentence": 7,
+   "startMs": 25720,
+   "endMs": 26380
+  },
+  {
+   "text": "burning sulfur glows",
+   "sentence": 7,
+   "startMs": 27120,
+   "endMs": 28140
+  },
+  {
+   "text": "electric blue.",
+   "sentence": 7,
+   "startMs": 28140,
+   "endMs": 28920
+  },
+  {
+   "text": "Flames five metres",
+   "sentence": 8,
+   "startMs": 28920,
+   "endMs": 30820
+  },
+  {
+   "text": "high. Rivers",
+   "sentence": 8,
+   "startMs": 30820,
+   "endMs": 32060
+  },
+  {
+   "text": "of molten sulfur,",
+   "sentence": 8,
+   "startMs": 32060,
+   "endMs": 33360
+  },
+  {
+   "text": "still burning as",
+   "sentence": 8,
+   "startMs": 33360,
+   "endMs": 34640
+  },
+  {
+   "text": "they flow.",
+   "sentence": 8,
+   "startMs": 34640,
+   "endMs": 35040
+  },
+  {
+   "text": "By day",
+   "sentence": 9,
+   "startMs": 35640,
+   "endMs": 36120
+  },
+  {
+   "text": "it burns on but",
+   "sentence": 9,
+   "startMs": 36280,
+   "endMs": 37860
+  },
+  {
+   "text": "sunlight washes it out.",
+   "sentence": 9,
+   "startMs": 37860,
+   "endMs": 39260
+  },
+  {
+   "text": "And men work",
+   "sentence": 10,
+   "startMs": 39400,
+   "endMs": 40060
+  },
+  {
+   "text": "inside it miners",
+   "sentence": 10,
+   "startMs": 40060,
+   "endMs": 41660
+  },
+  {
+   "text": "breaking sulfur,",
+   "sentence": 10,
+   "startMs": 41660,
+   "endMs": 42440
+  },
+  {
+   "text": "carrying it out",
+   "sentence": 10,
+   "startMs": 42900,
+   "endMs": 43600
+  },
+  {
+   "text": "by hand.",
+   "sentence": 10,
+   "startMs": 43600,
+   "endMs": 44060
+  },
+  {
+   "text": "Ninety kilograms",
+   "sentence": 11,
+   "startMs": 44540,
+   "endMs": 45400
+  },
+  {
+   "text": "on their shoulders up",
+   "sentence": 11,
+   "startMs": 45400,
+   "endMs": 47260
+  },
+  {
+   "text": "a crater wall,",
+   "sentence": 11,
+   "startMs": 47260,
+   "endMs": 48100
+  },
+  {
+   "text": "twice a day.",
+   "sentence": 11,
+   "startMs": 48440,
+   "endMs": 49040
+  },
+  {
+   "text": "Beside the flames,",
+   "sentence": 12,
+   "startMs": 49380,
+   "endMs": 50040
+  },
+  {
+   "text": "a lake",
+   "sentence": 12,
+   "startMs": 50380,
+   "endMs": 50620
+  },
+  {
+   "text": "a kilometre wide pH",
+   "sentence": 12,
+   "startMs": 50620,
+   "endMs": 52460
+  },
+  {
+   "text": "zero point three,",
+   "sentence": 12,
+   "startMs": 52460,
+   "endMs": 53840
+  },
+  {
+   "text": "the largest acid",
+   "sentence": 12,
+   "startMs": 54180,
+   "endMs": 55080
+  },
+  {
+   "text": "lake on Earth.",
+   "sentence": 12,
+   "startMs": 55080,
+   "endMs": 56040
+  },
+  {
+   "text": "Tonight the blue",
+   "sentence": 13,
+   "startMs": 56040,
+   "endMs": 57500
+  },
+  {
+   "text": "fire is still",
+   "sentence": 13,
+   "startMs": 57500,
+   "endMs": 58520
+  },
+  {
+   "text": "burning and",
+   "sentence": 13,
+   "startMs": 58520,
+   "endMs": 59680
+  },
+  {
+   "text": "the miners are still climbing.",
+   "sentence": 13,
+   "startMs": 59680,
+   "endMs": 61240
+  }
+ ],
+ "sentenceBounds": [
+  [
+   0.0,
+   5.72
+  ],
+  [
+   6.04,
+   8.56
+  ],
+  [
+   8.98,
+   12.9
+  ],
+  [
+   13.58,
+   17.48
+  ],
+  [
+   18.18,
+   20.3
+  ],
+  [
+   20.82,
+   24.32
+  ],
+  [
+   24.92,
+   28.92
+  ],
+  [
+   28.92,
+   35.04
+  ],
+  [
+   35.64,
+   39.26
+  ],
+  [
+   39.4,
+   44.06
+  ],
+  [
+   44.54,
+   49.04
+  ],
+  [
+   49.38,
+   56.04
+  ],
+  [
+   56.04,
+   61.24
+  ]
+ ]
+}

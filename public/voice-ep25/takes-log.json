@@ -1,0 +1,310 @@
+{
+ "sentences": [
+  {
+   "sentence": 1,
+   "text": "You climb a volcano at two in the morning \u2014 and the mountain is on fire. Blue fire.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 7.48,
+     "raw_wpm": 136.36363636363635,
+     "f0_range_st": 14.09,
+     "rms_dyn_db": 5.54,
+     "longest_pause_s": 0.53,
+     "liveliness": 17.46
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 5.41,
+     "raw_wpm": 188.53974121996302,
+     "f0_range_st": 18.77,
+     "rms_dyn_db": 5.57,
+     "longest_pause_s": 0.77,
+     "liveliness": 21.68
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.92,
+   "start_sec": 0.0,
+   "dur_sec": 5.867,
+   "final_wpm": 174,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 2,
+   "text": "This is Kawah Ijen, East Java, Indonesia.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 3.32,
+     "raw_wpm": 126.50602409638554,
+     "f0_range_st": 16.41,
+     "rms_dyn_db": 5.34,
+     "longest_pause_s": 0.45,
+     "liveliness": 19.78
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.22,
+   "start_sec": 6.047,
+   "dur_sec": 2.721,
+   "final_wpm": 154,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 3,
+   "text": "Up the dark trail, masks on, the air stinging your eyes.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.12,
+     "raw_wpm": 160.19417475728156,
+     "f0_range_st": 25.35,
+     "rms_dyn_db": 4.62,
+     "longest_pause_s": 0.61,
+     "liveliness": 27.83
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.968,
+   "start_sec": 8.948,
+   "dur_sec": 4.246,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 4,
+   "text": "Then you reach the rim \u2014 and the crater floor is burning blue.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 5.36,
+     "raw_wpm": 134.32835820895522,
+     "f0_range_st": 13.02,
+     "rms_dyn_db": 4.99,
+     "longest_pause_s": 0.54,
+     "liveliness": 15.93
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.154,
+   "start_sec": 13.374,
+   "dur_sec": 4.639,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 5,
+   "text": "It looks like lava. It is not lava.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 2.33,
+     "raw_wpm": 206.0085836909871,
+     "f0_range_st": 19.96,
+     "rms_dyn_db": 6.3,
+     "longest_pause_s": 0.06,
+     "liveliness": 24.88
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.92,
+   "start_sec": 18.193,
+   "dur_sec": 2.516,
+   "final_wpm": 191,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 6,
+   "text": "Under the rock, sulfur gas escapes \u2014 at six hundred degrees.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.33,
+     "raw_wpm": 138.56812933025404,
+     "f0_range_st": 19.44,
+     "rms_dyn_db": 6.26,
+     "longest_pause_s": 0.52,
+     "liveliness": 23.41
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.119,
+   "start_sec": 20.889,
+   "dur_sec": 3.877,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 7,
+   "text": "Touch air, and it ignites \u2014 burning sulfur glows electric blue.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.76,
+     "raw_wpm": 126.05042016806723,
+     "f0_range_st": 19.99,
+     "rms_dyn_db": 6.37,
+     "longest_pause_s": 0.54,
+     "liveliness": 24.0
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 5.1,
+     "raw_wpm": 117.64705882352942,
+     "f0_range_st": 24.69,
+     "rms_dyn_db": 5.27,
+     "longest_pause_s": 0.62,
+     "liveliness": 27.66
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.22,
+   "start_sec": 24.946,
+   "dur_sec": 4.192,
+   "final_wpm": 143,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 8,
+   "text": "Flames five metres high. Rivers of molten sulfur, still burning as they flow.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 7.64,
+     "raw_wpm": 102.09424083769635,
+     "f0_range_st": 11.87,
+     "rms_dyn_db": 6.22,
+     "longest_pause_s": 0.61,
+     "liveliness": 15.63
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.22,
+   "start_sec": 29.318,
+   "dur_sec": 6.244,
+   "final_wpm": 125,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 9,
+   "text": "By day it burns on \u2014 but sunlight washes it out.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 3.3,
+     "raw_wpm": 181.8181818181818,
+     "f0_range_st": 20.16,
+     "rms_dyn_db": 6.39,
+     "longest_pause_s": 0.44,
+     "liveliness": 24.39
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.92,
+   "start_sec": 35.742,
+   "dur_sec": 3.574,
+   "final_wpm": 168,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 10,
+   "text": "And men work inside it \u2014 miners breaking sulfur, carrying it out by hand.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.49,
+     "raw_wpm": 173.71937639198217,
+     "f0_range_st": 18.28,
+     "rms_dyn_db": 5.3,
+     "longest_pause_s": 0.58,
+     "liveliness": 21.36
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.92,
+   "start_sec": 39.496,
+   "dur_sec": 4.866,
+   "final_wpm": 160,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 11,
+   "text": "Ninety kilograms on their shoulders \u2014 up a crater wall, twice a day.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.25,
+     "raw_wpm": 169.41176470588235,
+     "f0_range_st": 20.41,
+     "rms_dyn_db": 7.15,
+     "longest_pause_s": 0.42,
+     "liveliness": 25.28
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.92,
+   "start_sec": 44.542,
+   "dur_sec": 4.609,
+   "final_wpm": 156,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 12,
+   "text": "Beside the flames, a lake a kilometre wide \u2014 pH zero point three, the largest acid lake on Earth.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 7.4,
+     "raw_wpm": 145.94594594594594,
+     "f0_range_st": 20.53,
+     "rms_dyn_db": 6.2,
+     "longest_pause_s": 0.52,
+     "liveliness": 24.45
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.062,
+   "start_sec": 49.331,
+   "dur_sec": 6.984,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 13,
+   "text": "Tonight the blue fire is still burning \u2014 and the miners are still climbing.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 5.04,
+     "raw_wpm": 154.76190476190476,
+     "f0_range_st": 17.37,
+     "rms_dyn_db": 6.52,
+     "longest_pause_s": 0.6,
+     "liveliness": 21.38
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.74,
+     "raw_wpm": 164.55696202531647,
+     "f0_range_st": 19.28,
+     "rms_dyn_db": 5.83,
+     "longest_pause_s": 0.58,
+     "liveliness": 22.79
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.942,
+   "start_sec": 56.494,
+   "dur_sec": 5.019,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  }
+ ],
+ "voice_lufs": -14.01,
+ "voice_tp": -1.5,
+ "gap_sec": 0.18,
+ "pause_sec": 0.0,
+ "pause_after_sentences": [],
+ "total_sec": 61.513
+}

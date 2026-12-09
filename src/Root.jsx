@@ -11,6 +11,7 @@ import {CrookedForest, EP21_FRAMES} from './CrookedForest';
 import {EmuWar, EP22_FRAMES} from './EmuWar';
 import {LochNess, EP19_FRAMES} from './LochNess';
 import {Kelimutu, EP23_FRAMES} from './Kelimutu';
+import {KawahIjen, EP25_FRAMES} from './KawahIjen';
 // NOTE 2026-12-06 (Ep20): Ep20Baikal is RE-REGISTERED — the Ep19 workstream
 // unregistered it because the @remotion/three deps were not committed yet.
 // The Ep20 commit now includes Baikal.jsx + tokens-ep20.json + the three.js
@@ -104,6 +105,14 @@ export const Root = () => {
       id="Ep23Kelimutu"
       component={Kelimutu}
       durationInFrames={EP23_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Ep25KawahIjen"
+      component={KawahIjen}
+      durationInFrames={EP25_FRAMES}
       fps={30}
       width={1080}
       height={1920}
