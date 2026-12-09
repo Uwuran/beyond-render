@@ -1812,15 +1812,27 @@
    "endMs": 52300
   },
   {
-   "text": "it burst fifteen megatons,",
+   "text": "it burst",
    "sentence": 12,
    "startMs": 52300,
+   "endMs": 52620
+  },
+  {
+   "text": "fifteen megatons,",
+   "sentence": 12,
+   "startMs": 52620,
    "endMs": 54420
   },
   {
-   "text": "never touching the ground.",
+   "text": "never touching",
    "sentence": 12,
    "startMs": 54760,
+   "endMs": 55320
+  },
+  {
+   "text": "the ground.",
+   "sentence": 12,
+   "startMs": 55320,
    "endMs": 55780
   },
   {
