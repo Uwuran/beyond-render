@@ -178,7 +178,7 @@ def pocket_chain():
 
 
 def music_chain(music_vol):
-    dip0, dip1 = SB[12][0] - 0.2, DUR - 1.0
+    dip0, dip1 = SB[-1][0] - 0.2, DUR - 1.0
     return (f"[1:a]aresample=48000,atrim=0:{DUR},volume={music_vol},"
             f"volume='1-0.30*clip((t-{dip0:.2f})/0.15\\,0\\,1)*clip(({dip1:.2f}-t)/0.15\\,0\\,1)':eval=frame,"
             f"afade=t=out:st={DUR-1.6}:d=1.6[musraw]")
@@ -194,7 +194,7 @@ def build(noacc, out, music_vol, wind_vol):
     fc.append(music_chain(music_vol))
     fc.append("[musraw][vo]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=300[mus]")
     labels = ["[vom]", "[mus]"]
-    idx = 4
+    idx = 3  # Ep27: 3 base inputs (0=voice,1=music,2=voice-pocket) — no wind input
     for path, at, gain, trim in ACCENTS:
         inputs += ["-i", path]
         g = 0.0 if noacc else gain

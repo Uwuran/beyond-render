@@ -65,7 +65,7 @@ import TOKENS from './tokens-ep27.json';
 // the margin.
 const SB = TOKENS.sentenceBounds; // [[start,end] x12] seconds
 const F = (sec) => Math.round(sec * 30);
-export const EP27_FRAMES = 1860; // PLACEHOLDER — patched from tokens: round((SB[-1][1]+0.9)*30)
+export const EP27_FRAMES = 1853; // patched from tokens: round((60.86+0.9)*30)
 const TOTAL = EP27_FRAMES;
 const FONT = "'Montserrat', Arial, Helvetica, sans-serif";
 const FONT_URL = staticFile('fonts/Montserrat-ExtraBold.ttf');

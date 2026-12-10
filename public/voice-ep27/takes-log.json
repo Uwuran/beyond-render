@@ -1,0 +1,289 @@
+{
+ "sentences": [
+  {
+   "sentence": 1,
+   "text": "What if a book sat unread for six hundred years \u2014 and no one ever read a word?",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 5.35,
+     "raw_wpm": 190.65420560747665,
+     "f0_range_st": 15.72,
+     "rms_dyn_db": 6.17,
+     "longest_pause_s": 0.42,
+     "liveliness": 19.81
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 5.58,
+     "raw_wpm": 182.7956989247312,
+     "f0_range_st": 15.72,
+     "rms_dyn_db": 6.43,
+     "longest_pause_s": 0.67,
+     "liveliness": 19.53
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.92,
+   "start_sec": 0.0,
+   "dur_sec": 5.8,
+   "final_wpm": 176,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 2,
+   "text": "The Voynich manuscript \u2014 two hundred and forty pages, in a script found nowhere else.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 7.28,
+     "raw_wpm": 115.38461538461539,
+     "f0_range_st": 12.14,
+     "rms_dyn_db": 5.72,
+     "longest_pause_s": 0.49,
+     "liveliness": 15.74
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.22,
+   "start_sec": 5.98,
+   "dur_sec": 5.978,
+   "final_wpm": 141,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 3,
+   "text": "It lives at Yale now \u2014 every page online, free.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 3.91,
+     "raw_wpm": 138.1074168797954,
+     "f0_range_st": 19.92,
+     "rms_dyn_db": 6.35,
+     "longest_pause_s": 0.55,
+     "liveliness": 23.9
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.122,
+   "start_sec": 12.137,
+   "dur_sec": 3.495,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 4,
+   "text": "Rewind to 1912: a book dealer buys it from a Jesuit college.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 3.72,
+     "raw_wpm": 209.6774193548387,
+     "f0_range_st": 19.05,
+     "rms_dyn_db": 7.07,
+     "longest_pause_s": 0.48,
+     "liveliness": 23.75
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.92,
+   "start_sec": 15.812,
+   "dur_sec": 4.03,
+   "final_wpm": 194,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 5,
+   "text": "An emperor paid six hundred gold ducats for it \u2014 believing it was Roger Bacon's work.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.58,
+     "raw_wpm": 196.5065502183406,
+     "f0_range_st": 18.24,
+     "rms_dyn_db": 6.92,
+     "longest_pause_s": 0.33,
+     "liveliness": 23.11
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.92,
+   "start_sec": 20.022,
+   "dur_sec": 4.968,
+   "final_wpm": 181,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 6,
+   "text": "But Bacon died in 1292 \u2014 the parchment dates to between 1404 and 1438.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 6.730958333333334,
+     "raw_wpm": 160.45263490216226,
+     "f0_range_st": 25.83,
+     "rms_dyn_db": 5.58,
+     "longest_pause_s": 0.46,
+     "liveliness": 29.38
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 6.15,
+     "raw_wpm": 175.60975609756096,
+     "f0_range_st": 21.01,
+     "rms_dyn_db": 6.94,
+     "longest_pause_s": 0.65,
+     "liveliness": 25.26
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 0.966,
+   "start_sec": 25.17,
+   "dur_sec": 6.959,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 7,
+   "text": "Open it: plants that match no species on Earth.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 2.8909583333333333,
+     "raw_wpm": 186.78927114711098,
+     "f0_range_st": 15.58,
+     "rms_dyn_db": 6.08,
+     "longest_pause_s": 0.06,
+     "liveliness": 20.33
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 0.92,
+   "start_sec": 32.309,
+   "dur_sec": 3.126,
+   "final_wpm": 173,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 8,
+   "text": "Star charts, bathing women, a map of nine islands \u2014 six sections, zero words understood.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 7.490958333333333,
+     "raw_wpm": 112.13518519548568,
+     "f0_range_st": 13.36,
+     "rms_dyn_db": 5.56,
+     "longest_pause_s": 0.42,
+     "liveliness": 16.96
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.22,
+   "start_sec": 35.615,
+   "dur_sec": 6.159,
+   "final_wpm": 136,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 9,
+   "text": "Codebreakers tried \u2014 even William Friedman, who broke Japan's wartime codes. He failed.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 6.5709583333333335,
+     "raw_wpm": 109.5730582170282,
+     "f0_range_st": 20.84,
+     "rms_dyn_db": 6.34,
+     "longest_pause_s": 0.57,
+     "liveliness": 24.77
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.22,
+   "start_sec": 41.954,
+   "dur_sec": 5.398,
+   "final_wpm": 133,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 10,
+   "text": "Yet it behaves like real language \u2014 thirty-eight thousand words, with patterns and rules.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 5.19,
+     "raw_wpm": 150.28901734104045,
+     "f0_range_st": 19.16,
+     "rms_dyn_db": 6.48,
+     "longest_pause_s": 0.48,
+     "liveliness": 23.38
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.031,
+   "start_sec": 47.531,
+   "dur_sec": 5.045,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 11,
+   "text": "Five scribes wrote it, all fluent \u2014 a group, working together.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 4.690958333333334,
+     "raw_wpm": 127.90563406553387,
+     "f0_range_st": 19.96,
+     "rms_dyn_db": 7.47,
+     "longest_pause_s": 0.52,
+     "liveliness": 24.9
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.212,
+   "start_sec": 52.756,
+   "dur_sec": 3.882,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 12,
+   "text": "So \u2014 a code nobody can crack? Or a language nobody speaks?",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 4.6509583333333335,
+     "raw_wpm": 141.9062379617104,
+     "f0_range_st": 20.98,
+     "rms_dyn_db": 6.22,
+     "longest_pause_s": 0.59,
+     "liveliness": 24.78
+    },
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 5.530958333333333,
+     "raw_wpm": 119.32832616409151,
+     "f0_range_st": 23.66,
+     "rms_dyn_db": 6.65,
+     "longest_pause_s": 0.57,
+     "liveliness": 27.84
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 1.22,
+   "start_sec": 56.819,
+   "dur_sec": 4.544,
+   "final_wpm": 145,
+   "gap_after_sec": 0.18
+  }
+ ],
+ "total_sec": 61.363,
+ "voice_lufs": -14.0,
+ "voice_tp": -1.95,
+ "gap_sec": 0.18,
+ "pause_sec": 0.0,
+ "pause_after_sentences": []
+}

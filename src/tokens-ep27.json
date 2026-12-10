@@ -1,0 +1,1822 @@
+{
+ "totalSec": 61.363,
+ "transcript": "What if a book sat unread for 600 years, and no one ever read a word? The Voynich manuscript, 240 pages, in a script found nowhere else. It lives at Yale now, every page online, free. Rewind to 1912, a book dealer buys it from a Jesuit college. An emperor paid 600 gold ducats for it, believing it was Roger Bacon's work. But Bacon died in 1292. The parchment dates to between 1404 and 1438. Plants that match no species on Earth. Starcharts, bathing women, a map of nine islands. Six sections, zero words understood. Codebreakers tried. Even William Friedman, who broke Japan's wartime codes, he failed. Yet it behaves like real language. 38,000 words with patterns and rules. Five scribes wrote it, all fluent, a group, working together. So a code nobody can crack, or a language nobody speaks.",
+ "words": [
+  {
+   "word": "What",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "word": "if",
+   "start": 0.12,
+   "end": 0.26
+  },
+  {
+   "word": "a",
+   "start": 0.26,
+   "end": 0.36
+  },
+  {
+   "word": "book",
+   "start": 0.36,
+   "end": 0.6
+  },
+  {
+   "word": "sat",
+   "start": 0.6,
+   "end": 0.92
+  },
+  {
+   "word": "unread",
+   "start": 0.92,
+   "end": 1.52
+  },
+  {
+   "word": "for",
+   "start": 1.52,
+   "end": 1.78
+  },
+  {
+   "word": "600",
+   "start": 1.78,
+   "end": 2.24
+  },
+  {
+   "word": "years,",
+   "start": 2.24,
+   "end": 3.2
+  },
+  {
+   "word": "and",
+   "start": 3.74,
+   "end": 3.92
+  },
+  {
+   "word": "no",
+   "start": 3.92,
+   "end": 4.28
+  },
+  {
+   "word": "one",
+   "start": 4.28,
+   "end": 4.52
+  },
+  {
+   "word": "ever",
+   "start": 4.52,
+   "end": 4.96
+  },
+  {
+   "word": "read",
+   "start": 4.96,
+   "end": 5.3
+  },
+  {
+   "word": "a",
+   "start": 5.3,
+   "end": 5.4
+  },
+  {
+   "word": "word?",
+   "start": 5.4,
+   "end": 5.6
+  },
+  {
+   "word": "The",
+   "start": 6.18,
+   "end": 6.32
+  },
+  {
+   "word": "Voynich",
+   "start": 6.32,
+   "end": 6.78
+  },
+  {
+   "word": "manuscript,",
+   "start": 6.78,
+   "end": 7.26
+  },
+  {
+   "word": "240",
+   "start": 7.86,
+   "end": 8.04
+  },
+  {
+   "word": "pages,",
+   "start": 8.04,
+   "end": 9.26
+  },
+  {
+   "word": "in",
+   "start": 9.72,
+   "end": 9.8
+  },
+  {
+   "word": "a",
+   "start": 9.8,
+   "end": 9.86
+  },
+  {
+   "word": "script",
+   "start": 9.86,
+   "end": 10.14
+  },
+  {
+   "word": "found",
+   "start": 10.14,
+   "end": 10.52
+  },
+  {
+   "word": "nowhere",
+   "start": 10.52,
+   "end": 11.04
+  },
+  {
+   "word": "else.",
+   "start": 11.04,
+   "end": 11.52
+  },
+  {
+   "word": "It",
+   "start": 12.12,
+   "end": 12.22
+  },
+  {
+   "word": "lives",
+   "start": 12.22,
+   "end": 12.46
+  },
+  {
+   "word": "at",
+   "start": 12.46,
+   "end": 12.72
+  },
+  {
+   "word": "Yale",
+   "start": 12.72,
+   "end": 12.9
+  },
+  {
+   "word": "now,",
+   "start": 12.9,
+   "end": 13.18
+  },
+  {
+   "word": "every",
+   "start": 13.76,
+   "end": 13.84
+  },
+  {
+   "word": "page",
+   "start": 13.84,
+   "end": 14.24
+  },
+  {
+   "word": "online,",
+   "start": 14.24,
+   "end": 14.62
+  },
+  {
+   "word": "free.",
+   "start": 15.2,
+   "end": 15.46
+  },
+  {
+   "word": "Rewind",
+   "start": 15.96,
+   "end": 16.12
+  },
+  {
+   "word": "to",
+   "start": 16.12,
+   "end": 16.32
+  },
+  {
+   "word": "1912,",
+   "start": 16.32,
+   "end": 16.92
+  },
+  {
+   "word": "a",
+   "start": 17.48,
+   "end": 17.58
+  },
+  {
+   "word": "book",
+   "start": 17.58,
+   "end": 17.78
+  },
+  {
+   "word": "dealer",
+   "start": 17.78,
+   "end": 18.04
+  },
+  {
+   "word": "buys",
+   "start": 18.04,
+   "end": 18.36
+  },
+  {
+   "word": "it",
+   "start": 18.36,
+   "end": 18.54
+  },
+  {
+   "word": "from",
+   "start": 18.54,
+   "end": 18.72
+  },
+  {
+   "word": "a",
+   "start": 18.72,
+   "end": 18.82
+  },
+  {
+   "word": "Jesuit",
+   "start": 18.82,
+   "end": 19.06
+  },
+  {
+   "word": "college.",
+   "start": 19.06,
+   "end": 19.56
+  },
+  {
+   "word": "An",
+   "start": 20.04,
+   "end": 20.1
+  },
+  {
+   "word": "emperor",
+   "start": 20.1,
+   "end": 20.5
+  },
+  {
+   "word": "paid",
+   "start": 20.5,
+   "end": 20.86
+  },
+  {
+   "word": "600",
+   "start": 20.86,
+   "end": 21.42
+  },
+  {
+   "word": "gold",
+   "start": 21.42,
+   "end": 22.16
+  },
+  {
+   "word": "ducats",
+   "start": 22.16,
+   "end": 22.58
+  },
+  {
+   "word": "for",
+   "start": 22.58,
+   "end": 22.84
+  },
+  {
+   "word": "it,",
+   "start": 22.84,
+   "end": 22.98
+  },
+  {
+   "word": "believing",
+   "start": 23.2,
+   "end": 23.54
+  },
+  {
+   "word": "it",
+   "start": 23.54,
+   "end": 23.78
+  },
+  {
+   "word": "was",
+   "start": 23.78,
+   "end": 23.9
+  },
+  {
+   "word": "Roger",
+   "start": 23.9,
+   "end": 24.06
+  },
+  {
+   "word": "Bacon's",
+   "start": 24.06,
+   "end": 24.64
+  },
+  {
+   "word": "work.",
+   "start": 24.64,
+   "end": 24.8
+  },
+  {
+   "word": "But",
+   "start": 25.22,
+   "end": 25.44
+  },
+  {
+   "word": "Bacon",
+   "start": 25.44,
+   "end": 25.74
+  },
+  {
+   "word": "died",
+   "start": 25.74,
+   "end": 26.24
+  },
+  {
+   "word": "in",
+   "start": 26.24,
+   "end": 26.54
+  },
+  {
+   "word": "1292.",
+   "start": 26.54,
+   "end": 27.34
+  },
+  {
+   "word": "The",
+   "start": 27.34,
+   "end": 28.12
+  },
+  {
+   "word": "parchment",
+   "start": 28.12,
+   "end": 28.44
+  },
+  {
+   "word": "dates",
+   "start": 28.44,
+   "end": 28.82
+  },
+  {
+   "word": "to",
+   "start": 28.82,
+   "end": 29.1
+  },
+  {
+   "word": "between",
+   "start": 29.1,
+   "end": 29.34
+  },
+  {
+   "word": "1404",
+   "start": 29.34,
+   "end": 30.3
+  },
+  {
+   "word": "and",
+   "start": 30.3,
+   "end": 30.88
+  },
+  {
+   "word": "1438.",
+   "start": 30.88,
+   "end": 31.8
+  },
+  {
+   "word": "Plants",
+   "start": 32.46,
+   "end": 32.82
+  },
+  {
+   "word": "that",
+   "start": 32.82,
+   "end": 33.22
+  },
+  {
+   "word": "match",
+   "start": 33.22,
+   "end": 33.44
+  },
+  {
+   "word": "no",
+   "start": 33.44,
+   "end": 33.88
+  },
+  {
+   "word": "species",
+   "start": 33.88,
+   "end": 34.3
+  },
+  {
+   "word": "on",
+   "start": 34.3,
+   "end": 34.8
+  },
+  {
+   "word": "Earth.",
+   "start": 34.8,
+   "end": 34.96
+  },
+  {
+   "word": "Starcharts,",
+   "start": 35.7,
+   "end": 36.38
+  },
+  {
+   "word": "bathing",
+   "start": 36.7,
+   "end": 36.82
+  },
+  {
+   "word": "women,",
+   "start": 36.82,
+   "end": 37.2
+  },
+  {
+   "word": "a",
+   "start": 37.64,
+   "end": 37.68
+  },
+  {
+   "word": "map",
+   "start": 37.68,
+   "end": 37.88
+  },
+  {
+   "word": "of",
+   "start": 37.88,
+   "end": 38.06
+  },
+  {
+   "word": "nine",
+   "start": 38.06,
+   "end": 38.26
+  },
+  {
+   "word": "islands.",
+   "start": 38.26,
+   "end": 38.66
+  },
+  {
+   "word": "Six",
+   "start": 39.32,
+   "end": 39.38
+  },
+  {
+   "word": "sections,",
+   "start": 39.38,
+   "end": 39.78
+  },
+  {
+   "word": "zero",
+   "start": 40.12,
+   "end": 40.62
+  },
+  {
+   "word": "words",
+   "start": 40.62,
+   "end": 40.88
+  },
+  {
+   "word": "understood.",
+   "start": 40.88,
+   "end": 41.14
+  },
+  {
+   "word": "Codebreakers",
+   "start": 42.08,
+   "end": 42.56
+  },
+  {
+   "word": "tried.",
+   "start": 42.56,
+   "end": 42.94
+  },
+  {
+   "word": "Even",
+   "start": 43.62,
+   "end": 43.7
+  },
+  {
+   "word": "William",
+   "start": 43.7,
+   "end": 44.04
+  },
+  {
+   "word": "Friedman,",
+   "start": 44.04,
+   "end": 44.3
+  },
+  {
+   "word": "who",
+   "start": 44.62,
+   "end": 44.8
+  },
+  {
+   "word": "broke",
+   "start": 44.8,
+   "end": 44.98
+  },
+  {
+   "word": "Japan's",
+   "start": 44.98,
+   "end": 45.48
+  },
+  {
+   "word": "wartime",
+   "start": 45.48,
+   "end": 45.62
+  },
+  {
+   "word": "codes,",
+   "start": 45.62,
+   "end": 46.1
+  },
+  {
+   "word": "he",
+   "start": 46.7,
+   "end": 46.74
+  },
+  {
+   "word": "failed.",
+   "start": 46.74,
+   "end": 47.0
+  },
+  {
+   "word": "Yet",
+   "start": 47.52,
+   "end": 47.68
+  },
+  {
+   "word": "it",
+   "start": 47.68,
+   "end": 47.8
+  },
+  {
+   "word": "behaves",
+   "start": 47.8,
+   "end": 48.0
+  },
+  {
+   "word": "like",
+   "start": 48.0,
+   "end": 48.5
+  },
+  {
+   "word": "real",
+   "start": 48.5,
+   "end": 48.7
+  },
+  {
+   "word": "language.",
+   "start": 48.7,
+   "end": 49.18
+  },
+  {
+   "word": "38",
+   "start": 49.84,
+   "end": 50.04
+  },
+  {
+   "word": ",000",
+   "start": 50.04,
+   "end": 50.68
+  },
+  {
+   "word": "words",
+   "start": 50.68,
+   "end": 50.98
+  },
+  {
+   "word": "with",
+   "start": 50.98,
+   "end": 51.36
+  },
+  {
+   "word": "patterns",
+   "start": 51.36,
+   "end": 51.64
+  },
+  {
+   "word": "and",
+   "start": 51.64,
+   "end": 52.02
+  },
+  {
+   "word": "rules.",
+   "start": 52.02,
+   "end": 52.22
+  },
+  {
+   "word": "Five",
+   "start": 53.24,
+   "end": 53.24
+  },
+  {
+   "word": "scribes",
+   "start": 53.24,
+   "end": 53.62
+  },
+  {
+   "word": "wrote",
+   "start": 53.62,
+   "end": 53.84
+  },
+  {
+   "word": "it,",
+   "start": 53.84,
+   "end": 54.0
+  },
+  {
+   "word": "all",
+   "start": 54.24,
+   "end": 54.44
+  },
+  {
+   "word": "fluent,",
+   "start": 54.44,
+   "end": 54.7
+  },
+  {
+   "word": "a",
+   "start": 55.14,
+   "end": 55.26
+  },
+  {
+   "word": "group,",
+   "start": 55.26,
+   "end": 55.42
+  },
+  {
+   "word": "working",
+   "start": 55.78,
+   "end": 55.96
+  },
+  {
+   "word": "together.",
+   "start": 55.96,
+   "end": 56.24
+  },
+  {
+   "word": "So",
+   "start": 56.24,
+   "end": 57.16
+  },
+  {
+   "word": "a",
+   "start": 57.16,
+   "end": 57.76
+  },
+  {
+   "word": "code",
+   "start": 57.76,
+   "end": 57.98
+  },
+  {
+   "word": "nobody",
+   "start": 57.98,
+   "end": 58.46
+  },
+  {
+   "word": "can",
+   "start": 58.46,
+   "end": 58.72
+  },
+  {
+   "word": "crack,",
+   "start": 58.72,
+   "end": 58.94
+  },
+  {
+   "word": "or",
+   "start": 59.42,
+   "end": 59.68
+  },
+  {
+   "word": "a",
+   "start": 59.68,
+   "end": 59.94
+  },
+  {
+   "word": "language",
+   "start": 59.94,
+   "end": 60.2
+  },
+  {
+   "word": "nobody",
+   "start": 60.2,
+   "end": 60.6
+  },
+  {
+   "word": "speaks.",
+   "start": 60.6,
+   "end": 60.86
+  }
+ ],
+ "alignedWords": [
+  {
+   "word": "What",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "word": "if",
+   "start": 0.12,
+   "end": 0.26
+  },
+  {
+   "word": "a",
+   "start": 0.26,
+   "end": 0.36
+  },
+  {
+   "word": "book",
+   "start": 0.36,
+   "end": 0.6
+  },
+  {
+   "word": "sat",
+   "start": 0.6,
+   "end": 0.92
+  },
+  {
+   "word": "unread",
+   "start": 0.92,
+   "end": 1.52
+  },
+  {
+   "word": "for",
+   "start": 1.52,
+   "end": 1.78
+  },
+  {
+   "word": "six",
+   "start": 1.78,
+   "end": 1.918
+  },
+  {
+   "word": "hundred",
+   "start": 1.918,
+   "end": 2.24
+  },
+  {
+   "word": "years",
+   "start": 2.24,
+   "end": 3.2
+  },
+  {
+   "word": "and",
+   "start": 3.74,
+   "end": 3.92
+  },
+  {
+   "word": "no",
+   "start": 3.92,
+   "end": 4.28
+  },
+  {
+   "word": "one",
+   "start": 4.28,
+   "end": 4.52
+  },
+  {
+   "word": "ever",
+   "start": 4.52,
+   "end": 4.96
+  },
+  {
+   "word": "read",
+   "start": 4.96,
+   "end": 5.3
+  },
+  {
+   "word": "a",
+   "start": 5.3,
+   "end": 5.4
+  },
+  {
+   "word": "word?",
+   "start": 5.4,
+   "end": 5.6
+  },
+  {
+   "word": "The",
+   "start": 6.18,
+   "end": 6.32
+  },
+  {
+   "word": "Voynich",
+   "start": 6.32,
+   "end": 6.78
+  },
+  {
+   "word": "manuscript",
+   "start": 6.78,
+   "end": 7.26
+  },
+  {
+   "word": "two",
+   "start": 7.86,
+   "end": 7.89
+  },
+  {
+   "word": "hundred",
+   "start": 7.89,
+   "end": 7.96
+  },
+  {
+   "word": "and",
+   "start": 7.96,
+   "end": 7.99
+  },
+  {
+   "word": "forty",
+   "start": 7.99,
+   "end": 8.04
+  },
+  {
+   "word": "pages,",
+   "start": 8.04,
+   "end": 9.26
+  },
+  {
+   "word": "in",
+   "start": 9.72,
+   "end": 9.8
+  },
+  {
+   "word": "a",
+   "start": 9.8,
+   "end": 9.86
+  },
+  {
+   "word": "script",
+   "start": 9.86,
+   "end": 10.14
+  },
+  {
+   "word": "found",
+   "start": 10.14,
+   "end": 10.52
+  },
+  {
+   "word": "nowhere",
+   "start": 10.52,
+   "end": 11.04
+  },
+  {
+   "word": "else.",
+   "start": 11.04,
+   "end": 11.52
+  },
+  {
+   "word": "It",
+   "start": 12.12,
+   "end": 12.22
+  },
+  {
+   "word": "lives",
+   "start": 12.22,
+   "end": 12.46
+  },
+  {
+   "word": "at",
+   "start": 12.46,
+   "end": 12.72
+  },
+  {
+   "word": "Yale",
+   "start": 12.72,
+   "end": 12.9
+  },
+  {
+   "word": "now",
+   "start": 12.9,
+   "end": 13.18
+  },
+  {
+   "word": "every",
+   "start": 13.76,
+   "end": 13.84
+  },
+  {
+   "word": "page",
+   "start": 13.84,
+   "end": 14.24
+  },
+  {
+   "word": "online,",
+   "start": 14.24,
+   "end": 14.62
+  },
+  {
+   "word": "free.",
+   "start": 15.2,
+   "end": 15.46
+  },
+  {
+   "word": "Rewind",
+   "start": 15.96,
+   "end": 16.12
+  },
+  {
+   "word": "to",
+   "start": 16.12,
+   "end": 16.32
+  },
+  {
+   "word": "1912:",
+   "start": 16.32,
+   "end": 16.92
+  },
+  {
+   "word": "a",
+   "start": 17.48,
+   "end": 17.58
+  },
+  {
+   "word": "book",
+   "start": 17.58,
+   "end": 17.78
+  },
+  {
+   "word": "dealer",
+   "start": 17.78,
+   "end": 18.04
+  },
+  {
+   "word": "buys",
+   "start": 18.04,
+   "end": 18.36
+  },
+  {
+   "word": "it",
+   "start": 18.36,
+   "end": 18.54
+  },
+  {
+   "word": "from",
+   "start": 18.54,
+   "end": 18.72
+  },
+  {
+   "word": "a",
+   "start": 18.72,
+   "end": 18.82
+  },
+  {
+   "word": "Jesuit",
+   "start": 18.82,
+   "end": 19.06
+  },
+  {
+   "word": "college.",
+   "start": 19.06,
+   "end": 19.56
+  },
+  {
+   "word": "An",
+   "start": 20.04,
+   "end": 20.1
+  },
+  {
+   "word": "emperor",
+   "start": 20.1,
+   "end": 20.5
+  },
+  {
+   "word": "paid",
+   "start": 20.5,
+   "end": 20.86
+  },
+  {
+   "word": "six",
+   "start": 20.86,
+   "end": 21.028
+  },
+  {
+   "word": "hundred",
+   "start": 21.028,
+   "end": 21.42
+  },
+  {
+   "word": "gold",
+   "start": 21.42,
+   "end": 22.16
+  },
+  {
+   "word": "ducats",
+   "start": 22.16,
+   "end": 22.58
+  },
+  {
+   "word": "for",
+   "start": 22.58,
+   "end": 22.84
+  },
+  {
+   "word": "it",
+   "start": 22.84,
+   "end": 22.98
+  },
+  {
+   "word": "believing",
+   "start": 23.2,
+   "end": 23.54
+  },
+  {
+   "word": "it",
+   "start": 23.54,
+   "end": 23.78
+  },
+  {
+   "word": "was",
+   "start": 23.78,
+   "end": 23.9
+  },
+  {
+   "word": "Roger",
+   "start": 23.9,
+   "end": 24.06
+  },
+  {
+   "word": "Bacon's",
+   "start": 24.06,
+   "end": 24.64
+  },
+  {
+   "word": "work.",
+   "start": 24.64,
+   "end": 24.8
+  },
+  {
+   "word": "But",
+   "start": 25.22,
+   "end": 25.44
+  },
+  {
+   "word": "Bacon",
+   "start": 25.44,
+   "end": 25.74
+  },
+  {
+   "word": "died",
+   "start": 25.74,
+   "end": 26.24
+  },
+  {
+   "word": "in",
+   "start": 26.24,
+   "end": 26.54
+  },
+  {
+   "word": "1292",
+   "start": 26.54,
+   "end": 27.34
+  },
+  {
+   "word": "the",
+   "start": 27.34,
+   "end": 28.12
+  },
+  {
+   "word": "parchment",
+   "start": 28.12,
+   "end": 28.44
+  },
+  {
+   "word": "dates",
+   "start": 28.44,
+   "end": 28.82
+  },
+  {
+   "word": "to",
+   "start": 28.82,
+   "end": 29.1
+  },
+  {
+   "word": "between",
+   "start": 29.1,
+   "end": 29.34
+  },
+  {
+   "word": "1404",
+   "start": 29.34,
+   "end": 30.3
+  },
+  {
+   "word": "and",
+   "start": 30.3,
+   "end": 30.88
+  },
+  {
+   "word": "1438.",
+   "start": 30.88,
+   "end": 31.8
+  },
+  {
+   "word": "Open",
+   "start": 31.8,
+   "end": 32.1
+  },
+  {
+   "word": "it:",
+   "start": 32.1,
+   "end": 32.4
+  },
+  {
+   "word": "plants",
+   "start": 32.46,
+   "end": 32.82
+  },
+  {
+   "word": "that",
+   "start": 32.82,
+   "end": 33.22
+  },
+  {
+   "word": "match",
+   "start": 33.22,
+   "end": 33.44
+  },
+  {
+   "word": "no",
+   "start": 33.44,
+   "end": 33.88
+  },
+  {
+   "word": "species",
+   "start": 33.88,
+   "end": 34.3
+  },
+  {
+   "word": "on",
+   "start": 34.3,
+   "end": 34.8
+  },
+  {
+   "word": "Earth.",
+   "start": 34.8,
+   "end": 34.96
+  },
+  {
+   "word": "Star",
+   "start": 35.7,
+   "end": 35.947
+  },
+  {
+   "word": "charts,",
+   "start": 35.947,
+   "end": 36.38
+  },
+  {
+   "word": "bathing",
+   "start": 36.7,
+   "end": 36.82
+  },
+  {
+   "word": "women,",
+   "start": 36.82,
+   "end": 37.2
+  },
+  {
+   "word": "a",
+   "start": 37.64,
+   "end": 37.68
+  },
+  {
+   "word": "map",
+   "start": 37.68,
+   "end": 37.88
+  },
+  {
+   "word": "of",
+   "start": 37.88,
+   "end": 38.06
+  },
+  {
+   "word": "nine",
+   "start": 38.06,
+   "end": 38.26
+  },
+  {
+   "word": "islands",
+   "start": 38.26,
+   "end": 38.66
+  },
+  {
+   "word": "six",
+   "start": 39.32,
+   "end": 39.38
+  },
+  {
+   "word": "sections,",
+   "start": 39.38,
+   "end": 39.78
+  },
+  {
+   "word": "zero",
+   "start": 40.12,
+   "end": 40.62
+  },
+  {
+   "word": "words",
+   "start": 40.62,
+   "end": 40.88
+  },
+  {
+   "word": "understood.",
+   "start": 40.88,
+   "end": 41.14
+  },
+  {
+   "word": "Codebreakers",
+   "start": 42.08,
+   "end": 42.56
+  },
+  {
+   "word": "tried",
+   "start": 42.56,
+   "end": 42.94
+  },
+  {
+   "word": "even",
+   "start": 43.62,
+   "end": 43.7
+  },
+  {
+   "word": "William",
+   "start": 43.7,
+   "end": 44.04
+  },
+  {
+   "word": "Friedman,",
+   "start": 44.04,
+   "end": 44.3
+  },
+  {
+   "word": "who",
+   "start": 44.62,
+   "end": 44.8
+  },
+  {
+   "word": "broke",
+   "start": 44.8,
+   "end": 44.98
+  },
+  {
+   "word": "Japan's",
+   "start": 44.98,
+   "end": 45.48
+  },
+  {
+   "word": "wartime",
+   "start": 45.48,
+   "end": 45.62
+  },
+  {
+   "word": "codes.",
+   "start": 45.62,
+   "end": 46.1
+  },
+  {
+   "word": "He",
+   "start": 46.7,
+   "end": 46.74
+  },
+  {
+   "word": "failed.",
+   "start": 46.74,
+   "end": 47.0
+  },
+  {
+   "word": "Yet",
+   "start": 47.52,
+   "end": 47.68
+  },
+  {
+   "word": "it",
+   "start": 47.68,
+   "end": 47.8
+  },
+  {
+   "word": "behaves",
+   "start": 47.8,
+   "end": 48.0
+  },
+  {
+   "word": "like",
+   "start": 48.0,
+   "end": 48.5
+  },
+  {
+   "word": "real",
+   "start": 48.5,
+   "end": 48.7
+  },
+  {
+   "word": "language",
+   "start": 48.7,
+   "end": 49.18
+  },
+  {
+   "word": "thirty-eight",
+   "start": 49.84,
+   "end": 50.344
+  },
+  {
+   "word": "thousand",
+   "start": 50.344,
+   "end": 50.68
+  },
+  {
+   "word": "words,",
+   "start": 50.68,
+   "end": 50.98
+  },
+  {
+   "word": "with",
+   "start": 50.98,
+   "end": 51.36
+  },
+  {
+   "word": "patterns",
+   "start": 51.36,
+   "end": 51.64
+  },
+  {
+   "word": "and",
+   "start": 51.64,
+   "end": 52.02
+  },
+  {
+   "word": "rules.",
+   "start": 52.02,
+   "end": 52.22
+  },
+  {
+   "word": "Five",
+   "start": 52.22,
+   "end": 52.52
+  },
+  {
+   "word": "scribes",
+   "start": 53.24,
+   "end": 53.62
+  },
+  {
+   "word": "wrote",
+   "start": 53.62,
+   "end": 53.84
+  },
+  {
+   "word": "it,",
+   "start": 53.84,
+   "end": 54.0
+  },
+  {
+   "word": "all",
+   "start": 54.24,
+   "end": 54.44
+  },
+  {
+   "word": "fluent",
+   "start": 54.44,
+   "end": 54.7
+  },
+  {
+   "word": "a",
+   "start": 55.14,
+   "end": 55.26
+  },
+  {
+   "word": "group,",
+   "start": 55.26,
+   "end": 55.42
+  },
+  {
+   "word": "working",
+   "start": 55.78,
+   "end": 55.96
+  },
+  {
+   "word": "together.",
+   "start": 55.96,
+   "end": 56.24
+  },
+  {
+   "word": "So",
+   "start": 56.24,
+   "end": 57.16
+  },
+  {
+   "word": "a",
+   "start": 57.16,
+   "end": 57.76
+  },
+  {
+   "word": "code",
+   "start": 57.76,
+   "end": 57.98
+  },
+  {
+   "word": "nobody",
+   "start": 57.98,
+   "end": 58.46
+  },
+  {
+   "word": "can",
+   "start": 58.46,
+   "end": 58.72
+  },
+  {
+   "word": "crack?",
+   "start": 58.72,
+   "end": 58.94
+  },
+  {
+   "word": "Or",
+   "start": 59.42,
+   "end": 59.68
+  },
+  {
+   "word": "a",
+   "start": 59.68,
+   "end": 59.94
+  },
+  {
+   "word": "language",
+   "start": 59.94,
+   "end": 60.2
+  },
+  {
+   "word": "nobody",
+   "start": 60.2,
+   "end": 60.6
+  },
+  {
+   "word": "speaks?",
+   "start": 60.6,
+   "end": 60.86
+  }
+ ],
+ "chunks": [
+  {
+   "text": "What if",
+   "sentence": 1,
+   "startMs": 0,
+   "endMs": 260
+  },
+  {
+   "text": "a book sat unread",
+   "sentence": 1,
+   "startMs": 260,
+   "endMs": 1520
+  },
+  {
+   "text": "for six hundred",
+   "sentence": 1,
+   "startMs": 1520,
+   "endMs": 2240
+  },
+  {
+   "text": "years and no",
+   "sentence": 1,
+   "startMs": 2240,
+   "endMs": 4280
+  },
+  {
+   "text": "one ever read",
+   "sentence": 1,
+   "startMs": 4280,
+   "endMs": 5300
+  },
+  {
+   "text": "a word?",
+   "sentence": 1,
+   "startMs": 5300,
+   "endMs": 5600
+  },
+  {
+   "text": "The Voynich manuscript",
+   "sentence": 2,
+   "startMs": 6180,
+   "endMs": 7260
+  },
+  {
+   "text": "two hundred",
+   "sentence": 2,
+   "startMs": 7860,
+   "endMs": 7960
+  },
+  {
+   "text": "and forty pages,",
+   "sentence": 2,
+   "startMs": 7960,
+   "endMs": 9260
+  },
+  {
+   "text": "in a script",
+   "sentence": 2,
+   "startMs": 9720,
+   "endMs": 10140
+  },
+  {
+   "text": "found nowhere else.",
+   "sentence": 2,
+   "startMs": 10140,
+   "endMs": 11520
+  },
+  {
+   "text": "It lives at",
+   "sentence": 3,
+   "startMs": 12120,
+   "endMs": 12720
+  },
+  {
+   "text": "Yale now every",
+   "sentence": 3,
+   "startMs": 12720,
+   "endMs": 13840
+  },
+  {
+   "text": "page online, free.",
+   "sentence": 3,
+   "startMs": 13840,
+   "endMs": 15460
+  },
+  {
+   "text": "Rewind to 1912:",
+   "sentence": 4,
+   "startMs": 15960,
+   "endMs": 16920
+  },
+  {
+   "text": "a book dealer",
+   "sentence": 4,
+   "startMs": 17480,
+   "endMs": 18040
+  },
+  {
+   "text": "buys it",
+   "sentence": 4,
+   "startMs": 18040,
+   "endMs": 18540
+  },
+  {
+   "text": "from a Jesuit college.",
+   "sentence": 4,
+   "startMs": 18540,
+   "endMs": 19560
+  },
+  {
+   "text": "An emperor paid",
+   "sentence": 5,
+   "startMs": 20040,
+   "endMs": 20860
+  },
+  {
+   "text": "six hundred gold",
+   "sentence": 5,
+   "startMs": 20860,
+   "endMs": 22160
+  },
+  {
+   "text": "ducats for",
+   "sentence": 5,
+   "startMs": 22160,
+   "endMs": 22840
+  },
+  {
+   "text": "it believing",
+   "sentence": 5,
+   "startMs": 22840,
+   "endMs": 23540
+  },
+  {
+   "text": "it was Roger Bacon's work.",
+   "sentence": 5,
+   "startMs": 23540,
+   "endMs": 24800
+  },
+  {
+   "text": "But Bacon died",
+   "sentence": 6,
+   "startMs": 25220,
+   "endMs": 26240
+  },
+  {
+   "text": "in 1292",
+   "sentence": 6,
+   "startMs": 26240,
+   "endMs": 27340
+  },
+  {
+   "text": "the parchment dates",
+   "sentence": 6,
+   "startMs": 27340,
+   "endMs": 28820
+  },
+  {
+   "text": "to between 1404 and 1438.",
+   "sentence": 6,
+   "startMs": 28820,
+   "endMs": 31800
+  },
+  {
+   "text": "Open it: plants",
+   "sentence": 7,
+   "startMs": 31800,
+   "endMs": 32820
+  },
+  {
+   "text": "that match no",
+   "sentence": 7,
+   "startMs": 32820,
+   "endMs": 33880
+  },
+  {
+   "text": "species on Earth.",
+   "sentence": 7,
+   "startMs": 33880,
+   "endMs": 34960
+  },
+  {
+   "text": "Star charts,",
+   "sentence": 8,
+   "startMs": 35700,
+   "endMs": 36380
+  },
+  {
+   "text": "bathing women,",
+   "sentence": 8,
+   "startMs": 36700,
+   "endMs": 37200
+  },
+  {
+   "text": "a map",
+   "sentence": 8,
+   "startMs": 37640,
+   "endMs": 37880
+  },
+  {
+   "text": "of nine islands six",
+   "sentence": 8,
+   "startMs": 37880,
+   "endMs": 39380
+  },
+  {
+   "text": "sections, zero words understood.",
+   "sentence": 8,
+   "startMs": 39380,
+   "endMs": 41140
+  },
+  {
+   "text": "Codebreakers tried even",
+   "sentence": 9,
+   "startMs": 42080,
+   "endMs": 43700
+  },
+  {
+   "text": "William Friedman,",
+   "sentence": 9,
+   "startMs": 43700,
+   "endMs": 44300
+  },
+  {
+   "text": "who broke Japan's",
+   "sentence": 9,
+   "startMs": 44620,
+   "endMs": 45480
+  },
+  {
+   "text": "wartime codes.",
+   "sentence": 9,
+   "startMs": 45480,
+   "endMs": 46100
+  },
+  {
+   "text": "He failed.",
+   "sentence": 9,
+   "startMs": 46700,
+   "endMs": 47000
+  },
+  {
+   "text": "Yet it behaves",
+   "sentence": 10,
+   "startMs": 47520,
+   "endMs": 48000
+  },
+  {
+   "text": "like real language",
+   "sentence": 10,
+   "startMs": 48000,
+   "endMs": 49180
+  },
+  {
+   "text": "thirty-eight thousand words,",
+   "sentence": 10,
+   "startMs": 49840,
+   "endMs": 50980
+  },
+  {
+   "text": "with patterns and rules.",
+   "sentence": 10,
+   "startMs": 50980,
+   "endMs": 52220
+  },
+  {
+   "text": "Five scribes wrote",
+   "sentence": 11,
+   "startMs": 52220,
+   "endMs": 53840
+  },
+  {
+   "text": "it, all fluent",
+   "sentence": 11,
+   "startMs": 53840,
+   "endMs": 54700
+  },
+  {
+   "text": "a group,",
+   "sentence": 11,
+   "startMs": 55140,
+   "endMs": 55420
+  },
+  {
+   "text": "working together.",
+   "sentence": 11,
+   "startMs": 55780,
+   "endMs": 56240
+  },
+  {
+   "text": "So a code",
+   "sentence": 12,
+   "startMs": 56240,
+   "endMs": 57980
+  },
+  {
+   "text": "nobody can crack?",
+   "sentence": 12,
+   "startMs": 57980,
+   "endMs": 58940
+  },
+  {
+   "text": "Or a language",
+   "sentence": 12,
+   "startMs": 59420,
+   "endMs": 60200
+  },
+  {
+   "text": "nobody speaks?",
+   "sentence": 12,
+   "startMs": 60200,
+   "endMs": 60860
+  }
+ ],
+ "sentenceBounds": [
+  [
+   0.0,
+   5.6
+  ],
+  [
+   6.18,
+   11.52
+  ],
+  [
+   12.12,
+   15.46
+  ],
+  [
+   15.96,
+   19.56
+  ],
+  [
+   20.04,
+   24.8
+  ],
+  [
+   25.22,
+   31.8
+  ],
+  [
+   31.8,
+   34.96
+  ],
+  [
+   35.7,
+   41.14
+  ],
+  [
+   42.08,
+   47.0
+  ],
+  [
+   47.52,
+   52.22
+  ],
+  [
+   52.22,
+   56.24
+  ],
+  [
+   56.24,
+   60.86
+  ]
+ ]
+}
