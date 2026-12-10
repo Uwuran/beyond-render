@@ -338,7 +338,12 @@ const BeatB5 = ({frame}) => {
   const start = C5;
   const f = frame - start;
   const dur = TOTAL - start;
-  const s9F = BS[8] - start; // S9 starts; freeze begins
+  const s9F = BS[8] - start; // S9 starts; freeze begins (=-15: S9 audio
+  // leads the picture cut by the 15f J-cut, so the freeze is active for
+  // the whole B5 beat). The frozen Burst/Steam are pinned at beat-local
+  // frame 0 — B1's frame-0 state — so the loop-back frame matches frame
+  // 1 exactly (pinning at s9F=-15 mirrored the burst into scattered
+  // white dots, seen in QC stills f1100/f1150).
   const fingF = fOf(WFING, 75) - start;
   const frozen = f >= s9F;
   // snap-settle: frame 0 of the sub-beat holds B4's end framing (1.10),
@@ -356,8 +361,8 @@ const BeatB5 = ({frame}) => {
       <div style={{position: 'absolute', inset: 0, transform: `scale(${trailScale}) translate(${arc}px, 0px)`, transformOrigin: '50% 45%'}}>
         <Bg src="bgimg-ep26/plate-pan.jpg" />
       </div>
-      <Burst frame={f} count={14} frozenFrame={frozen ? s9F : null} />
-      <Steam frame={f} count={20} speed={0.5} frozenFrame={frozen ? s9F : null} />
+      <Burst frame={f} count={14} frozenFrame={frozen ? 0 : null} />
+      <Steam frame={f} count={20} speed={0.5} frozenFrame={frozen ? 0 : null} />
       <Chip frame={f} f={fingF} left={36} top={140}>A PRESSURE COOKER — FINGERNAIL-SIZED</Chip>
       <Grade color="rgba(245,166,35,0.10)" opacity={1} />
     </AbsoluteFill>
