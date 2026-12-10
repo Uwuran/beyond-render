@@ -1,0 +1,1202 @@
+{
+ "totalSec": 38.541,
+ "transcript": "This tiny kernel exploded. 30 times its size in less than a 10th of a second, no fuse, no fire, a seed in a hot pan. Inside it, water 14% of its weight. Heat turns that water to steam. The shell traps it inside. Pressure climbs 10 times the air around you. At 180 degrees, the shell cracks. The steam rushes out. Freed, the starch swells 30 to 40 times its size. That pop? Steam escaping, not the shell. This wasn't a seed. This was a pressure cooker, the size of a fingernail.",
+ "words": [
+  {
+   "word": "This",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "word": "tiny",
+   "start": 0.14,
+   "end": 0.52
+  },
+  {
+   "word": "kernel",
+   "start": 0.52,
+   "end": 1.12
+  },
+  {
+   "word": "exploded.",
+   "start": 1.12,
+   "end": 1.74
+  },
+  {
+   "word": "30",
+   "start": 2.64,
+   "end": 2.82
+  },
+  {
+   "word": "times",
+   "start": 2.82,
+   "end": 3.28
+  },
+  {
+   "word": "its",
+   "start": 3.28,
+   "end": 3.44
+  },
+  {
+   "word": "size",
+   "start": 3.44,
+   "end": 3.84
+  },
+  {
+   "word": "in",
+   "start": 3.84,
+   "end": 4.28
+  },
+  {
+   "word": "less",
+   "start": 4.28,
+   "end": 4.46
+  },
+  {
+   "word": "than",
+   "start": 4.46,
+   "end": 4.72
+  },
+  {
+   "word": "a",
+   "start": 4.72,
+   "end": 4.82
+  },
+  {
+   "word": "10th",
+   "start": 4.82,
+   "end": 5.24
+  },
+  {
+   "word": "of",
+   "start": 5.24,
+   "end": 5.3
+  },
+  {
+   "word": "a",
+   "start": 5.3,
+   "end": 5.38
+  },
+  {
+   "word": "second,",
+   "start": 5.38,
+   "end": 5.74
+  },
+  {
+   "word": "no",
+   "start": 6.24,
+   "end": 6.48
+  },
+  {
+   "word": "fuse,",
+   "start": 6.48,
+   "end": 6.72
+  },
+  {
+   "word": "no",
+   "start": 7.34,
+   "end": 7.5
+  },
+  {
+   "word": "fire,",
+   "start": 7.5,
+   "end": 7.82
+  },
+  {
+   "word": "a",
+   "start": 8.54,
+   "end": 8.62
+  },
+  {
+   "word": "seed",
+   "start": 8.62,
+   "end": 8.94
+  },
+  {
+   "word": "in",
+   "start": 8.94,
+   "end": 9.28
+  },
+  {
+   "word": "a",
+   "start": 9.28,
+   "end": 9.4
+  },
+  {
+   "word": "hot",
+   "start": 9.4,
+   "end": 9.58
+  },
+  {
+   "word": "pan.",
+   "start": 9.58,
+   "end": 9.98
+  },
+  {
+   "word": "Inside",
+   "start": 10.32,
+   "end": 10.64
+  },
+  {
+   "word": "it,",
+   "start": 10.64,
+   "end": 10.86
+  },
+  {
+   "word": "water",
+   "start": 11.0,
+   "end": 11.34
+  },
+  {
+   "word": "14",
+   "start": 11.34,
+   "end": 12.44
+  },
+  {
+   "word": "%",
+   "start": 12.44,
+   "end": 12.8
+  },
+  {
+   "word": "of",
+   "start": 12.8,
+   "end": 13.1
+  },
+  {
+   "word": "its",
+   "start": 13.1,
+   "end": 13.2
+  },
+  {
+   "word": "weight.",
+   "start": 13.2,
+   "end": 13.4
+  },
+  {
+   "word": "Heat",
+   "start": 14.12,
+   "end": 14.12
+  },
+  {
+   "word": "turns",
+   "start": 14.12,
+   "end": 14.62
+  },
+  {
+   "word": "that",
+   "start": 14.62,
+   "end": 14.86
+  },
+  {
+   "word": "water",
+   "start": 14.86,
+   "end": 15.1
+  },
+  {
+   "word": "to",
+   "start": 15.1,
+   "end": 15.36
+  },
+  {
+   "word": "steam.",
+   "start": 15.36,
+   "end": 15.62
+  },
+  {
+   "word": "The",
+   "start": 16.22,
+   "end": 16.24
+  },
+  {
+   "word": "shell",
+   "start": 16.24,
+   "end": 16.48
+  },
+  {
+   "word": "traps",
+   "start": 16.48,
+   "end": 16.88
+  },
+  {
+   "word": "it",
+   "start": 16.88,
+   "end": 17.16
+  },
+  {
+   "word": "inside.",
+   "start": 17.16,
+   "end": 17.4
+  },
+  {
+   "word": "Pressure",
+   "start": 18.4,
+   "end": 18.4
+  },
+  {
+   "word": "climbs",
+   "start": 18.4,
+   "end": 18.8
+  },
+  {
+   "word": "10",
+   "start": 18.8,
+   "end": 19.84
+  },
+  {
+   "word": "times",
+   "start": 19.84,
+   "end": 20.26
+  },
+  {
+   "word": "the",
+   "start": 20.26,
+   "end": 20.46
+  },
+  {
+   "word": "air",
+   "start": 20.46,
+   "end": 20.62
+  },
+  {
+   "word": "around",
+   "start": 20.62,
+   "end": 20.96
+  },
+  {
+   "word": "you.",
+   "start": 20.96,
+   "end": 21.16
+  },
+  {
+   "word": "At",
+   "start": 21.56,
+   "end": 21.62
+  },
+  {
+   "word": "180",
+   "start": 21.62,
+   "end": 22.2
+  },
+  {
+   "word": "degrees,",
+   "start": 22.2,
+   "end": 22.86
+  },
+  {
+   "word": "the",
+   "start": 23.32,
+   "end": 23.46
+  },
+  {
+   "word": "shell",
+   "start": 23.46,
+   "end": 23.7
+  },
+  {
+   "word": "cracks.",
+   "start": 23.7,
+   "end": 24.14
+  },
+  {
+   "word": "The",
+   "start": 24.88,
+   "end": 24.88
+  },
+  {
+   "word": "steam",
+   "start": 24.88,
+   "end": 25.26
+  },
+  {
+   "word": "rushes",
+   "start": 25.26,
+   "end": 25.56
+  },
+  {
+   "word": "out.",
+   "start": 25.56,
+   "end": 25.96
+  },
+  {
+   "word": "Freed,",
+   "start": 25.96,
+   "end": 26.46
+  },
+  {
+   "word": "the",
+   "start": 26.96,
+   "end": 27.1
+  },
+  {
+   "word": "starch",
+   "start": 27.1,
+   "end": 27.38
+  },
+  {
+   "word": "swells",
+   "start": 27.38,
+   "end": 27.82
+  },
+  {
+   "word": "30",
+   "start": 27.82,
+   "end": 28.24
+  },
+  {
+   "word": "to",
+   "start": 28.24,
+   "end": 28.5
+  },
+  {
+   "word": "40",
+   "start": 28.5,
+   "end": 28.84
+  },
+  {
+   "word": "times",
+   "start": 28.84,
+   "end": 29.22
+  },
+  {
+   "word": "its",
+   "start": 29.22,
+   "end": 29.44
+  },
+  {
+   "word": "size.",
+   "start": 29.44,
+   "end": 29.8
+  },
+  {
+   "word": "That",
+   "start": 30.28,
+   "end": 30.36
+  },
+  {
+   "word": "pop?",
+   "start": 30.36,
+   "end": 30.52
+  },
+  {
+   "word": "Steam",
+   "start": 31.4,
+   "end": 31.42
+  },
+  {
+   "word": "escaping,",
+   "start": 31.42,
+   "end": 31.68
+  },
+  {
+   "word": "not",
+   "start": 32.32,
+   "end": 32.52
+  },
+  {
+   "word": "the",
+   "start": 32.52,
+   "end": 32.66
+  },
+  {
+   "word": "shell.",
+   "start": 32.66,
+   "end": 32.78
+  },
+  {
+   "word": "This",
+   "start": 33.36,
+   "end": 33.54
+  },
+  {
+   "word": "wasn't",
+   "start": 33.54,
+   "end": 34.0
+  },
+  {
+   "word": "a",
+   "start": 34.0,
+   "end": 34.06
+  },
+  {
+   "word": "seed.",
+   "start": 34.06,
+   "end": 34.3
+  },
+  {
+   "word": "This",
+   "start": 35.0,
+   "end": 35.18
+  },
+  {
+   "word": "was",
+   "start": 35.18,
+   "end": 35.36
+  },
+  {
+   "word": "a",
+   "start": 35.36,
+   "end": 35.5
+  },
+  {
+   "word": "pressure",
+   "start": 35.5,
+   "end": 35.74
+  },
+  {
+   "word": "cooker,",
+   "start": 35.74,
+   "end": 36.16
+  },
+  {
+   "word": "the",
+   "start": 36.6,
+   "end": 36.78
+  },
+  {
+   "word": "size",
+   "start": 36.78,
+   "end": 37.12
+  },
+  {
+   "word": "of",
+   "start": 37.12,
+   "end": 37.42
+  },
+  {
+   "word": "a",
+   "start": 37.42,
+   "end": 37.52
+  },
+  {
+   "word": "fingernail.",
+   "start": 37.52,
+   "end": 38.1
+  }
+ ],
+ "alignedWords": [
+  {
+   "word": "This",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "word": "tiny",
+   "start": 0.14,
+   "end": 0.52
+  },
+  {
+   "word": "kernel",
+   "start": 0.52,
+   "end": 1.12
+  },
+  {
+   "word": "exploded",
+   "start": 1.12,
+   "end": 1.74
+  },
+  {
+   "word": "thirty",
+   "start": 2.64,
+   "end": 2.82
+  },
+  {
+   "word": "times",
+   "start": 2.82,
+   "end": 3.28
+  },
+  {
+   "word": "its",
+   "start": 3.28,
+   "end": 3.44
+  },
+  {
+   "word": "size",
+   "start": 3.44,
+   "end": 3.84
+  },
+  {
+   "word": "in",
+   "start": 3.84,
+   "end": 4.28
+  },
+  {
+   "word": "less",
+   "start": 4.28,
+   "end": 4.46
+  },
+  {
+   "word": "than",
+   "start": 4.46,
+   "end": 4.72
+  },
+  {
+   "word": "a",
+   "start": 4.72,
+   "end": 4.82
+  },
+  {
+   "word": "tenth",
+   "start": 4.82,
+   "end": 5.24
+  },
+  {
+   "word": "of",
+   "start": 5.24,
+   "end": 5.3
+  },
+  {
+   "word": "a",
+   "start": 5.3,
+   "end": 5.38
+  },
+  {
+   "word": "second.",
+   "start": 5.38,
+   "end": 5.74
+  },
+  {
+   "word": "No",
+   "start": 6.24,
+   "end": 6.48
+  },
+  {
+   "word": "fuse.",
+   "start": 6.48,
+   "end": 6.72
+  },
+  {
+   "word": "No",
+   "start": 7.34,
+   "end": 7.5
+  },
+  {
+   "word": "fire.",
+   "start": 7.5,
+   "end": 7.82
+  },
+  {
+   "word": "A",
+   "start": 8.54,
+   "end": 8.62
+  },
+  {
+   "word": "seed",
+   "start": 8.62,
+   "end": 8.94
+  },
+  {
+   "word": "in",
+   "start": 8.94,
+   "end": 9.28
+  },
+  {
+   "word": "a",
+   "start": 9.28,
+   "end": 9.4
+  },
+  {
+   "word": "hot",
+   "start": 9.4,
+   "end": 9.58
+  },
+  {
+   "word": "pan.",
+   "start": 9.58,
+   "end": 9.98
+  },
+  {
+   "word": "Inside",
+   "start": 10.32,
+   "end": 10.64
+  },
+  {
+   "word": "it,",
+   "start": 10.64,
+   "end": 10.86
+  },
+  {
+   "word": "water",
+   "start": 11.0,
+   "end": 11.34
+  },
+  {
+   "word": "fourteen",
+   "start": 11.34,
+   "end": 12.44
+  },
+  {
+   "word": "percent",
+   "start": 12.44,
+   "end": 12.8
+  },
+  {
+   "word": "of",
+   "start": 12.8,
+   "end": 13.1
+  },
+  {
+   "word": "its",
+   "start": 13.1,
+   "end": 13.2
+  },
+  {
+   "word": "weight.",
+   "start": 13.2,
+   "end": 13.4
+  },
+  {
+   "word": "Heat",
+   "start": 13.4,
+   "end": 13.7
+  },
+  {
+   "word": "turns",
+   "start": 14.12,
+   "end": 14.62
+  },
+  {
+   "word": "that",
+   "start": 14.62,
+   "end": 14.86
+  },
+  {
+   "word": "water",
+   "start": 14.86,
+   "end": 15.1
+  },
+  {
+   "word": "to",
+   "start": 15.1,
+   "end": 15.36
+  },
+  {
+   "word": "steam",
+   "start": 15.36,
+   "end": 15.62
+  },
+  {
+   "word": "the",
+   "start": 16.22,
+   "end": 16.24
+  },
+  {
+   "word": "shell",
+   "start": 16.24,
+   "end": 16.48
+  },
+  {
+   "word": "traps",
+   "start": 16.48,
+   "end": 16.88
+  },
+  {
+   "word": "it",
+   "start": 16.88,
+   "end": 17.16
+  },
+  {
+   "word": "inside.",
+   "start": 17.16,
+   "end": 17.4
+  },
+  {
+   "word": "Pressure",
+   "start": 17.4,
+   "end": 17.7
+  },
+  {
+   "word": "climbs",
+   "start": 18.4,
+   "end": 18.8
+  },
+  {
+   "word": "ten",
+   "start": 18.8,
+   "end": 19.84
+  },
+  {
+   "word": "times",
+   "start": 19.84,
+   "end": 20.26
+  },
+  {
+   "word": "the",
+   "start": 20.26,
+   "end": 20.46
+  },
+  {
+   "word": "air",
+   "start": 20.46,
+   "end": 20.62
+  },
+  {
+   "word": "around",
+   "start": 20.62,
+   "end": 20.96
+  },
+  {
+   "word": "you,",
+   "start": 20.96,
+   "end": 21.16
+  },
+  {
+   "word": "at",
+   "start": 21.56,
+   "end": 21.62
+  },
+  {
+   "word": "one",
+   "start": 21.62,
+   "end": 21.729
+  },
+  {
+   "word": "hundred",
+   "start": 21.729,
+   "end": 21.982
+  },
+  {
+   "word": "eighty",
+   "start": 21.982,
+   "end": 22.2
+  },
+  {
+   "word": "degrees.",
+   "start": 22.2,
+   "end": 22.86
+  },
+  {
+   "word": "The",
+   "start": 23.32,
+   "end": 23.46
+  },
+  {
+   "word": "shell",
+   "start": 23.46,
+   "end": 23.7
+  },
+  {
+   "word": "cracks.",
+   "start": 23.7,
+   "end": 24.14
+  },
+  {
+   "word": "The",
+   "start": 24.14,
+   "end": 24.44
+  },
+  {
+   "word": "steam",
+   "start": 24.88,
+   "end": 25.26
+  },
+  {
+   "word": "rushes",
+   "start": 25.26,
+   "end": 25.56
+  },
+  {
+   "word": "out.",
+   "start": 25.56,
+   "end": 25.96
+  },
+  {
+   "word": "Freed,",
+   "start": 25.96,
+   "end": 26.46
+  },
+  {
+   "word": "the",
+   "start": 26.96,
+   "end": 27.1
+  },
+  {
+   "word": "starch",
+   "start": 27.1,
+   "end": 27.38
+  },
+  {
+   "word": "swells",
+   "start": 27.38,
+   "end": 27.82
+  },
+  {
+   "word": "thirty",
+   "start": 27.82,
+   "end": 28.24
+  },
+  {
+   "word": "to",
+   "start": 28.24,
+   "end": 28.5
+  },
+  {
+   "word": "forty",
+   "start": 28.5,
+   "end": 28.84
+  },
+  {
+   "word": "times",
+   "start": 28.84,
+   "end": 29.22
+  },
+  {
+   "word": "its",
+   "start": 29.22,
+   "end": 29.44
+  },
+  {
+   "word": "size.",
+   "start": 29.44,
+   "end": 29.8
+  },
+  {
+   "word": "That",
+   "start": 30.28,
+   "end": 30.36
+  },
+  {
+   "word": "pop?",
+   "start": 30.36,
+   "end": 30.52
+  },
+  {
+   "word": "Steam",
+   "start": 31.4,
+   "end": 31.42
+  },
+  {
+   "word": "escaping",
+   "start": 31.42,
+   "end": 31.68
+  },
+  {
+   "word": "not",
+   "start": 32.32,
+   "end": 32.52
+  },
+  {
+   "word": "the",
+   "start": 32.52,
+   "end": 32.66
+  },
+  {
+   "word": "shell.",
+   "start": 32.66,
+   "end": 32.78
+  },
+  {
+   "word": "This",
+   "start": 33.36,
+   "end": 33.54
+  },
+  {
+   "word": "wasn't",
+   "start": 33.54,
+   "end": 34.0
+  },
+  {
+   "word": "a",
+   "start": 34.0,
+   "end": 34.06
+  },
+  {
+   "word": "seed.",
+   "start": 34.06,
+   "end": 34.3
+  },
+  {
+   "word": "This",
+   "start": 35.0,
+   "end": 35.18
+  },
+  {
+   "word": "was",
+   "start": 35.18,
+   "end": 35.36
+  },
+  {
+   "word": "a",
+   "start": 35.36,
+   "end": 35.5
+  },
+  {
+   "word": "pressure",
+   "start": 35.5,
+   "end": 35.74
+  },
+  {
+   "word": "cooker",
+   "start": 35.74,
+   "end": 36.16
+  },
+  {
+   "word": "the",
+   "start": 36.6,
+   "end": 36.78
+  },
+  {
+   "word": "size",
+   "start": 36.78,
+   "end": 37.12
+  },
+  {
+   "word": "of",
+   "start": 37.12,
+   "end": 37.42
+  },
+  {
+   "word": "a",
+   "start": 37.42,
+   "end": 37.52
+  },
+  {
+   "word": "fingernail.",
+   "start": 37.52,
+   "end": 38.1
+  }
+ ],
+ "chunks": [
+  {
+   "text": "This tiny kernel",
+   "sentence": 1,
+   "startMs": 0,
+   "endMs": 1120
+  },
+  {
+   "text": "exploded thirty times",
+   "sentence": 1,
+   "startMs": 1120,
+   "endMs": 3280
+  },
+  {
+   "text": "its size",
+   "sentence": 1,
+   "startMs": 3280,
+   "endMs": 3840
+  },
+  {
+   "text": "in less than",
+   "sentence": 1,
+   "startMs": 3840,
+   "endMs": 4720
+  },
+  {
+   "text": "a tenth of a second.",
+   "sentence": 1,
+   "startMs": 4720,
+   "endMs": 5740
+  },
+  {
+   "text": "No fuse.",
+   "sentence": 2,
+   "startMs": 6240,
+   "endMs": 6720
+  },
+  {
+   "text": "No fire.",
+   "sentence": 2,
+   "startMs": 7340,
+   "endMs": 7820
+  },
+  {
+   "text": "A seed",
+   "sentence": 2,
+   "startMs": 8540,
+   "endMs": 8940
+  },
+  {
+   "text": "in a hot pan.",
+   "sentence": 2,
+   "startMs": 8940,
+   "endMs": 9980
+  },
+  {
+   "text": "Inside it,",
+   "sentence": 3,
+   "startMs": 10320,
+   "endMs": 10860
+  },
+  {
+   "text": "water fourteen percent",
+   "sentence": 3,
+   "startMs": 11000,
+   "endMs": 12800
+  },
+  {
+   "text": "of its weight.",
+   "sentence": 3,
+   "startMs": 12800,
+   "endMs": 13400
+  },
+  {
+   "text": "Heat turns that",
+   "sentence": 4,
+   "startMs": 13400,
+   "endMs": 14860
+  },
+  {
+   "text": "water to steam",
+   "sentence": 4,
+   "startMs": 14860,
+   "endMs": 15620
+  },
+  {
+   "text": "the shell traps",
+   "sentence": 4,
+   "startMs": 16220,
+   "endMs": 16880
+  },
+  {
+   "text": "it inside.",
+   "sentence": 4,
+   "startMs": 16880,
+   "endMs": 17400
+  },
+  {
+   "text": "Pressure climbs ten",
+   "sentence": 5,
+   "startMs": 17400,
+   "endMs": 19840
+  },
+  {
+   "text": "times the air",
+   "sentence": 5,
+   "startMs": 19840,
+   "endMs": 20620
+  },
+  {
+   "text": "around you,",
+   "sentence": 5,
+   "startMs": 20620,
+   "endMs": 21160
+  },
+  {
+   "text": "at one hundred",
+   "sentence": 5,
+   "startMs": 21560,
+   "endMs": 21982
+  },
+  {
+   "text": "eighty degrees.",
+   "sentence": 5,
+   "startMs": 21982,
+   "endMs": 22860
+  },
+  {
+   "text": "The shell cracks.",
+   "sentence": 6,
+   "startMs": 23320,
+   "endMs": 24140
+  },
+  {
+   "text": "The steam rushes out.",
+   "sentence": 6,
+   "startMs": 24140,
+   "endMs": 25960
+  },
+  {
+   "text": "Freed, the starch",
+   "sentence": 7,
+   "startMs": 25960,
+   "endMs": 27380
+  },
+  {
+   "text": "swells thirty",
+   "sentence": 7,
+   "startMs": 27380,
+   "endMs": 28240
+  },
+  {
+   "text": "to forty times its size.",
+   "sentence": 7,
+   "startMs": 28240,
+   "endMs": 29800
+  },
+  {
+   "text": "That pop?",
+   "sentence": 8,
+   "startMs": 30280,
+   "endMs": 30520
+  },
+  {
+   "text": "Steam escaping not",
+   "sentence": 8,
+   "startMs": 31400,
+   "endMs": 32520
+  },
+  {
+   "text": "the shell.",
+   "sentence": 8,
+   "startMs": 32520,
+   "endMs": 32780
+  },
+  {
+   "text": "This wasn't",
+   "sentence": 9,
+   "startMs": 33360,
+   "endMs": 34000
+  },
+  {
+   "text": "a seed. This",
+   "sentence": 9,
+   "startMs": 34000,
+   "endMs": 35180
+  },
+  {
+   "text": "was a pressure cooker",
+   "sentence": 9,
+   "startMs": 35180,
+   "endMs": 36160
+  },
+  {
+   "text": "the size",
+   "sentence": 9,
+   "startMs": 36600,
+   "endMs": 37120
+  },
+  {
+   "text": "of a fingernail.",
+   "sentence": 9,
+   "startMs": 37120,
+   "endMs": 38100
+  }
+ ],
+ "sentenceBounds": [
+  [
+   0.0,
+   5.74
+  ],
+  [
+   6.24,
+   9.98
+  ],
+  [
+   10.32,
+   13.4
+  ],
+  [
+   13.4,
+   17.4
+  ],
+  [
+   17.4,
+   22.86
+  ],
+  [
+   23.32,
+   25.96
+  ],
+  [
+   25.96,
+   29.8
+  ],
+  [
+   30.28,
+   32.78
+  ],
+  [
+   33.36,
+   38.1
+  ]
+ ]
+}

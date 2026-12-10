@@ -1,0 +1,226 @@
+{
+ "sentences": [
+  {
+   "sentence": 1,
+   "text": "This tiny kernel exploded \u2014 thirty times its size in less than a tenth of a second.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 5.66,
+     "raw_wpm": 169.61130742049468,
+     "f0_range_st": 20.22,
+     "rms_dyn_db": 5.46,
+     "longest_pause_s": 0.61,
+     "liveliness": 23.37
+    },
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 6.68,
+     "raw_wpm": 143.7125748502994,
+     "f0_range_st": 12.92,
+     "rms_dyn_db": 5.62,
+     "longest_pause_s": 0.58,
+     "liveliness": 16.25
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.92,
+   "start_sec": 0.0,
+   "dur_sec": 6.135,
+   "final_wpm": 156,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 2,
+   "text": "No fuse. No fire. A seed in a hot pan.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 3.96,
+     "raw_wpm": 151.5151515151515,
+     "f0_range_st": 18.5,
+     "rms_dyn_db": 6.79,
+     "longest_pause_s": 0.62,
+     "liveliness": 22.69
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.023,
+   "start_sec": 6.315,
+   "dur_sec": 3.862,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 3,
+   "text": "Inside it, water \u2014 fourteen percent of its weight.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 3.9,
+     "raw_wpm": 123.07692307692307,
+     "f0_range_st": 12.76,
+     "rms_dyn_db": 5.32,
+     "longest_pause_s": 0.68,
+     "liveliness": 15.66
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.22,
+   "start_sec": 10.357,
+   "dur_sec": 3.211,
+   "final_wpm": 150,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 4,
+   "text": "Heat turns that water to steam \u2014 the shell traps it inside.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 5.0,
+     "raw_wpm": 132.0,
+     "f0_range_st": 15.89,
+     "rms_dyn_db": 6.51,
+     "longest_pause_s": 0.47,
+     "liveliness": 20.16
+    }
+   ],
+   "chosen_model": "gemini-3.1-flash-tts-preview",
+   "atempo": 1.174,
+   "start_sec": 13.747,
+   "dur_sec": 4.263,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 5,
+   "text": "Pressure climbs \u2014 ten times the air around you, at one hundred eighty degrees.",
+   "takes": [
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 6.4,
+     "raw_wpm": 121.87499999999999,
+     "f0_range_st": 13.76,
+     "rms_dyn_db": 5.49,
+     "longest_pause_s": 0.43,
+     "liveliness": 17.29
+    },
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 4.93,
+     "raw_wpm": 158.21501014198782,
+     "f0_range_st": 23.23,
+     "rms_dyn_db": 5.74,
+     "longest_pause_s": 0.43,
+     "liveliness": 26.96
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.98,
+   "start_sec": 18.191,
+   "dur_sec": 5.015,
+   "final_wpm": 156,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 6,
+   "text": "The shell cracks. The steam rushes out.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 2.95,
+     "raw_wpm": 142.37288135593218,
+     "f0_range_st": 20.86,
+     "rms_dyn_db": 5.76,
+     "longest_pause_s": 0.34,
+     "liveliness": 24.79
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.089,
+   "start_sec": 23.386,
+   "dur_sec": 2.716,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 7,
+   "text": "Freed, the starch swells thirty to forty times its size.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 3.49,
+     "raw_wpm": 171.91977077363896,
+     "f0_range_st": 12.9,
+     "rms_dyn_db": 6.33,
+     "longest_pause_s": 0.25,
+     "liveliness": 17.46
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 0.92,
+   "start_sec": 26.282,
+   "dur_sec": 3.774,
+   "final_wpm": 159,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 8,
+   "text": "That pop? Steam escaping \u2014 not the shell.",
+   "takes": [
+    {
+     "model": "gemini-3.8-flash-tts",
+     "raw_dur": 2.76,
+     "raw_wpm": 152.17391304347825,
+     "f0_range_st": 18.39,
+     "rms_dyn_db": 7.01,
+     "longest_pause_s": 0.55,
+     "liveliness": 22.9
+    }
+   ],
+   "chosen_model": "gemini-3.8-flash-tts",
+   "atempo": 1.019,
+   "start_sec": 30.236,
+   "dur_sec": 2.709,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  },
+  {
+   "sentence": 9,
+   "text": "This wasn't a seed. This was a pressure cooker \u2014 the size of a fingernail.",
+   "takes": [
+    {
+     "model": "gemini-2.5-flash-preview-tts",
+     "raw_dur": 5.370958333333333,
+     "raw_wpm": 156.39667036453767,
+     "f0_range_st": 19.96,
+     "rms_dyn_db": 6.46,
+     "longest_pause_s": 0.45,
+     "liveliness": 24.22
+    },
+    {
+     "model": "gemini-3.1-flash-tts-preview",
+     "raw_dur": 6.12,
+     "raw_wpm": 137.2549019607843,
+     "f0_range_st": 18.53,
+     "rms_dyn_db": 5.4,
+     "longest_pause_s": 0.63,
+     "liveliness": 21.59
+    }
+   ],
+   "chosen_model": "gemini-2.5-flash-preview-tts",
+   "atempo": 0.991,
+   "start_sec": 33.124,
+   "dur_sec": 5.416,
+   "final_wpm": 155,
+   "gap_after_sec": 0.18
+  }
+ ],
+ "total_sec": 38.541,
+ "voice_lufs": -14.0,
+ "voice_tp": -1.84,
+ "gap_sec": 0.18,
+ "pause_sec": 0.0,
+ "pause_after_sentences": []
+}

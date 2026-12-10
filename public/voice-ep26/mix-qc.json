@@ -1,0 +1,78 @@
+{
+ "boom@exploded": {
+  "at": 1.12,
+  "diff25_db": 12.5,
+  "diff60_db": 12.1,
+  "diff_fixed_db": 10.5,
+  "pass": true
+ },
+ "chime@water": {
+  "at": 11.0,
+  "diff25_db": 39.6,
+  "diff60_db": 40.0,
+  "diff_fixed_db": 51.1,
+  "pass": true
+ },
+ "riser@climbs": {
+  "at": 18.4,
+  "diff25_db": 9.2,
+  "diff60_db": 9.3,
+  "diff_fixed_db": 5.8,
+  "pass": true
+ },
+ "boom@cracks": {
+  "at": 23.7,
+  "diff25_db": 14.7,
+  "diff60_db": 14.7,
+  "diff_fixed_db": 10.4,
+  "pass": true
+ },
+ "chime@forty": {
+  "at": 28.5,
+  "diff25_db": 1.7,
+  "diff60_db": 1.8,
+  "diff_fixed_db": 15.0,
+  "pass": true
+ },
+ "pop@pop": {
+  "at": 30.36,
+  "diff25_db": 9.2,
+  "diff60_db": 10.1,
+  "diff_fixed_db": 11.2,
+  "pass": true
+ },
+ "bell@fingernail": {
+  "at": 37.52,
+  "diff25_db": 12.9,
+  "diff60_db": 14.5,
+  "diff_fixed_db": 4.7,
+  "pass": true
+ },
+ "_mix": {
+  "lufs": -14.38,
+  "tp": -1.5,
+  "gain_db": -0.3,
+  "music_vol": 0.06,
+  "wind_vol": 0.05,
+  "accent_scale": 3.16,
+  "pocket_dip": 0.6,
+  "pocket_half": 0.12
+ },
+ "_frames": 1170,
+ "_dur": 39.0,
+ "_vo_dominance_db": 41.1,
+ "_vo_dominance_worst_sentence": 4,
+ "_vo_dominance_windows": {
+  "S1": 54.6,
+  "S2": 42.4,
+  "S3": 52.9,
+  "S4": 41.1,
+  "S5": 41.1,
+  "S6": 41.7,
+  "S7": 51.9,
+  "S8": 46.9,
+  "S9": 52.6
+ },
+ "_vo_dominance_pass": true,
+ "_accents_pass": true
+}
