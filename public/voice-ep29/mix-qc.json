@@ -1,0 +1,88 @@
+{
+ "boom@whale": {
+  "at": 1.4,
+  "diff25_db": 5.8,
+  "diff60_db": 5.4,
+  "diff_fixed_db": 9.1,
+  "pass": true
+ },
+ "chime@away": {
+  "at": 14.82,
+  "diff25_db": 0.0,
+  "diff60_db": 0.0,
+  "diff_fixed_db": 15.9,
+  "pass": true
+ },
+ "chime@America": {
+  "at": 19.36,
+  "diff25_db": 0.0,
+  "diff60_db": 0.0,
+  "diff_fixed_db": 13.3,
+  "pass": true
+ },
+ "boom@loud": {
+  "at": 27.32,
+  "diff25_db": 6.2,
+  "diff60_db": 5.9,
+  "diff_fixed_db": 13.5,
+  "pass": true
+ },
+ "riser@rising": {
+  "at": 32.76,
+  "diff25_db": 7.1,
+  "diff60_db": 8.2,
+  "diff_fixed_db": 7.7,
+  "pass": true
+ },
+ "chime@kilometres": {
+  "at": 48.46,
+  "diff25_db": -0.0,
+  "diff60_db": -0.0,
+  "diff_fixed_db": 15.3,
+  "pass": true
+ },
+ "boom@continent": {
+  "at": 52.38,
+  "diff25_db": 6.8,
+  "diff60_db": 6.7,
+  "diff_fixed_db": 14.3,
+  "pass": true
+ },
+ "bell@heard": {
+  "at": 59.68,
+  "diff25_db": 3.5,
+  "diff60_db": 2.7,
+  "diff_fixed_db": 6.9,
+  "pass": true
+ },
+ "_mix": {
+  "lufs": -14.89,
+  "tp": -1.5,
+  "gain_db": -0.42,
+  "music_vol": 0.06,
+  "wind_vol": 0.05,
+  "accent_scale": 3.16,
+  "pocket_dip": 0.6,
+  "pocket_half": 0.12
+ },
+ "_frames": 1828,
+ "_dur": 60.933,
+ "_vo_dominance_db": 38.1,
+ "_vo_dominance_worst_sentence": 2,
+ "_vo_dominance_windows": {
+  "S1": 44.4,
+  "S2": 38.1,
+  "S3": 50.3,
+  "S4": 49.5,
+  "S5": 41.2,
+  "S6": 46.5,
+  "S7": 43.2,
+  "S8": 38.5,
+  "S9": 39.3,
+  "S10": 39.1,
+  "S11": 44.9,
+  "S12": 45.9
+ },
+ "_vo_dominance_pass": true,
+ "_accents_pass": true
+}

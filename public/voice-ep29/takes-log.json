@@ -1,0 +1,288 @@
+{
+ "sentences": [
+  {
+   "sentence": 1,
+   "text": "A sound louder than a blue whale rose from an empty ocean \u2014 no mouth was ever found.",
+   "takes": [
+    {
+     "raw_dur": 5.725,
+     "raw_wpm": 178.16593886462883,
+     "f0_range_st": 14.98,
+     "rms_dyn_db": 4.17,
+     "longest_pause_s": 0.57,
+     "liveliness": 17.18
+    },
+    {
+     "raw_dur": 5.75,
+     "raw_wpm": 177.39130434782606,
+     "f0_range_st": 15.44,
+     "rms_dyn_db": 4.1,
+     "longest_pause_s": 0.56,
+     "liveliness": 17.6
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 0.92,
+   "start_sec": 0.0,
+   "dur_sec": 6.234,
+   "final_wpm": 164,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 2,
+   "text": "In the summer of 1997, Navy hydrophones heard it \u2014 the Bloop.",
+   "takes": [
+    {
+     "raw_dur": 5.025,
+     "raw_wpm": 143.28358208955223,
+     "f0_range_st": 14.95,
+     "rms_dyn_db": 4.27,
+     "longest_pause_s": 0.5,
+     "liveliness": 17.37
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.082,
+   "start_sec": 6.434,
+   "dur_sec": 4.649,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 3,
+   "text": "Louder than any animal recorded \u2014 heard five thousand kilometres away.",
+   "takes": [
+    {
+     "raw_dur": 5.15,
+     "raw_wpm": 116.50485436893203,
+     "f0_range_st": 19.09,
+     "rms_dyn_db": 4.13,
+     "longest_pause_s": 0.53,
+     "liveliness": 21.33
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.22,
+   "start_sec": 11.282,
+   "dur_sec": 4.233,
+   "final_wpm": 142,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 4,
+   "text": "Scientists triangulated the source \u2014 to empty water, south of South America.",
+   "takes": [
+    {
+     "raw_dur": 5.475,
+     "raw_wpm": 120.54794520547945,
+     "f0_range_st": 18.9,
+     "rms_dyn_db": 4.88,
+     "longest_pause_s": 0.44,
+     "liveliness": 21.92
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.22,
+   "start_sec": 15.715,
+   "dur_sec": 4.482,
+   "final_wpm": 147,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 5,
+   "text": "Some said a monster \u2014 an animal bigger than any whale, still unknown.",
+   "takes": [
+    {
+     "raw_dur": 4.825,
+     "raw_wpm": 149.22279792746116,
+     "f0_range_st": 17.85,
+     "rms_dyn_db": 4.2,
+     "longest_pause_s": 0.46,
+     "liveliness": 20.28
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.039,
+   "start_sec": 20.397,
+   "dur_sec": 4.659,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 6,
+   "text": "But no animal can make a sound that loud \u2014 not even the blue whale.",
+   "takes": [
+    {
+     "raw_dur": 4.5,
+     "raw_wpm": 186.66666666666669,
+     "f0_range_st": 17.1,
+     "rms_dyn_db": 4.03,
+     "longest_pause_s": 0.44,
+     "liveliness": 19.44
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 0.92,
+   "start_sec": 25.257,
+   "dur_sec": 4.882,
+   "final_wpm": 172,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 7,
+   "text": "They listened closer \u2014 and the sound was rising, like something tearing apart.",
+   "takes": [
+    {
+     "raw_dur": 4.975,
+     "raw_wpm": 144.72361809045225,
+     "f0_range_st": 13.83,
+     "rms_dyn_db": 4.62,
+     "longest_pause_s": 0.49,
+     "liveliness": 16.55
+    },
+    {
+     "raw_dur": 4.975,
+     "raw_wpm": 144.72361809045225,
+     "f0_range_st": 13.41,
+     "rms_dyn_db": 4.66,
+     "longest_pause_s": 0.47,
+     "liveliness": 16.19
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.071,
+   "start_sec": 30.338,
+   "dur_sec": 4.654,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 8,
+   "text": "The pattern matched no animal \u2014 it matched ice, cracking under its own weight.",
+   "takes": [
+    {
+     "raw_dur": 5.025,
+     "raw_wpm": 155.22388059701493,
+     "f0_range_st": 16.65,
+     "rms_dyn_db": 4.42,
+     "longest_pause_s": 0.42,
+     "liveliness": 19.35
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 0.999,
+   "start_sec": 35.193,
+   "dur_sec": 5.029,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 9,
+   "text": "In Antarctica, glaciers calve \u2014 great walls of ice break off.",
+   "takes": [
+    {
+     "raw_dur": 4.425,
+     "raw_wpm": 135.59322033898306,
+     "f0_range_st": 14.07,
+     "rms_dyn_db": 4.74,
+     "longest_pause_s": 0.32,
+     "liveliness": 17.22
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.143,
+   "start_sec": 40.422,
+   "dur_sec": 3.87,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 10,
+   "text": "When a wall that size breaks, the sea rings \u2014 for thousands of kilometres.",
+   "takes": [
+    {
+     "raw_dur": 5.1,
+     "raw_wpm": 152.94117647058826,
+     "f0_range_st": 15.32,
+     "rms_dyn_db": 4.69,
+     "longest_pause_s": 0.37,
+     "liveliness": 18.33
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.013,
+   "start_sec": 44.492,
+   "dur_sec": 5.045,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 11,
+   "text": "The Bloop was no monster calling \u2014 it was a continent, cracking apart.",
+   "takes": [
+    {
+     "raw_dur": 4.75,
+     "raw_wpm": 151.57894736842107,
+     "f0_range_st": 16.61,
+     "rms_dyn_db": 4.51,
+     "longest_pause_s": 0.48,
+     "liveliness": 19.26
+    },
+    {
+     "raw_dur": 4.75,
+     "raw_wpm": 151.57894736842107,
+     "f0_range_st": 16.93,
+     "rms_dyn_db": 4.52,
+     "longest_pause_s": 0.48,
+     "liveliness": 19.58
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.023,
+   "start_sec": 49.737,
+   "dur_sec": 4.654,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 12,
+   "text": "But the hydrophones are still listening \u2014 what else is down there, waiting to be heard?",
+   "takes": [
+    {
+     "raw_dur": 5.425,
+     "raw_wpm": 165.89861751152074,
+     "f0_range_st": 18.81,
+     "rms_dyn_db": 4.32,
+     "longest_pause_s": 0.62,
+     "liveliness": 21.03
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 0.934,
+   "start_sec": 54.591,
+   "dur_sec": 5.8,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  }
+ ],
+ "locked_model": "kokoro:am_adam",
+ "engine": "kokoro",
+ "voice": "kokoro:am_adam",
+ "speed": 0.8,
+ "target_wpm": 155.0,
+ "gap_sec": 0.2,
+ "total_sec": 60.391,
+ "loudnorm_chain_input_i": "-24.82",
+ "loudnorm_final": {
+  "input_i": "-14.11",
+  "input_tp": "-1.49",
+  "input_lra": "1.40",
+  "input_thresh": "-24.46",
+  "output_i": "-14.03",
+  "output_tp": "-1.50",
+  "output_lra": "1.40",
+  "output_thresh": "-24.39",
+  "normalization_type": "dynamic",
+  "target_offset": "0.03"
+ }
+}
