@@ -1,0 +1,288 @@
+{
+ "sentences": [
+  {
+   "sentence": 1,
+   "text": "74,000 years ago, a mountain in Indonesia exploded \u2014 and the whole world went dark.",
+   "takes": [
+    {
+     "raw_dur": 6.9,
+     "raw_wpm": 130.43478260869566,
+     "f0_range_st": 15.21,
+     "rms_dyn_db": 4.39,
+     "longest_pause_s": 0.57,
+     "liveliness": 17.58
+    },
+    {
+     "raw_dur": 6.9,
+     "raw_wpm": 130.43478260869566,
+     "f0_range_st": 16.76,
+     "rms_dyn_db": 4.35,
+     "longest_pause_s": 0.58,
+     "liveliness": 19.08
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.188,
+   "start_sec": 0.0,
+   "dur_sec": 5.812,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 2,
+   "text": "Today, the crater is a lake \u2014 Lake Toba, the largest volcanic lake on Earth.",
+   "takes": [
+    {
+     "raw_dur": 5.35,
+     "raw_wpm": 157.00934579439254,
+     "f0_range_st": 14.4,
+     "rms_dyn_db": 4.16,
+     "longest_pause_s": 0.49,
+     "liveliness": 16.75
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 0.987,
+   "start_sec": 6.012,
+   "dur_sec": 5.411,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 3,
+   "text": "An island rises in its middle \u2014 Samosir, nearly the size of Singapore.",
+   "takes": [
+    {
+     "raw_dur": 5.175,
+     "raw_wpm": 139.13043478260872,
+     "f0_range_st": 17.15,
+     "rms_dyn_db": 4.83,
+     "longest_pause_s": 0.47,
+     "liveliness": 20.07
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.114,
+   "start_sec": 11.623,
+   "dur_sec": 4.649,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 4,
+   "text": "But under the water, the mountain is still there \u2014 a magma chamber, waiting.",
+   "takes": [
+    {
+     "raw_dur": 4.75,
+     "raw_wpm": 164.21052631578948,
+     "f0_range_st": 12.41,
+     "rms_dyn_db": 4.29,
+     "longest_pause_s": 0.52,
+     "liveliness": 14.8
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 0.944,
+   "start_sec": 16.472,
+   "dur_sec": 5.022,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 5,
+   "text": "Seventy-four thousand years ago, it blew \u2014 two thousand eight hundred cubic kilometres of rock and ash.",
+   "takes": [
+    {
+     "raw_dur": 7.575,
+     "raw_wpm": 134.65346534653466,
+     "f0_range_st": 17.63,
+     "rms_dyn_db": 4.47,
+     "longest_pause_s": 0.46,
+     "liveliness": 20.29
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.151,
+   "start_sec": 21.694,
+   "dur_sec": 6.588,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 6,
+   "text": "The ash column rose fifty kilometres high \u2014 and the sun dimmed for years.",
+   "takes": [
+    {
+     "raw_dur": 5.475,
+     "raw_wpm": 142.46575342465755,
+     "f0_range_st": 16.83,
+     "rms_dyn_db": 4.23,
+     "longest_pause_s": 0.53,
+     "liveliness": 19.15
+    },
+    {
+     "raw_dur": 5.475,
+     "raw_wpm": 142.46575342465755,
+     "f0_range_st": 16.74,
+     "rms_dyn_db": 4.69,
+     "longest_pause_s": 0.53,
+     "liveliness": 19.43
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.088,
+   "start_sec": 28.481,
+   "dur_sec": 5.037,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 7,
+   "text": "Sulfur veiled the sky \u2014 a volcanic winter, five degrees colder, for a decade.",
+   "takes": [
+    {
+     "raw_dur": 5.625,
+     "raw_wpm": 138.66666666666666,
+     "f0_range_st": 14.28,
+     "rms_dyn_db": 4.52,
+     "longest_pause_s": 0.38,
+     "liveliness": 17.14
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.118,
+   "start_sec": 33.718,
+   "dur_sec": 5.038,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 8,
+   "text": "Some scientists say our ancestors nearly vanished \u2014 a bottleneck of a few thousand people.",
+   "takes": [
+    {
+     "raw_dur": 6.25,
+     "raw_wpm": 134.4,
+     "f0_range_st": 14.54,
+     "rms_dyn_db": 4.61,
+     "longest_pause_s": 0.54,
+     "liveliness": 17.15
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.153,
+   "start_sec": 38.956,
+   "dur_sec": 5.427,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 9,
+   "text": "Others say the evidence is thinner \u2014 humans survived, and kept walking.",
+   "takes": [
+    {
+     "raw_dur": 5.0,
+     "raw_wpm": 132.0,
+     "f0_range_st": 14.75,
+     "rms_dyn_db": 4.36,
+     "longest_pause_s": 0.54,
+     "liveliness": 17.15
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.174,
+   "start_sec": 44.583,
+   "dur_sec": 4.266,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 10,
+   "text": "The lake is the scar \u2014 the chamber emptied, and the mountain collapsed into itself.",
+   "takes": [
+    {
+     "raw_dur": 5.45,
+     "raw_wpm": 154.12844036697248,
+     "f0_range_st": 18.93,
+     "rms_dyn_db": 4.73,
+     "longest_pause_s": 0.4,
+     "liveliness": 21.91
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.006,
+   "start_sec": 49.048,
+   "dur_sec": 5.433,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 11,
+   "text": "One hundred kilometres of lake \u2014 from one mountain, in a single eruption.",
+   "takes": [
+    {
+     "raw_dur": 5.075,
+     "raw_wpm": 141.87192118226602,
+     "f0_range_st": 13.39,
+     "rms_dyn_db": 4.06,
+     "longest_pause_s": 0.4,
+     "liveliness": 15.84
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.093,
+   "start_sec": 54.681,
+   "dur_sec": 4.647,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 12,
+   "text": "So \u2014 this wasn't a lake. This was a scar.",
+   "takes": [
+    {
+     "raw_dur": 3.0,
+     "raw_wpm": 180.0,
+     "f0_range_st": 13.96,
+     "rms_dyn_db": 4.76,
+     "longest_pause_s": 0.4,
+     "liveliness": 16.96
+    },
+    {
+     "raw_dur": 3.0,
+     "raw_wpm": 180.0,
+     "f0_range_st": 16.76,
+     "rms_dyn_db": 4.73,
+     "longest_pause_s": 0.4,
+     "liveliness": 19.74
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 0.92,
+   "start_sec": 59.528,
+   "dur_sec": 3.253,
+   "final_wpm": 166,
+   "gap_after_sec": 0.2
+  }
+ ],
+ "locked_model": "kokoro:am_adam",
+ "engine": "kokoro",
+ "voice": "kokoro:am_adam",
+ "speed": 0.8,
+ "target_wpm": 155.0,
+ "gap_sec": 0.2,
+ "total_sec": 62.781,
+ "loudnorm_chain_input_i": "-24.95",
+ "loudnorm_final": {
+  "input_i": "-14.12",
+  "input_tp": "-1.46",
+  "input_lra": "1.40",
+  "input_thresh": "-24.44",
+  "output_i": "-14.04",
+  "output_tp": "-1.50",
+  "output_lra": "1.30",
+  "output_thresh": "-24.36",
+  "normalization_type": "dynamic",
+  "target_offset": "0.04"
+ }
+}
