@@ -18,7 +18,7 @@ BASE = "/home/hatch/workspace/beyond-render"
 VR = f"{BASE}/public/voice-midas"
 D = f"{BASE}/public/sfx-midas"
 MUSIC = "/home/hatch/workspace/sfx-music-library/music/ancient-history-memories-of-stone.mp3"
-ATEMPO = 1.00766
+ATEMPO = 1.01022  # run 2: 1.00766 left residual rate +0.254%/s (max lag 75 ms > 50 ms gate); corrected once
 DUR = 20.0
 FRAMES = 600
 
@@ -149,7 +149,7 @@ def onset(x, a, b, thresh=0.01):
     e = np.sqrt(np.mean(seg[:n * k].reshape(-1, k) ** 2, axis=1))
     hit = np.argmax(e > thresh) if np.any(e > thresh) else -1
     return a + hit * 0.01 if hit >= 0 else None
-print("onset check (mix-final, atempo-corrected / 1.00766):")
+print("onset check (mix-final, atempo-corrected / {ATEMPO}):")
 for i, (a, b) in enumerate(SB):
     det = onset(fi, a * ATEMPO, b * ATEMPO)
     exp = a * ATEMPO
