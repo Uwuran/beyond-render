@@ -1,0 +1,253 @@
+{
+ "sentenceBounds": [
+  [
+   0.0,
+   3.462
+  ],
+  [
+   4.0,
+   4.89
+  ],
+  [
+   5.0,
+   6.062
+  ],
+  [
+   6.11,
+   7.642
+  ],
+  [
+   8.0,
+   9.397
+  ],
+  [
+   9.5,
+   10.981
+  ],
+  [
+   11.0,
+   13.352
+  ],
+  [
+   13.45,
+   16.251
+  ],
+  [
+   16.35,
+   18.422
+  ]
+ ],
+ "alignedWords": [
+  {
+   "word": "King",
+   "start": 0.0,
+   "end": 0.433
+  },
+  {
+   "word": "Midas",
+   "start": 0.433,
+   "end": 0.865
+  },
+  {
+   "word": "turned",
+   "start": 0.865,
+   "end": 1.298
+  },
+  {
+   "word": "everything",
+   "start": 1.298,
+   "end": 1.731
+  },
+  {
+   "word": "he",
+   "start": 1.731,
+   "end": 2.164
+  },
+  {
+   "word": "touched",
+   "start": 2.164,
+   "end": 2.596
+  },
+  {
+   "word": "into",
+   "start": 2.596,
+   "end": 3.029
+  },
+  {
+   "word": "gold.",
+   "start": 3.029,
+   "end": 3.462
+  },
+  {
+   "word": "A",
+   "start": 4.0,
+   "end": 4.445
+  },
+  {
+   "word": "branch.",
+   "start": 4.445,
+   "end": 4.89
+  },
+  {
+   "word": "A",
+   "start": 5.0,
+   "end": 5.531
+  },
+  {
+   "word": "stone.",
+   "start": 5.531,
+   "end": 6.062
+  },
+  {
+   "word": "He",
+   "start": 6.11,
+   "end": 6.365
+  },
+  {
+   "word": "thought",
+   "start": 6.365,
+   "end": 6.621
+  },
+  {
+   "word": "it",
+   "start": 6.621,
+   "end": 6.876
+  },
+  {
+   "word": "was",
+   "start": 6.876,
+   "end": 7.131
+  },
+  {
+   "word": "a",
+   "start": 7.131,
+   "end": 7.386
+  },
+  {
+   "word": "blessing.",
+   "start": 7.386,
+   "end": 7.642
+  },
+  {
+   "word": "Then",
+   "start": 8.0,
+   "end": 8.466
+  },
+  {
+   "word": "came",
+   "start": 8.466,
+   "end": 8.932
+  },
+  {
+   "word": "dinner.",
+   "start": 8.932,
+   "end": 9.397
+  },
+  {
+   "word": "The",
+   "start": 9.5,
+   "end": 9.994
+  },
+  {
+   "word": "bread",
+   "start": 9.994,
+   "end": 10.487
+  },
+  {
+   "word": "hardened.",
+   "start": 10.487,
+   "end": 10.981
+  },
+  {
+   "word": "The",
+   "start": 11.0,
+   "end": 11.47
+  },
+  {
+   "word": "wine",
+   "start": 11.47,
+   "end": 11.941
+  },
+  {
+   "word": "turned",
+   "start": 11.941,
+   "end": 12.411
+  },
+  {
+   "word": "to",
+   "start": 12.411,
+   "end": 12.881
+  },
+  {
+   "word": "metal.",
+   "start": 12.881,
+   "end": 13.352
+  },
+  {
+   "word": "He",
+   "start": 13.45,
+   "end": 13.8
+  },
+  {
+   "word": "had",
+   "start": 13.8,
+   "end": 14.15
+  },
+  {
+   "word": "all",
+   "start": 14.15,
+   "end": 14.5
+  },
+  {
+   "word": "the",
+   "start": 14.5,
+   "end": 14.851
+  },
+  {
+   "word": "gold",
+   "start": 14.851,
+   "end": 15.201
+  },
+  {
+   "word": "in",
+   "start": 15.201,
+   "end": 15.551
+  },
+  {
+   "word": "the",
+   "start": 15.551,
+   "end": 15.901
+  },
+  {
+   "word": "world...",
+   "start": 15.901,
+   "end": 16.251
+  },
+  {
+   "word": "and",
+   "start": 16.35,
+   "end": 16.764
+  },
+  {
+   "word": "nothing",
+   "start": 16.764,
+   "end": 17.179
+  },
+  {
+   "word": "he",
+   "start": 17.179,
+   "end": 17.593
+  },
+  {
+   "word": "could",
+   "start": 17.593,
+   "end": 18.007
+  },
+  {
+   "word": "eat.",
+   "start": 18.007,
+   "end": 18.422
+  }
+ ],
+ "note": "word timings are even splits per word (approximate); sentence bounds are measured from trimmed Charon takes"
+}

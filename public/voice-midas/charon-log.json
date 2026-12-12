@@ -1,0 +1,77 @@
+{
+ "voice": "gemini:Charon",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "King Midas turned everything he touched into gold.",
+   "model": "gemini-3.8-flash-tts",
+   "raw_dur": 3.462,
+   "raw_wpm": 138.7,
+   "window": 0.0
+  },
+  {
+   "id": 2,
+   "text": "A branch.",
+   "model": "gemini-3.1-flash-tts-preview",
+   "raw_dur": 1.44,
+   "raw_wpm": 83.3,
+   "window": 4.0
+  },
+  {
+   "id": 3,
+   "text": "A stone.",
+   "model": "gemini-3.8-flash-tts",
+   "raw_dur": 1.062,
+   "raw_wpm": 113.0,
+   "window": 5.0
+  },
+  {
+   "id": 4,
+   "text": "He thought it was a blessing.",
+   "model": "gemini-3.8-flash-tts",
+   "raw_dur": 1.532,
+   "raw_wpm": 235.0,
+   "window": 6.0
+  },
+  {
+   "id": 5,
+   "text": "Then came dinner.",
+   "model": "gemini-3.1-flash-tts-preview",
+   "raw_dur": 1.88,
+   "raw_wpm": 95.7,
+   "window": 8.0
+  },
+  {
+   "id": 6,
+   "text": "The bread hardened.",
+   "model": "gemini-3.1-flash-tts-preview",
+   "raw_dur": 2.12,
+   "raw_wpm": 84.9,
+   "window": 9.0
+  },
+  {
+   "id": 7,
+   "text": "The wine turned to metal.",
+   "model": "gemini-3.8-flash-tts",
+   "raw_dur": 2.352,
+   "raw_wpm": 127.6,
+   "window": 11.0
+  },
+  {
+   "id": 8,
+   "text": "He had all the gold in the world...",
+   "model": "gemini-3.1-flash-tts-preview",
+   "raw_dur": 3.28,
+   "raw_wpm": 146.3,
+   "window": 13.0
+  },
+  {
+   "id": 9,
+   "text": "and nothing he could eat.",
+   "model": "gemini-3.8-flash-tts",
+   "raw_dur": 2.072,
+   "raw_wpm": 144.8,
+   "window": 15.0
+  }
+ ]
+}
