@@ -89,7 +89,7 @@ export const MidasReplica = () => {
       {/* 2-4s: close-up surprised */}
       {inRange(2, 4) && <Shot src={P(3)} scale={push(2, 4, 1.0, 1.05)} origin="50% 40%" />}
       {/* 4-5s: branch only — crop P2 to exclude the hand (top-right) */}
-      {inRange(4, 5) && <Shot src={P(2)} scale={1.7} origin="42% 68%" />}
+      {inRange(4, 5) && <Shot src={P(2)} scale={1.85} origin="38% 72%" />} {/* run 3: 1.7x/42% 68% left glove fingertip visible at top-right; 1.85x/38% 72% excludes it (hand min x ~73%) */}
       {/* 5-6s: golden stone */}
       {inRange(5, 6) && <Shot src={P(4)} scale={push(5, 6, 1.0, 1.04)} origin="55% 55%" />}
       {/* 6-8s: smiling indoors */}
