@@ -1,0 +1,308 @@
+{
+ "sentences": [
+  {
+   "sentence": 1,
+   "text": "1. \"On August 21, 1986, a lake in Cameroon killed 1,746 people while they slept.\"",
+   "takes": [
+    {
+     "raw_dur": 8.925,
+     "raw_wpm": 114.28571428571426,
+     "f0_range_st": 16.77,
+     "rms_dyn_db": 4.42,
+     "longest_pause_s": 0.53,
+     "liveliness": 19.25
+    },
+    {
+     "raw_dur": 8.925,
+     "raw_wpm": 114.28571428571426,
+     "f0_range_st": 20.02,
+     "rms_dyn_db": 4.34,
+     "longest_pause_s": 0.54,
+     "liveliness": 22.41
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.22,
+   "start_sec": 0.0,
+   "dur_sec": 7.319,
+   "final_wpm": 139,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 2,
+   "text": "2. \"Lake Nyos looked peaceful \u2014 blue water in a volcanic crater.\"",
+   "takes": [
+    {
+     "raw_dur": 4.475,
+     "raw_wpm": 147.4860335195531,
+     "f0_range_st": 13.89,
+     "rms_dyn_db": 4.17,
+     "longest_pause_s": 0.3,
+     "liveliness": 16.62
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.051,
+   "start_sec": 7.519,
+   "dur_sec": 4.266,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 3,
+   "text": "3. \"That night, a rumble like thunder rolled through the valley.\"",
+   "takes": [
+    {
+     "raw_dur": 3.65,
+     "raw_wpm": 180.82191780821918,
+     "f0_range_st": 14.06,
+     "rms_dyn_db": 4.26,
+     "longest_pause_s": 0.17,
+     "liveliness": 17.13
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 0.92,
+   "start_sec": 11.985,
+   "dur_sec": 3.958,
+   "final_wpm": 167,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 4,
+   "text": "4. \"By morning, the valley was silent \u2014 1,746 people dead where they fell, no wounds, no struggle.\"",
+   "takes": [
+    {
+     "raw_dur": 8.175,
+     "raw_wpm": 132.11009174311926,
+     "f0_range_st": 15.73,
+     "rms_dyn_db": 4.34,
+     "longest_pause_s": 0.57,
+     "liveliness": 18.06
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.173,
+   "start_sec": 16.143,
+   "dur_sec": 6.972,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 5,
+   "text": "5. \"Two years earlier, Lake Monoun killed 37 the same way.\"",
+   "takes": [
+    {
+     "raw_dur": 4.575,
+     "raw_wpm": 144.2622950819672,
+     "f0_range_st": 15.75,
+     "rms_dyn_db": 4.4,
+     "longest_pause_s": 0.33,
+     "liveliness": 18.61
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.074,
+   "start_sec": 23.315,
+   "dur_sec": 4.273,
+   "final_wpm": 154,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 6,
+   "text": "6. \"Some blamed a volcano. But no lava came, no ash fell.\"",
+   "takes": [
+    {
+     "raw_dur": 4.375,
+     "raw_wpm": 164.57142857142856,
+     "f0_range_st": 15.96,
+     "rms_dyn_db": 4.45,
+     "longest_pause_s": 0.49,
+     "liveliness": 18.53
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 0.942,
+   "start_sec": 27.787,
+   "dur_sec": 4.636,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 7,
+   "text": "7. \"Scientists tested the lake \u2014 and found the killer at the bottom.\"",
+   "takes": [
+    {
+     "raw_dur": 4.2,
+     "raw_wpm": 171.42857142857142,
+     "f0_range_st": 14.65,
+     "rms_dyn_db": 4.56,
+     "longest_pause_s": 0.47,
+     "liveliness": 17.36
+    },
+    {
+     "raw_dur": 4.2,
+     "raw_wpm": 171.42857142857142,
+     "f0_range_st": 16.44,
+     "rms_dyn_db": 4.62,
+     "longest_pause_s": 0.48,
+     "liveliness": 19.18
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 0.92,
+   "start_sec": 32.623,
+   "dur_sec": 4.552,
+   "final_wpm": 158,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 8,
+   "text": "8. \"For centuries, gas had dissolved in the deep water \u2014 fizz in a sealed bottle.\"",
+   "takes": [
+    {
+     "raw_dur": 5.35,
+     "raw_wpm": 168.22429906542058,
+     "f0_range_st": 14.35,
+     "rms_dyn_db": 4.7,
+     "longest_pause_s": 0.48,
+     "liveliness": 17.15
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 0.921,
+   "start_sec": 37.376,
+   "dur_sec": 5.792,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 9,
+   "text": "9. \"That night, the lake turned over \u2014 100,000 tonnes of gas burst out at once.\"",
+   "takes": [
+    {
+     "raw_dur": 5.875,
+     "raw_wpm": 163.40425531914894,
+     "f0_range_st": 14.92,
+     "rms_dyn_db": 4.57,
+     "longest_pause_s": 0.49,
+     "liveliness": 17.6
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 0.949,
+   "start_sec": 43.368,
+   "dur_sec": 6.184,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 10,
+   "text": "10. \"The cloud slid down the valleys, smothering everything within 25 kilometres.\"",
+   "takes": [
+    {
+     "raw_dur": 5.725,
+     "raw_wpm": 125.764192139738,
+     "f0_range_st": 15.57,
+     "rms_dyn_db": 4.72,
+     "longest_pause_s": 0.38,
+     "liveliness": 18.59
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.22,
+   "start_sec": 49.751,
+   "dur_sec": 4.699,
+   "final_wpm": 153,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 11,
+   "text": "11. \"A limnic eruption \u2014 a lake exploding from the inside.\"",
+   "takes": [
+    {
+     "raw_dur": 4.075,
+     "raw_wpm": 147.23926380368098,
+     "f0_range_st": 17.12,
+     "rms_dyn_db": 4.33,
+     "longest_pause_s": 0.4,
+     "liveliness": 19.79
+    },
+    {
+     "raw_dur": 4.075,
+     "raw_wpm": 147.23926380368098,
+     "f0_range_st": 13.45,
+     "rms_dyn_db": 4.25,
+     "longest_pause_s": 0.39,
+     "liveliness": 16.07
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.053,
+   "start_sec": 54.651,
+   "dur_sec": 3.885,
+   "final_wpm": 154,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 12,
+   "text": "12. \"But what tipped the lake over \u2014 a landslide, a tremor, or nothing at all?\"",
+   "takes": [
+    {
+     "raw_dur": 4.725,
+     "raw_wpm": 190.47619047619048,
+     "f0_range_st": 14.77,
+     "rms_dyn_db": 4.29,
+     "longest_pause_s": 0.43,
+     "liveliness": 17.34
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 0.92,
+   "start_sec": 58.736,
+   "dur_sec": 5.118,
+   "final_wpm": 176,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 13,
+   "text": "13. \"That quiet lake? It wasn't cursed. It was physics. What do you think happened?\"",
+   "takes": [
+    {
+     "raw_dur": 4.7,
+     "raw_wpm": 191.48936170212764,
+     "f0_range_st": 17.74,
+     "rms_dyn_db": 4.8,
+     "longest_pause_s": 0.24,
+     "liveliness": 21.09
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 0.92,
+   "start_sec": 64.054,
+   "dur_sec": 5.097,
+   "final_wpm": 177,
+   "gap_after_sec": 0.2
+  }
+ ],
+ "locked_model": "kokoro:am_adam",
+ "engine": "kokoro",
+ "voice": "kokoro:am_adam",
+ "speed": 0.8,
+ "target_wpm": 155.0,
+ "gap_sec": 0.2,
+ "total_sec": 69.151,
+ "loudnorm_chain_input_i": "-24.97",
+ "loudnorm_final": {
+  "input_i": "-14.14",
+  "input_tp": "-1.49",
+  "input_lra": "1.40",
+  "input_thresh": "-24.45",
+  "output_i": "-13.98",
+  "output_tp": "-1.50",
+  "output_lra": "1.20",
+  "output_thresh": "-24.29",
+  "normalization_type": "dynamic",
+  "target_offset": "-0.02"
+ }
+}
