@@ -1,0 +1,308 @@
+{
+ "sentences": [
+  {
+   "sentence": 1,
+   "text": "On August 22, 1986, this photograph was taken at Lake Nyos, in Cameroon.",
+   "takes": [
+    {
+     "raw_dur": 6.95,
+     "raw_wpm": 120.86330935251799,
+     "f0_range_st": 16.05,
+     "rms_dyn_db": 4.51,
+     "longest_pause_s": 0.49,
+     "liveliness": 18.68
+    },
+    {
+     "raw_dur": 6.95,
+     "raw_wpm": 120.86330935251799,
+     "f0_range_st": 18.48,
+     "rms_dyn_db": 4.45,
+     "longest_pause_s": 0.49,
+     "liveliness": 21.06
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.22,
+   "start_sec": 0.0,
+   "dur_sec": 5.708,
+   "final_wpm": 147,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 2,
+   "text": "The water had turned red. 1,746 people were dead.",
+   "takes": [
+    {
+     "raw_dur": 5.6,
+     "raw_wpm": 107.14285714285715,
+     "f0_range_st": 15.14,
+     "rms_dyn_db": 4.44,
+     "longest_pause_s": 0.61,
+     "liveliness": 17.47
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.22,
+   "start_sec": 5.908,
+   "dur_sec": 4.598,
+   "final_wpm": 130,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 3,
+   "text": "They died in their sleep. No wounds. No struggle.",
+   "takes": [
+    {
+     "raw_dur": 3.5,
+     "raw_wpm": 154.28571428571428,
+     "f0_range_st": 13.45,
+     "rms_dyn_db": 4.44,
+     "longest_pause_s": 0.47,
+     "liveliness": 16.06
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.005,
+   "start_sec": 10.706,
+   "dur_sec": 3.485,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 4,
+   "text": "Twelve hours earlier, the lake looked peaceful.",
+   "takes": [
+    {
+     "raw_dur": 2.825,
+     "raw_wpm": 148.6725663716814,
+     "f0_range_st": 14.94,
+     "rms_dyn_db": 4.34,
+     "longest_pause_s": 0.19,
+     "liveliness": 18.03
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.043,
+   "start_sec": 14.391,
+   "dur_sec": 2.724,
+   "final_wpm": 154,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 5,
+   "text": "Witnesses heard a rumble, like thunder \u2014 then nothing.",
+   "takes": [
+    {
+     "raw_dur": 3.475,
+     "raw_wpm": 138.1294964028777,
+     "f0_range_st": 12.6,
+     "rms_dyn_db": 4.19,
+     "longest_pause_s": 0.2,
+     "liveliness": 15.55
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.122,
+   "start_sec": 17.315,
+   "dur_sec": 3.106,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 6,
+   "text": "Two years before, Lake Monoun killed 37 people the same way.",
+   "takes": [
+    {
+     "raw_dur": 5.1,
+     "raw_wpm": 129.41176470588238,
+     "f0_range_st": 14.95,
+     "rms_dyn_db": 4.27,
+     "longest_pause_s": 0.3,
+     "liveliness": 17.77
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.198,
+   "start_sec": 20.621,
+   "dur_sec": 4.26,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 7,
+   "text": "Scientists tested the water. Only one gas was in it: carbon dioxide.",
+   "takes": [
+    {
+     "raw_dur": 5.525,
+     "raw_wpm": 130.31674208144796,
+     "f0_range_st": 15.32,
+     "rms_dyn_db": 4.52,
+     "longest_pause_s": 0.5,
+     "liveliness": 17.94
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.189,
+   "start_sec": 25.08,
+   "dur_sec": 4.655,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 8,
+   "text": "For centuries, gas had dissolved in the deep water, held down by pressure.",
+   "takes": [
+    {
+     "raw_dur": 5.225,
+     "raw_wpm": 149.2822966507177,
+     "f0_range_st": 14.47,
+     "rms_dyn_db": 4.82,
+     "longest_pause_s": 0.45,
+     "liveliness": 17.42
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.038,
+   "start_sec": 29.935,
+   "dur_sec": 5.049,
+   "final_wpm": 154,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 9,
+   "text": "That night, the lake turned over. The gas burst out \u2014 100,000 tonnes at once.",
+   "takes": [
+    {
+     "raw_dur": 6.125,
+     "raw_wpm": 146.9387755102041,
+     "f0_range_st": 19.58,
+     "rms_dyn_db": 4.49,
+     "longest_pause_s": 0.52,
+     "liveliness": 22.13
+    },
+    {
+     "raw_dur": 6.125,
+     "raw_wpm": 146.9387755102041,
+     "f0_range_st": 14.84,
+     "rms_dyn_db": 4.53,
+     "longest_pause_s": 0.52,
+     "liveliness": 17.42
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.055,
+   "start_sec": 35.184,
+   "dur_sec": 5.821,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 10,
+   "text": "The cloud slid down the valleys. Everything within 25 kilometres stopped breathing.",
+   "takes": [
+    {
+     "raw_dur": 6.1,
+     "raw_wpm": 118.03278688524591,
+     "f0_range_st": 16.73,
+     "rms_dyn_db": 4.44,
+     "longest_pause_s": 0.48,
+     "liveliness": 19.31
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.22,
+   "start_sec": 41.205,
+   "dur_sec": 5.01,
+   "final_wpm": 144,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 11,
+   "text": "A limnic eruption. A lake exploding from the inside.",
+   "takes": [
+    {
+     "raw_dur": 4.125,
+     "raw_wpm": 130.9090909090909,
+     "f0_range_st": 16.4,
+     "rms_dyn_db": 4.39,
+     "longest_pause_s": 0.47,
+     "liveliness": 18.97
+    },
+    {
+     "raw_dur": 4.125,
+     "raw_wpm": 130.9090909090909,
+     "f0_range_st": 16.31,
+     "rms_dyn_db": 4.45,
+     "longest_pause_s": 0.5,
+     "liveliness": 18.87
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 1.184,
+   "start_sec": 46.415,
+   "dur_sec": 3.498,
+   "final_wpm": 154,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 12,
+   "text": "What tipped it over \u2014 a landslide, a tremor, or nothing at all \u2014 is still unknown.",
+   "takes": [
+    {
+     "raw_dur": 5.3,
+     "raw_wpm": 169.81132075471697,
+     "f0_range_st": 15.05,
+     "rms_dyn_db": 4.25,
+     "longest_pause_s": 0.23,
+     "liveliness": 17.98
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 0.92,
+   "start_sec": 50.113,
+   "dur_sec": 5.751,
+   "final_wpm": 156,
+   "gap_after_sec": 0.2
+  },
+  {
+   "sentence": 13,
+   "text": "Known, and unknown \u2014 on one map. What do you think happened?",
+   "takes": [
+    {
+     "raw_dur": 3.95,
+     "raw_wpm": 167.0886075949367,
+     "f0_range_st": 15.94,
+     "rms_dyn_db": 3.93,
+     "longest_pause_s": 0.5,
+     "liveliness": 18.08
+    }
+   ],
+   "chosen_model": "kokoro:am_adam",
+   "atempo": 0.928,
+   "start_sec": 56.064,
+   "dur_sec": 4.247,
+   "final_wpm": 155,
+   "gap_after_sec": 0.2
+  }
+ ],
+ "locked_model": "kokoro:am_adam",
+ "engine": "kokoro",
+ "voice": "kokoro:am_adam",
+ "speed": 0.8,
+ "target_wpm": 155.0,
+ "gap_sec": 0.2,
+ "total_sec": 60.311,
+ "loudnorm_chain_input_i": "-24.92",
+ "loudnorm_final": {
+  "input_i": "-14.11",
+  "input_tp": "-1.49",
+  "input_lra": "1.50",
+  "input_thresh": "-24.44",
+  "output_i": "-13.99",
+  "output_tp": "-1.50",
+  "output_lra": "1.30",
+  "output_thresh": "-24.30",
+  "normalization_type": "dynamic",
+  "target_offset": "-0.01"
+ }
+}

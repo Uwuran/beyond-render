@@ -1,0 +1,1800 @@
+{
+ "totalSec": 60.311,
+ "transcript": "On August 22, 1986, this photograph was taken at Lake Nyos, in Cameroon. The water had turned red. 1,746 people were dead. They died in their sleep. No wounds. No struggle. Twelve hours earlier, the lake looked peaceful. Witnesses heard a rumble, like thunder then nothing. Two years before, Lake Monoun killed 37 people the same way. Scientists tested the water. Only one gas was in it: carbon dioxide. For centuries, gas had dissolved in the deep water, held down by pressure. That night, the lake turned over. The gas burst out 100,000 tonnes at once. The cloud slid down the valleys. Everything within 25 kilometres stopped breathing. A limnic eruption. A lake exploding from the inside. What tipped it over a landslide, a tremor, or nothing at all is still unknown. Known, and unknown on one map. What do you think happened?",
+ "words": [
+  {
+   "word": "On",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "word": "August",
+   "start": 0.12,
+   "end": 0.32
+  },
+  {
+   "word": "22,",
+   "start": 0.32,
+   "end": 0.88
+  },
+  {
+   "word": "1986,",
+   "start": 1.12,
+   "end": 1.92
+  },
+  {
+   "word": "this",
+   "start": 2.54,
+   "end": 2.72
+  },
+  {
+   "word": "photograph",
+   "start": 2.72,
+   "end": 3.06
+  },
+  {
+   "word": "was",
+   "start": 3.06,
+   "end": 3.42
+  },
+  {
+   "word": "taken",
+   "start": 3.42,
+   "end": 3.64
+  },
+  {
+   "word": "at",
+   "start": 3.64,
+   "end": 3.86
+  },
+  {
+   "word": "Lake",
+   "start": 3.86,
+   "end": 4.06
+  },
+  {
+   "word": "Nyos,",
+   "start": 4.06,
+   "end": 4.5
+  },
+  {
+   "word": "in",
+   "start": 4.5,
+   "end": 4.86
+  },
+  {
+   "word": "Cameroon.",
+   "start": 4.86,
+   "end": 5.54
+  },
+  {
+   "word": "The",
+   "start": 5.88,
+   "end": 5.98
+  },
+  {
+   "word": "water",
+   "start": 5.98,
+   "end": 6.3
+  },
+  {
+   "word": "had",
+   "start": 6.3,
+   "end": 6.48
+  },
+  {
+   "word": "turned",
+   "start": 6.48,
+   "end": 6.74
+  },
+  {
+   "word": "red.",
+   "start": 6.74,
+   "end": 7.12
+  },
+  {
+   "word": "1,746",
+   "start": 7.64,
+   "end": 9.06
+  },
+  {
+   "word": "people",
+   "start": 9.06,
+   "end": 9.76
+  },
+  {
+   "word": "were",
+   "start": 9.76,
+   "end": 9.96
+  },
+  {
+   "word": "dead.",
+   "start": 9.96,
+   "end": 10.22
+  },
+  {
+   "word": "They",
+   "start": 10.7,
+   "end": 10.84
+  },
+  {
+   "word": "died",
+   "start": 10.84,
+   "end": 11.16
+  },
+  {
+   "word": "in",
+   "start": 11.16,
+   "end": 11.32
+  },
+  {
+   "word": "their",
+   "start": 11.32,
+   "end": 11.44
+  },
+  {
+   "word": "sleep.",
+   "start": 11.44,
+   "end": 11.8
+  },
+  {
+   "word": "No",
+   "start": 12.3,
+   "end": 12.54
+  },
+  {
+   "word": "wounds.",
+   "start": 12.54,
+   "end": 12.98
+  },
+  {
+   "word": "No",
+   "start": 13.2,
+   "end": 13.34
+  },
+  {
+   "word": "struggle.",
+   "start": 13.34,
+   "end": 13.78
+  },
+  {
+   "word": "Twelve",
+   "start": 14.4,
+   "end": 14.6
+  },
+  {
+   "word": "hours",
+   "start": 14.6,
+   "end": 14.98
+  },
+  {
+   "word": "earlier,",
+   "start": 14.98,
+   "end": 15.5
+  },
+  {
+   "word": "the",
+   "start": 15.5,
+   "end": 15.74
+  },
+  {
+   "word": "lake",
+   "start": 15.74,
+   "end": 15.96
+  },
+  {
+   "word": "looked",
+   "start": 15.96,
+   "end": 16.22
+  },
+  {
+   "word": "peaceful.",
+   "start": 16.22,
+   "end": 16.68
+  },
+  {
+   "word": "Witnesses",
+   "start": 17.32,
+   "end": 17.76
+  },
+  {
+   "word": "heard",
+   "start": 17.76,
+   "end": 18.0
+  },
+  {
+   "word": "a",
+   "start": 18.0,
+   "end": 18.14
+  },
+  {
+   "word": "rumble,",
+   "start": 18.14,
+   "end": 18.5
+  },
+  {
+   "word": "like",
+   "start": 18.5,
+   "end": 18.84
+  },
+  {
+   "word": "thunder",
+   "start": 18.84,
+   "end": 19.28
+  },
+  {
+   "word": "then",
+   "start": 19.6,
+   "end": 19.68
+  },
+  {
+   "word": "nothing.",
+   "start": 19.68,
+   "end": 20.06
+  },
+  {
+   "word": "Two",
+   "start": 20.58,
+   "end": 20.76
+  },
+  {
+   "word": "years",
+   "start": 20.76,
+   "end": 20.94
+  },
+  {
+   "word": "before,",
+   "start": 20.94,
+   "end": 21.4
+  },
+  {
+   "word": "Lake",
+   "start": 21.78,
+   "end": 21.92
+  },
+  {
+   "word": "Monoun",
+   "start": 21.92,
+   "end": 22.37
+  },
+  {
+   "word": "killed",
+   "start": 22.37,
+   "end": 22.82
+  },
+  {
+   "word": "37",
+   "start": 22.82,
+   "end": 23.34
+  },
+  {
+   "word": "people",
+   "start": 23.34,
+   "end": 23.86
+  },
+  {
+   "word": "the",
+   "start": 23.86,
+   "end": 24.06
+  },
+  {
+   "word": "same",
+   "start": 24.06,
+   "end": 24.32
+  },
+  {
+   "word": "way.",
+   "start": 24.32,
+   "end": 24.62
+  },
+  {
+   "word": "Scientists",
+   "start": 25.16,
+   "end": 25.46
+  },
+  {
+   "word": "tested",
+   "start": 25.46,
+   "end": 25.98
+  },
+  {
+   "word": "the",
+   "start": 25.98,
+   "end": 26.14
+  },
+  {
+   "word": "water.",
+   "start": 26.14,
+   "end": 26.42
+  },
+  {
+   "word": "Only",
+   "start": 26.42,
+   "end": 27.08
+  },
+  {
+   "word": "one",
+   "start": 27.08,
+   "end": 27.36
+  },
+  {
+   "word": "gas",
+   "start": 27.36,
+   "end": 27.6
+  },
+  {
+   "word": "was",
+   "start": 27.6,
+   "end": 27.92
+  },
+  {
+   "word": "in",
+   "start": 27.92,
+   "end": 28.1
+  },
+  {
+   "word": "it:",
+   "start": 28.1,
+   "end": 28.22
+  },
+  {
+   "word": "carbon",
+   "start": 28.42,
+   "end": 28.68
+  },
+  {
+   "word": "dioxide.",
+   "start": 28.68,
+   "end": 29.2
+  },
+  {
+   "word": "For",
+   "start": 29.94,
+   "end": 30.04
+  },
+  {
+   "word": "centuries,",
+   "start": 30.04,
+   "end": 30.54
+  },
+  {
+   "word": "gas",
+   "start": 31.0,
+   "end": 31.16
+  },
+  {
+   "word": "had",
+   "start": 31.16,
+   "end": 31.44
+  },
+  {
+   "word": "dissolved",
+   "start": 31.44,
+   "end": 31.8
+  },
+  {
+   "word": "in",
+   "start": 31.8,
+   "end": 32.14
+  },
+  {
+   "word": "the",
+   "start": 32.14,
+   "end": 32.26
+  },
+  {
+   "word": "deep",
+   "start": 32.26,
+   "end": 32.48
+  },
+  {
+   "word": "water,",
+   "start": 32.48,
+   "end": 32.94
+  },
+  {
+   "word": "held",
+   "start": 33.42,
+   "end": 33.6
+  },
+  {
+   "word": "down",
+   "start": 33.6,
+   "end": 33.92
+  },
+  {
+   "word": "by",
+   "start": 33.92,
+   "end": 34.16
+  },
+  {
+   "word": "pressure.",
+   "start": 34.16,
+   "end": 34.62
+  },
+  {
+   "word": "That",
+   "start": 35.18,
+   "end": 35.34
+  },
+  {
+   "word": "night,",
+   "start": 35.34,
+   "end": 35.52
+  },
+  {
+   "word": "the",
+   "start": 35.52,
+   "end": 35.74
+  },
+  {
+   "word": "lake",
+   "start": 35.74,
+   "end": 35.96
+  },
+  {
+   "word": "turned",
+   "start": 35.96,
+   "end": 36.26
+  },
+  {
+   "word": "over.",
+   "start": 36.26,
+   "end": 36.78
+  },
+  {
+   "word": "The",
+   "start": 37.26,
+   "end": 37.38
+  },
+  {
+   "word": "gas",
+   "start": 37.38,
+   "end": 37.66
+  },
+  {
+   "word": "burst",
+   "start": 37.66,
+   "end": 38.08
+  },
+  {
+   "word": "out",
+   "start": 38.08,
+   "end": 38.44
+  },
+  {
+   "word": "100,000",
+   "start": 38.44,
+   "end": 39.24
+  },
+  {
+   "word": "tonnes",
+   "start": 39.24,
+   "end": 40.04
+  },
+  {
+   "word": "at",
+   "start": 40.04,
+   "end": 40.24
+  },
+  {
+   "word": "once.",
+   "start": 40.24,
+   "end": 40.52
+  },
+  {
+   "word": "The",
+   "start": 41.14,
+   "end": 41.28
+  },
+  {
+   "word": "cloud",
+   "start": 41.28,
+   "end": 41.62
+  },
+  {
+   "word": "slid",
+   "start": 41.62,
+   "end": 41.98
+  },
+  {
+   "word": "down",
+   "start": 41.98,
+   "end": 42.22
+  },
+  {
+   "word": "the",
+   "start": 42.22,
+   "end": 42.4
+  },
+  {
+   "word": "valleys.",
+   "start": 42.4,
+   "end": 42.7
+  },
+  {
+   "word": "Everything",
+   "start": 43.24,
+   "end": 43.66
+  },
+  {
+   "word": "within",
+   "start": 43.66,
+   "end": 43.88
+  },
+  {
+   "word": "25",
+   "start": 43.88,
+   "end": 44.52
+  },
+  {
+   "word": "kilometres",
+   "start": 44.52,
+   "end": 45.14
+  },
+  {
+   "word": "stopped",
+   "start": 45.14,
+   "end": 45.54
+  },
+  {
+   "word": "breathing.",
+   "start": 45.54,
+   "end": 45.9
+  },
+  {
+   "word": "A",
+   "start": 46.42,
+   "end": 46.6
+  },
+  {
+   "word": "limnic",
+   "start": 46.6,
+   "end": 46.78
+  },
+  {
+   "word": "eruption.",
+   "start": 46.78,
+   "end": 47.22
+  },
+  {
+   "word": "A",
+   "start": 47.74,
+   "end": 47.84
+  },
+  {
+   "word": "lake",
+   "start": 47.84,
+   "end": 48.04
+  },
+  {
+   "word": "exploding",
+   "start": 48.04,
+   "end": 48.68
+  },
+  {
+   "word": "from",
+   "start": 48.68,
+   "end": 48.92
+  },
+  {
+   "word": "the",
+   "start": 48.92,
+   "end": 49.08
+  },
+  {
+   "word": "inside.",
+   "start": 49.08,
+   "end": 49.54
+  },
+  {
+   "word": "What",
+   "start": 50.1,
+   "end": 50.24
+  },
+  {
+   "word": "tipped",
+   "start": 50.24,
+   "end": 50.54
+  },
+  {
+   "word": "it",
+   "start": 50.54,
+   "end": 50.68
+  },
+  {
+   "word": "over",
+   "start": 50.68,
+   "end": 50.96
+  },
+  {
+   "word": "a",
+   "start": 51.3,
+   "end": 51.38
+  },
+  {
+   "word": "landslide,",
+   "start": 51.38,
+   "end": 52.08
+  },
+  {
+   "word": "a",
+   "start": 52.26,
+   "end": 52.38
+  },
+  {
+   "word": "tremor,",
+   "start": 52.38,
+   "end": 52.84
+  },
+  {
+   "word": "or",
+   "start": 53.04,
+   "end": 53.18
+  },
+  {
+   "word": "nothing",
+   "start": 53.18,
+   "end": 53.54
+  },
+  {
+   "word": "at",
+   "start": 53.54,
+   "end": 53.8
+  },
+  {
+   "word": "all",
+   "start": 53.8,
+   "end": 54.1
+  },
+  {
+   "word": "is",
+   "start": 54.38,
+   "end": 54.48
+  },
+  {
+   "word": "still",
+   "start": 54.48,
+   "end": 54.82
+  },
+  {
+   "word": "unknown.",
+   "start": 54.82,
+   "end": 55.28
+  },
+  {
+   "word": "Known,",
+   "start": 55.28,
+   "end": 56.44
+  },
+  {
+   "word": "and",
+   "start": 56.44,
+   "end": 56.66
+  },
+  {
+   "word": "unknown",
+   "start": 56.66,
+   "end": 57.2
+  },
+  {
+   "word": "on",
+   "start": 57.2,
+   "end": 57.64
+  },
+  {
+   "word": "one",
+   "start": 57.64,
+   "end": 57.9
+  },
+  {
+   "word": "map.",
+   "start": 57.9,
+   "end": 58.28
+  },
+  {
+   "word": "What",
+   "start": 58.7,
+   "end": 58.92
+  },
+  {
+   "word": "do",
+   "start": 58.92,
+   "end": 59.08
+  },
+  {
+   "word": "you",
+   "start": 59.08,
+   "end": 59.16
+  },
+  {
+   "word": "think",
+   "start": 59.16,
+   "end": 59.34
+  },
+  {
+   "word": "happened?",
+   "start": 59.34,
+   "end": 59.86
+  }
+ ],
+ "alignedWords": [
+  {
+   "word": "On",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "word": "August",
+   "start": 0.12,
+   "end": 0.32
+  },
+  {
+   "word": "22,",
+   "start": 0.32,
+   "end": 0.88
+  },
+  {
+   "word": "1986,",
+   "start": 1.12,
+   "end": 1.92
+  },
+  {
+   "word": "this",
+   "start": 2.54,
+   "end": 2.72
+  },
+  {
+   "word": "photograph",
+   "start": 2.72,
+   "end": 3.06
+  },
+  {
+   "word": "was",
+   "start": 3.06,
+   "end": 3.42
+  },
+  {
+   "word": "taken",
+   "start": 3.42,
+   "end": 3.64
+  },
+  {
+   "word": "at",
+   "start": 3.64,
+   "end": 3.86
+  },
+  {
+   "word": "Lake",
+   "start": 3.86,
+   "end": 4.06
+  },
+  {
+   "word": "Nyos,",
+   "start": 4.06,
+   "end": 4.5
+  },
+  {
+   "word": "in",
+   "start": 4.5,
+   "end": 4.86
+  },
+  {
+   "word": "Cameroon.",
+   "start": 4.86,
+   "end": 5.54
+  },
+  {
+   "word": "The",
+   "start": 5.88,
+   "end": 5.98
+  },
+  {
+   "word": "water",
+   "start": 5.98,
+   "end": 6.3
+  },
+  {
+   "word": "had",
+   "start": 6.3,
+   "end": 6.48
+  },
+  {
+   "word": "turned",
+   "start": 6.48,
+   "end": 6.74
+  },
+  {
+   "word": "red.",
+   "start": 6.74,
+   "end": 7.12
+  },
+  {
+   "word": "1,746",
+   "start": 7.64,
+   "end": 9.06
+  },
+  {
+   "word": "people",
+   "start": 9.06,
+   "end": 9.76
+  },
+  {
+   "word": "were",
+   "start": 9.76,
+   "end": 9.96
+  },
+  {
+   "word": "dead.",
+   "start": 9.96,
+   "end": 10.22
+  },
+  {
+   "word": "They",
+   "start": 10.7,
+   "end": 10.84
+  },
+  {
+   "word": "died",
+   "start": 10.84,
+   "end": 11.16
+  },
+  {
+   "word": "in",
+   "start": 11.16,
+   "end": 11.32
+  },
+  {
+   "word": "their",
+   "start": 11.32,
+   "end": 11.44
+  },
+  {
+   "word": "sleep.",
+   "start": 11.44,
+   "end": 11.8
+  },
+  {
+   "word": "No",
+   "start": 12.3,
+   "end": 12.54
+  },
+  {
+   "word": "wounds.",
+   "start": 12.54,
+   "end": 12.98
+  },
+  {
+   "word": "No",
+   "start": 13.2,
+   "end": 13.34
+  },
+  {
+   "word": "struggle.",
+   "start": 13.34,
+   "end": 13.78
+  },
+  {
+   "word": "Twelve",
+   "start": 14.4,
+   "end": 14.6
+  },
+  {
+   "word": "hours",
+   "start": 14.6,
+   "end": 14.98
+  },
+  {
+   "word": "earlier,",
+   "start": 14.98,
+   "end": 15.5
+  },
+  {
+   "word": "the",
+   "start": 15.5,
+   "end": 15.74
+  },
+  {
+   "word": "lake",
+   "start": 15.74,
+   "end": 15.96
+  },
+  {
+   "word": "looked",
+   "start": 15.96,
+   "end": 16.22
+  },
+  {
+   "word": "peaceful.",
+   "start": 16.22,
+   "end": 16.68
+  },
+  {
+   "word": "Witnesses",
+   "start": 17.32,
+   "end": 17.76
+  },
+  {
+   "word": "heard",
+   "start": 17.76,
+   "end": 18.0
+  },
+  {
+   "word": "a",
+   "start": 18.0,
+   "end": 18.14
+  },
+  {
+   "word": "rumble,",
+   "start": 18.14,
+   "end": 18.5
+  },
+  {
+   "word": "like",
+   "start": 18.5,
+   "end": 18.84
+  },
+  {
+   "word": "thunder",
+   "start": 18.84,
+   "end": 19.28
+  },
+  {
+   "word": "then",
+   "start": 19.6,
+   "end": 19.68
+  },
+  {
+   "word": "nothing.",
+   "start": 19.68,
+   "end": 20.06
+  },
+  {
+   "word": "Two",
+   "start": 20.58,
+   "end": 20.76
+  },
+  {
+   "word": "years",
+   "start": 20.76,
+   "end": 20.94
+  },
+  {
+   "word": "before,",
+   "start": 20.94,
+   "end": 21.4
+  },
+  {
+   "word": "Lake",
+   "start": 21.78,
+   "end": 21.92
+  },
+  {
+   "word": "Monoun",
+   "start": 21.92,
+   "end": 22.37
+  },
+  {
+   "word": "killed",
+   "start": 22.37,
+   "end": 22.82
+  },
+  {
+   "word": "37",
+   "start": 22.82,
+   "end": 23.34
+  },
+  {
+   "word": "people",
+   "start": 23.34,
+   "end": 23.86
+  },
+  {
+   "word": "the",
+   "start": 23.86,
+   "end": 24.06
+  },
+  {
+   "word": "same",
+   "start": 24.06,
+   "end": 24.32
+  },
+  {
+   "word": "way.",
+   "start": 24.32,
+   "end": 24.62
+  },
+  {
+   "word": "Scientists",
+   "start": 25.16,
+   "end": 25.46
+  },
+  {
+   "word": "tested",
+   "start": 25.46,
+   "end": 25.98
+  },
+  {
+   "word": "the",
+   "start": 25.98,
+   "end": 26.14
+  },
+  {
+   "word": "water.",
+   "start": 26.14,
+   "end": 26.42
+  },
+  {
+   "word": "Only",
+   "start": 26.42,
+   "end": 27.08
+  },
+  {
+   "word": "one",
+   "start": 27.08,
+   "end": 27.36
+  },
+  {
+   "word": "gas",
+   "start": 27.36,
+   "end": 27.6
+  },
+  {
+   "word": "was",
+   "start": 27.6,
+   "end": 27.92
+  },
+  {
+   "word": "in",
+   "start": 27.92,
+   "end": 28.1
+  },
+  {
+   "word": "it:",
+   "start": 28.1,
+   "end": 28.22
+  },
+  {
+   "word": "carbon",
+   "start": 28.42,
+   "end": 28.68
+  },
+  {
+   "word": "dioxide.",
+   "start": 28.68,
+   "end": 29.2
+  },
+  {
+   "word": "For",
+   "start": 29.94,
+   "end": 30.04
+  },
+  {
+   "word": "centuries,",
+   "start": 30.04,
+   "end": 30.54
+  },
+  {
+   "word": "gas",
+   "start": 31.0,
+   "end": 31.16
+  },
+  {
+   "word": "had",
+   "start": 31.16,
+   "end": 31.44
+  },
+  {
+   "word": "dissolved",
+   "start": 31.44,
+   "end": 31.8
+  },
+  {
+   "word": "in",
+   "start": 31.8,
+   "end": 32.14
+  },
+  {
+   "word": "the",
+   "start": 32.14,
+   "end": 32.26
+  },
+  {
+   "word": "deep",
+   "start": 32.26,
+   "end": 32.48
+  },
+  {
+   "word": "water,",
+   "start": 32.48,
+   "end": 32.94
+  },
+  {
+   "word": "held",
+   "start": 33.42,
+   "end": 33.6
+  },
+  {
+   "word": "down",
+   "start": 33.6,
+   "end": 33.92
+  },
+  {
+   "word": "by",
+   "start": 33.92,
+   "end": 34.16
+  },
+  {
+   "word": "pressure.",
+   "start": 34.16,
+   "end": 34.62
+  },
+  {
+   "word": "That",
+   "start": 35.18,
+   "end": 35.34
+  },
+  {
+   "word": "night,",
+   "start": 35.34,
+   "end": 35.52
+  },
+  {
+   "word": "the",
+   "start": 35.52,
+   "end": 35.74
+  },
+  {
+   "word": "lake",
+   "start": 35.74,
+   "end": 35.96
+  },
+  {
+   "word": "turned",
+   "start": 35.96,
+   "end": 36.26
+  },
+  {
+   "word": "over.",
+   "start": 36.26,
+   "end": 36.78
+  },
+  {
+   "word": "The",
+   "start": 37.26,
+   "end": 37.38
+  },
+  {
+   "word": "gas",
+   "start": 37.38,
+   "end": 37.66
+  },
+  {
+   "word": "burst",
+   "start": 37.66,
+   "end": 38.08
+  },
+  {
+   "word": "out",
+   "start": 38.08,
+   "end": 38.44
+  },
+  {
+   "word": "100,000",
+   "start": 38.44,
+   "end": 39.24
+  },
+  {
+   "word": "tonnes",
+   "start": 39.24,
+   "end": 40.04
+  },
+  {
+   "word": "at",
+   "start": 40.04,
+   "end": 40.24
+  },
+  {
+   "word": "once.",
+   "start": 40.24,
+   "end": 40.52
+  },
+  {
+   "word": "The",
+   "start": 41.14,
+   "end": 41.28
+  },
+  {
+   "word": "cloud",
+   "start": 41.28,
+   "end": 41.62
+  },
+  {
+   "word": "slid",
+   "start": 41.62,
+   "end": 41.98
+  },
+  {
+   "word": "down",
+   "start": 41.98,
+   "end": 42.22
+  },
+  {
+   "word": "the",
+   "start": 42.22,
+   "end": 42.4
+  },
+  {
+   "word": "valleys.",
+   "start": 42.4,
+   "end": 42.7
+  },
+  {
+   "word": "Everything",
+   "start": 43.24,
+   "end": 43.66
+  },
+  {
+   "word": "within",
+   "start": 43.66,
+   "end": 43.88
+  },
+  {
+   "word": "25",
+   "start": 43.88,
+   "end": 44.52
+  },
+  {
+   "word": "kilometres",
+   "start": 44.52,
+   "end": 45.14
+  },
+  {
+   "word": "stopped",
+   "start": 45.14,
+   "end": 45.54
+  },
+  {
+   "word": "breathing.",
+   "start": 45.54,
+   "end": 45.9
+  },
+  {
+   "word": "A",
+   "start": 46.42,
+   "end": 46.6
+  },
+  {
+   "word": "limnic",
+   "start": 46.6,
+   "end": 46.78
+  },
+  {
+   "word": "eruption.",
+   "start": 46.78,
+   "end": 47.22
+  },
+  {
+   "word": "A",
+   "start": 47.74,
+   "end": 47.84
+  },
+  {
+   "word": "lake",
+   "start": 47.84,
+   "end": 48.04
+  },
+  {
+   "word": "exploding",
+   "start": 48.04,
+   "end": 48.68
+  },
+  {
+   "word": "from",
+   "start": 48.68,
+   "end": 48.92
+  },
+  {
+   "word": "the",
+   "start": 48.92,
+   "end": 49.08
+  },
+  {
+   "word": "inside.",
+   "start": 49.08,
+   "end": 49.54
+  },
+  {
+   "word": "What",
+   "start": 50.1,
+   "end": 50.24
+  },
+  {
+   "word": "tipped",
+   "start": 50.24,
+   "end": 50.54
+  },
+  {
+   "word": "it",
+   "start": 50.54,
+   "end": 50.68
+  },
+  {
+   "word": "over",
+   "start": 50.68,
+   "end": 50.96
+  },
+  {
+   "word": "a",
+   "start": 51.3,
+   "end": 51.38
+  },
+  {
+   "word": "landslide,",
+   "start": 51.38,
+   "end": 52.08
+  },
+  {
+   "word": "a",
+   "start": 52.26,
+   "end": 52.38
+  },
+  {
+   "word": "tremor,",
+   "start": 52.38,
+   "end": 52.84
+  },
+  {
+   "word": "or",
+   "start": 53.04,
+   "end": 53.18
+  },
+  {
+   "word": "nothing",
+   "start": 53.18,
+   "end": 53.54
+  },
+  {
+   "word": "at",
+   "start": 53.54,
+   "end": 53.8
+  },
+  {
+   "word": "all",
+   "start": 53.8,
+   "end": 54.1
+  },
+  {
+   "word": "is",
+   "start": 54.38,
+   "end": 54.48
+  },
+  {
+   "word": "still",
+   "start": 54.48,
+   "end": 54.82
+  },
+  {
+   "word": "unknown.",
+   "start": 54.82,
+   "end": 55.28
+  },
+  {
+   "word": "Known,",
+   "start": 55.28,
+   "end": 56.44
+  },
+  {
+   "word": "and",
+   "start": 56.44,
+   "end": 56.66
+  },
+  {
+   "word": "unknown",
+   "start": 56.66,
+   "end": 57.2
+  },
+  {
+   "word": "on",
+   "start": 57.2,
+   "end": 57.64
+  },
+  {
+   "word": "one",
+   "start": 57.64,
+   "end": 57.9
+  },
+  {
+   "word": "map.",
+   "start": 57.9,
+   "end": 58.28
+  },
+  {
+   "word": "What",
+   "start": 58.7,
+   "end": 58.92
+  },
+  {
+   "word": "do",
+   "start": 58.92,
+   "end": 59.08
+  },
+  {
+   "word": "you",
+   "start": 59.08,
+   "end": 59.16
+  },
+  {
+   "word": "think",
+   "start": 59.16,
+   "end": 59.34
+  },
+  {
+   "word": "happened?",
+   "start": 59.34,
+   "end": 59.86
+  }
+ ],
+ "chunks": [
+  {
+   "text": "On August 22,",
+   "sentence": 1,
+   "startMs": 0,
+   "endMs": 880
+  },
+  {
+   "text": "1986, this photograph",
+   "sentence": 1,
+   "startMs": 1120,
+   "endMs": 3060
+  },
+  {
+   "text": "was taken at",
+   "sentence": 1,
+   "startMs": 3060,
+   "endMs": 3860
+  },
+  {
+   "text": "Lake Nyos,",
+   "sentence": 1,
+   "startMs": 3860,
+   "endMs": 4500
+  },
+  {
+   "text": "in Cameroon.",
+   "sentence": 1,
+   "startMs": 4500,
+   "endMs": 5540
+  },
+  {
+   "text": "The water had",
+   "sentence": 2,
+   "startMs": 5880,
+   "endMs": 6480
+  },
+  {
+   "text": "turned red.",
+   "sentence": 2,
+   "startMs": 6480,
+   "endMs": 7120
+  },
+  {
+   "text": "1,746 people were dead.",
+   "sentence": 2,
+   "startMs": 7640,
+   "endMs": 10220
+  },
+  {
+   "text": "They died",
+   "sentence": 3,
+   "startMs": 10700,
+   "endMs": 11160
+  },
+  {
+   "text": "in their sleep.",
+   "sentence": 3,
+   "startMs": 11160,
+   "endMs": 11800
+  },
+  {
+   "text": "No wounds.",
+   "sentence": 3,
+   "startMs": 12300,
+   "endMs": 12980
+  },
+  {
+   "text": "No struggle.",
+   "sentence": 3,
+   "startMs": 13200,
+   "endMs": 13780
+  },
+  {
+   "text": "Twelve hours earlier,",
+   "sentence": 4,
+   "startMs": 14400,
+   "endMs": 15500
+  },
+  {
+   "text": "the lake looked peaceful.",
+   "sentence": 4,
+   "startMs": 15500,
+   "endMs": 16680
+  },
+  {
+   "text": "Witnesses heard",
+   "sentence": 5,
+   "startMs": 17320,
+   "endMs": 18000
+  },
+  {
+   "text": "a rumble, like thunder",
+   "sentence": 5,
+   "startMs": 18000,
+   "endMs": 19280
+  },
+  {
+   "text": "then nothing.",
+   "sentence": 5,
+   "startMs": 19600,
+   "endMs": 20060
+  },
+  {
+   "text": "Two years before,",
+   "sentence": 6,
+   "startMs": 20580,
+   "endMs": 21400
+  },
+  {
+   "text": "Lake Monoun killed",
+   "sentence": 6,
+   "startMs": 21780,
+   "endMs": 22820
+  },
+  {
+   "text": "37 people",
+   "sentence": 6,
+   "startMs": 22820,
+   "endMs": 23860
+  },
+  {
+   "text": "the same way.",
+   "sentence": 6,
+   "startMs": 23860,
+   "endMs": 24620
+  },
+  {
+   "text": "Scientists tested",
+   "sentence": 7,
+   "startMs": 25160,
+   "endMs": 25980
+  },
+  {
+   "text": "the water. Only one",
+   "sentence": 7,
+   "startMs": 25980,
+   "endMs": 27360
+  },
+  {
+   "text": "gas was",
+   "sentence": 7,
+   "startMs": 27360,
+   "endMs": 27920
+  },
+  {
+   "text": "in it: carbon dioxide.",
+   "sentence": 7,
+   "startMs": 27920,
+   "endMs": 29200
+  },
+  {
+   "text": "For centuries,",
+   "sentence": 8,
+   "startMs": 29940,
+   "endMs": 30540
+  },
+  {
+   "text": "gas had dissolved",
+   "sentence": 8,
+   "startMs": 31000,
+   "endMs": 31800
+  },
+  {
+   "text": "in the deep",
+   "sentence": 8,
+   "startMs": 31800,
+   "endMs": 32480
+  },
+  {
+   "text": "water, held down",
+   "sentence": 8,
+   "startMs": 32480,
+   "endMs": 33920
+  },
+  {
+   "text": "by pressure.",
+   "sentence": 8,
+   "startMs": 33920,
+   "endMs": 34620
+  },
+  {
+   "text": "That night,",
+   "sentence": 9,
+   "startMs": 35180,
+   "endMs": 35520
+  },
+  {
+   "text": "the lake turned",
+   "sentence": 9,
+   "startMs": 35520,
+   "endMs": 36260
+  },
+  {
+   "text": "over. The gas",
+   "sentence": 9,
+   "startMs": 36260,
+   "endMs": 37660
+  },
+  {
+   "text": "burst out 100,000",
+   "sentence": 9,
+   "startMs": 37660,
+   "endMs": 39240
+  },
+  {
+   "text": "tonnes at once.",
+   "sentence": 9,
+   "startMs": 39240,
+   "endMs": 40520
+  },
+  {
+   "text": "The cloud slid",
+   "sentence": 10,
+   "startMs": 41140,
+   "endMs": 41980
+  },
+  {
+   "text": "down the valleys.",
+   "sentence": 10,
+   "startMs": 41980,
+   "endMs": 42700
+  },
+  {
+   "text": "Everything within 25",
+   "sentence": 10,
+   "startMs": 43240,
+   "endMs": 44520
+  },
+  {
+   "text": "kilometres stopped breathing.",
+   "sentence": 10,
+   "startMs": 44520,
+   "endMs": 45900
+  },
+  {
+   "text": "A limnic eruption.",
+   "sentence": 11,
+   "startMs": 46420,
+   "endMs": 47220
+  },
+  {
+   "text": "A lake exploding",
+   "sentence": 11,
+   "startMs": 47740,
+   "endMs": 48680
+  },
+  {
+   "text": "from the inside.",
+   "sentence": 11,
+   "startMs": 48680,
+   "endMs": 49540
+  },
+  {
+   "text": "What tipped",
+   "sentence": 12,
+   "startMs": 50100,
+   "endMs": 50540
+  },
+  {
+   "text": "it over a landslide,",
+   "sentence": 12,
+   "startMs": 50540,
+   "endMs": 52080
+  },
+  {
+   "text": "a tremor,",
+   "sentence": 12,
+   "startMs": 52260,
+   "endMs": 52840
+  },
+  {
+   "text": "or nothing at",
+   "sentence": 12,
+   "startMs": 53040,
+   "endMs": 53800
+  },
+  {
+   "text": "all is still unknown.",
+   "sentence": 12,
+   "startMs": 53800,
+   "endMs": 55280
+  },
+  {
+   "text": "Known, and unknown",
+   "sentence": 13,
+   "startMs": 55280,
+   "endMs": 57200
+  },
+  {
+   "text": "on one map.",
+   "sentence": 13,
+   "startMs": 57200,
+   "endMs": 58280
+  },
+  {
+   "text": "What do you",
+   "sentence": 13,
+   "startMs": 58700,
+   "endMs": 59160
+  },
+  {
+   "text": "think happened?",
+   "sentence": 13,
+   "startMs": 59160,
+   "endMs": 59860
+  }
+ ],
+ "sentenceBounds": [
+  [
+   0.0,
+   5.54
+  ],
+  [
+   5.88,
+   10.22
+  ],
+  [
+   10.7,
+   13.78
+  ],
+  [
+   14.4,
+   16.68
+  ],
+  [
+   17.32,
+   20.06
+  ],
+  [
+   20.58,
+   24.62
+  ],
+  [
+   25.16,
+   29.2
+  ],
+  [
+   29.94,
+   34.62
+  ],
+  [
+   35.18,
+   40.52
+  ],
+  [
+   41.14,
+   45.9
+  ],
+  [
+   46.42,
+   49.54
+  ],
+  [
+   50.1,
+   55.28
+  ],
+  [
+   55.28,
+   59.86
+  ]
+ ]
+}

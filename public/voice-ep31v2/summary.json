@@ -1,0 +1,29 @@
+{
+ "voice": "kokoro:am_adam",
+ "speed": 0.8,
+ "target_wpm": 155.0,
+ "sentences": 13,
+ "spoken_words": 146,
+ "total_sec": 60.311,
+ "total_wall_sec": 188.8,
+ "model_load_wall_sec": 0.1,
+ "synth_wall_sec": 157.7,
+ "loudnorm_final": {
+  "input_i": "-14.11",
+  "input_tp": "-1.49",
+  "input_lra": "1.50",
+  "input_thresh": "-24.44",
+  "output_i": "-13.99",
+  "output_tp": "-1.50",
+  "output_lra": "1.30",
+  "output_thresh": "-24.30",
+  "normalization_type": "dynamic",
+  "target_offset": "-0.01"
+ },
+ "whisper": {
+  "words": 144,
+  "scriptWords": 143,
+  "diffRatio": 0.9199
+ },
+ "voice_wav": "/home/hatch/workspace/beyond-render/public/voice-ep31v2/voice.wav"
+}
