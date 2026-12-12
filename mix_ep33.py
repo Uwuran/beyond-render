@@ -23,7 +23,11 @@ from scipy.io import wavfile
 VR = "public/voice-ep33"
 D = "public/sfx-ep33"
 TOK = "src/tokens-ep33.json"
-ATEMPO = 1.00766
+# v3: render run 1 (48963282641) stretched the audio by R=1.0126 (residual
+# lag slope 0.00485 s/s on top of the 1.00766 pre-compensation; max lag
+# 0.363 s). New factor = 1.00766 * 1.00485 = 1.01255. Rate-only fix; the
+# ~0.03 s constant offset stays and is inside the 0.05 s gate.
+ATEMPO = 1.01255
 
 toks = json.load(open(TOK))
 SB = [(s[0], s[1]) for s in toks["sentenceBounds"]]
