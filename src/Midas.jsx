@@ -89,7 +89,7 @@ export const MidasReplica = () => {
       {/* 2-4s: close-up surprised */}
       {inRange(2, 4) && <Shot src={P(3)} scale={push(2, 4, 1.0, 1.05)} origin="50% 40%" />}
       {/* 4-5s: branch only — crop P2 to exclude the hand (top-right) */}
-      {inRange(4, 5) && <Shot src={P(2)} scale={1.85} origin="38% 72%" />} {/* run 3: 1.7x/42% 68% left glove fingertip visible at top-right; 1.85x/38% 72% excludes it (hand min x ~73%) */}
+      {inRange(4, 5) && <Shot src={P(2)} scale={2.3} origin="35% 70%" />} {/* run 4: measured glove min x = 69.0% (white-pixel bbox); 1.85x/38% 72% gave right edge 71.5% -> sliver remained. 2.3x/35% 70% -> right edge 63.3%, top 39.6%: hand fully out with ~5.7% margin */}
       {/* 5-6s: golden stone */}
       {inRange(5, 6) && <Shot src={P(4)} scale={push(5, 6, 1.0, 1.04)} origin="55% 55%" />}
       {/* 6-8s: smiling indoors */}
