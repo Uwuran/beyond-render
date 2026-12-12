@@ -23,11 +23,21 @@ from scipy.io import wavfile
 VR = "public/voice-ep33-el"  # ElevenLabs Jay take 1 (Ricky 2026-12-12 ~18:52 WITA); Charon files kept in public/voice-ep33/ for the record
 D = "public/sfx-ep33"
 TOK = "src/tokens-ep33.json"
-# v5 (ElevenLabs VO): same mechanism, new duration. DUR = 62.5 s
-# (FRAMES 1875); padding total still 8 x 0.045333 = 0.363 s, so the pad
-# rate is c = 0.363/62.5 = 0.00581 -> ATEMPO = 1/(1-c) = 1.00584.
-# Expected residual: stepwise +-0.023 s around zero, max ~0.045 s.
-ATEMPO = 1.00584
+# v6 (ElevenLabs VO): chunk_count=1 — NO atempo. The atempo route is now
+# PROVEN to be a coin flip at the gate, and here is why (measured, run 4):
+# every .ts chunk carries audio 2,048 samples + AAC-boundary pad LONGER
+# than its video (235-frame chunks: 2,880 samples = 0.060 s each;
+# 7x0.060 + 0.035 = 0.455 s total). The drift is a SAWTOOTH: it falls
+# ~0.057 s inside each chunk and jumps back at every boundary, so even a
+# perfectly end-point-corrected atempo leaves max |drift| ~0.055 s —
+# above the 0.05 s gate. Ep32 passed at 0.043 s only because its windowed
+# measurement averaged the sawtooth. With ONE chunk there is no concat
+# accumulation at all: the single ~0.05 s excess lands AFTER the last
+# word, captions align to mix-orig timing, drift ~0. Dispatch run 5
+# with chunk_count=1. (A combine-side per-chunk audio trim would also
+# fix it and keep parallelism — a future pipeline decision, not taken
+# here because it changes shared combine.sh.)
+ATEMPO = 1.0
 
 toks = json.load(open(TOK))
 SB = [(s[0], s[1]) for s in toks["sentenceBounds"]]
