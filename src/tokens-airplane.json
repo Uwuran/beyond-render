@@ -1,0 +1,3752 @@
+{
+ "totalSec": 102.86,
+ "transcript": "A 79-tonne airliner hangs in thin air at 35,000 feet, and nothing visible holds it up. Four forces share the job in balance lift all but equals weight, thrust equals drag and this wing section is where the first half of that deal is made. Cut the wing open and you find an airfoil: curved on top, nearly flat below. Air racing over the top speeds up and its pressure drops, while slower air below pushes up the wing is a lever that bends a river of air downward. One equation runs every airplane ever built: lift equals half the air density, times speed squared, times wing area, times a lift coefficient. Double the speed and lift quadruples that square is why takeoff speed matters so much. Tilt the wing and the lift coefficient climbs about a tenth for every degree of angle of attack. At fourteen degrees this wing makes twice the lift it made at six same speed, same wing, just a steeper bite of air. Past about sixteen degrees the air can no longer follow the curve. It breaks away from the top of the wing, lift collapses and drag surges the wing stalls. It is never about speed; it is always about the angle. Landing is the hard part: too slow and the wing stalls. Switch to Landing below and watch the trailing edge fold down flaps add camber, the maximum lift coefficient jumps from 1.8 to 2.8, and the stall speed falls to about 107 knots. That is why a 737 crosses the threshold at 135 to 140. At 145 knots, with takeoff flaps set, the pilot rotates and the wing finally lifts 79 tonnes off the runway. Hours later, at 35,000 feet, the same wing cruises at Mach 0.78 thin air, high speed, lift all but equal to weight.",
+ "words": [
+  {
+   "word": "A",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": "79-tonne",
+   "start": 0.22,
+   "end": 0.98
+  },
+  {
+   "word": "airliner",
+   "start": 0.98,
+   "end": 1.54
+  },
+  {
+   "word": "hangs",
+   "start": 1.54,
+   "end": 1.88
+  },
+  {
+   "word": "in",
+   "start": 1.88,
+   "end": 2.12
+  },
+  {
+   "word": "thin",
+   "start": 2.12,
+   "end": 2.4
+  },
+  {
+   "word": "air",
+   "start": 2.4,
+   "end": 2.72
+  },
+  {
+   "word": "at",
+   "start": 2.72,
+   "end": 2.9
+  },
+  {
+   "word": "35,000",
+   "start": 2.9,
+   "end": 3.94
+  },
+  {
+   "word": "feet,",
+   "start": 3.94,
+   "end": 4.26
+  },
+  {
+   "word": "and",
+   "start": 4.6,
+   "end": 4.74
+  },
+  {
+   "word": "nothing",
+   "start": 4.74,
+   "end": 4.96
+  },
+  {
+   "word": "visible",
+   "start": 4.96,
+   "end": 5.3
+  },
+  {
+   "word": "holds",
+   "start": 5.3,
+   "end": 5.78
+  },
+  {
+   "word": "it",
+   "start": 5.78,
+   "end": 5.92
+  },
+  {
+   "word": "up.",
+   "start": 5.92,
+   "end": 6.1
+  },
+  {
+   "word": "Four",
+   "start": 6.3,
+   "end": 6.46
+  },
+  {
+   "word": "forces",
+   "start": 6.46,
+   "end": 6.86
+  },
+  {
+   "word": "share",
+   "start": 6.86,
+   "end": 7.22
+  },
+  {
+   "word": "the",
+   "start": 7.22,
+   "end": 7.38
+  },
+  {
+   "word": "job",
+   "start": 7.38,
+   "end": 7.72
+  },
+  {
+   "word": "in",
+   "start": 7.88,
+   "end": 7.88
+  },
+  {
+   "word": "balance",
+   "start": 7.88,
+   "end": 8.26
+  },
+  {
+   "word": "lift",
+   "start": 8.64,
+   "end": 8.94
+  },
+  {
+   "word": "all",
+   "start": 8.94,
+   "end": 9.28
+  },
+  {
+   "word": "but",
+   "start": 9.28,
+   "end": 9.42
+  },
+  {
+   "word": "equals",
+   "start": 9.42,
+   "end": 9.72
+  },
+  {
+   "word": "weight,",
+   "start": 9.72,
+   "end": 10.06
+  },
+  {
+   "word": "thrust",
+   "start": 10.44,
+   "end": 10.6
+  },
+  {
+   "word": "equals",
+   "start": 10.6,
+   "end": 11.06
+  },
+  {
+   "word": "drag",
+   "start": 11.06,
+   "end": 11.5
+  },
+  {
+   "word": "and",
+   "start": 11.84,
+   "end": 11.96
+  },
+  {
+   "word": "this",
+   "start": 11.96,
+   "end": 12.14
+  },
+  {
+   "word": "wing",
+   "start": 12.14,
+   "end": 12.38
+  },
+  {
+   "word": "section",
+   "start": 12.38,
+   "end": 12.76
+  },
+  {
+   "word": "is",
+   "start": 12.76,
+   "end": 13.06
+  },
+  {
+   "word": "where",
+   "start": 13.06,
+   "end": 13.2
+  },
+  {
+   "word": "the",
+   "start": 13.2,
+   "end": 13.32
+  },
+  {
+   "word": "first",
+   "start": 13.32,
+   "end": 13.54
+  },
+  {
+   "word": "half",
+   "start": 13.54,
+   "end": 13.84
+  },
+  {
+   "word": "of",
+   "start": 13.84,
+   "end": 13.96
+  },
+  {
+   "word": "that",
+   "start": 13.96,
+   "end": 14.14
+  },
+  {
+   "word": "deal",
+   "start": 14.14,
+   "end": 14.4
+  },
+  {
+   "word": "is",
+   "start": 14.4,
+   "end": 14.56
+  },
+  {
+   "word": "made.",
+   "start": 14.56,
+   "end": 14.92
+  },
+  {
+   "word": "Cut",
+   "start": 15.2,
+   "end": 15.36
+  },
+  {
+   "word": "the",
+   "start": 15.36,
+   "end": 15.48
+  },
+  {
+   "word": "wing",
+   "start": 15.48,
+   "end": 15.66
+  },
+  {
+   "word": "open",
+   "start": 15.66,
+   "end": 16.02
+  },
+  {
+   "word": "and",
+   "start": 16.02,
+   "end": 16.22
+  },
+  {
+   "word": "you",
+   "start": 16.22,
+   "end": 16.34
+  },
+  {
+   "word": "find",
+   "start": 16.34,
+   "end": 16.54
+  },
+  {
+   "word": "an",
+   "start": 16.54,
+   "end": 16.74
+  },
+  {
+   "word": "airfoil:",
+   "start": 16.74,
+   "end": 17.24
+  },
+  {
+   "word": "curved",
+   "start": 17.48,
+   "end": 17.74
+  },
+  {
+   "word": "on",
+   "start": 17.74,
+   "end": 17.96
+  },
+  {
+   "word": "top,",
+   "start": 17.96,
+   "end": 18.3
+  },
+  {
+   "word": "nearly",
+   "start": 18.3,
+   "end": 18.6
+  },
+  {
+   "word": "flat",
+   "start": 18.6,
+   "end": 18.98
+  },
+  {
+   "word": "below.",
+   "start": 18.98,
+   "end": 19.34
+  },
+  {
+   "word": "Air",
+   "start": 19.82,
+   "end": 19.98
+  },
+  {
+   "word": "racing",
+   "start": 19.98,
+   "end": 20.38
+  },
+  {
+   "word": "over",
+   "start": 20.38,
+   "end": 20.56
+  },
+  {
+   "word": "the",
+   "start": 20.56,
+   "end": 20.66
+  },
+  {
+   "word": "top",
+   "start": 20.66,
+   "end": 20.92
+  },
+  {
+   "word": "speeds",
+   "start": 20.92,
+   "end": 21.26
+  },
+  {
+   "word": "up",
+   "start": 21.26,
+   "end": 21.56
+  },
+  {
+   "word": "and",
+   "start": 21.56,
+   "end": 21.64
+  },
+  {
+   "word": "its",
+   "start": 21.64,
+   "end": 21.78
+  },
+  {
+   "word": "pressure",
+   "start": 21.78,
+   "end": 22.04
+  },
+  {
+   "word": "drops,",
+   "start": 22.04,
+   "end": 22.5
+  },
+  {
+   "word": "while",
+   "start": 22.82,
+   "end": 22.96
+  },
+  {
+   "word": "slower",
+   "start": 22.96,
+   "end": 23.34
+  },
+  {
+   "word": "air",
+   "start": 23.34,
+   "end": 23.62
+  },
+  {
+   "word": "below",
+   "start": 23.62,
+   "end": 23.88
+  },
+  {
+   "word": "pushes",
+   "start": 23.88,
+   "end": 24.26
+  },
+  {
+   "word": "up",
+   "start": 24.26,
+   "end": 24.56
+  },
+  {
+   "word": "the",
+   "start": 24.78,
+   "end": 24.88
+  },
+  {
+   "word": "wing",
+   "start": 24.88,
+   "end": 25.08
+  },
+  {
+   "word": "is",
+   "start": 25.08,
+   "end": 25.24
+  },
+  {
+   "word": "a",
+   "start": 25.24,
+   "end": 25.38
+  },
+  {
+   "word": "lever",
+   "start": 25.38,
+   "end": 25.56
+  },
+  {
+   "word": "that",
+   "start": 25.56,
+   "end": 25.8
+  },
+  {
+   "word": "bends",
+   "start": 25.8,
+   "end": 26.08
+  },
+  {
+   "word": "a",
+   "start": 26.08,
+   "end": 26.3
+  },
+  {
+   "word": "river",
+   "start": 26.3,
+   "end": 26.52
+  },
+  {
+   "word": "of",
+   "start": 26.52,
+   "end": 26.68
+  },
+  {
+   "word": "air",
+   "start": 26.68,
+   "end": 26.92
+  },
+  {
+   "word": "downward.",
+   "start": 26.92,
+   "end": 27.4
+  },
+  {
+   "word": "One",
+   "start": 27.4,
+   "end": 27.84
+  },
+  {
+   "word": "equation",
+   "start": 27.84,
+   "end": 28.2
+  },
+  {
+   "word": "runs",
+   "start": 28.2,
+   "end": 28.62
+  },
+  {
+   "word": "every",
+   "start": 28.62,
+   "end": 28.98
+  },
+  {
+   "word": "airplane",
+   "start": 28.98,
+   "end": 29.42
+  },
+  {
+   "word": "ever",
+   "start": 29.42,
+   "end": 29.66
+  },
+  {
+   "word": "built:",
+   "start": 29.66,
+   "end": 29.96
+  },
+  {
+   "word": "lift",
+   "start": 30.32,
+   "end": 30.44
+  },
+  {
+   "word": "equals",
+   "start": 30.44,
+   "end": 30.84
+  },
+  {
+   "word": "half",
+   "start": 30.84,
+   "end": 31.1
+  },
+  {
+   "word": "the",
+   "start": 31.1,
+   "end": 31.26
+  },
+  {
+   "word": "air",
+   "start": 31.26,
+   "end": 31.44
+  },
+  {
+   "word": "density,",
+   "start": 31.44,
+   "end": 31.86
+  },
+  {
+   "word": "times",
+   "start": 32.2,
+   "end": 32.5
+  },
+  {
+   "word": "speed",
+   "start": 32.5,
+   "end": 32.9
+  },
+  {
+   "word": "squared,",
+   "start": 32.9,
+   "end": 33.28
+  },
+  {
+   "word": "times",
+   "start": 33.56,
+   "end": 33.92
+  },
+  {
+   "word": "wing",
+   "start": 33.92,
+   "end": 34.14
+  },
+  {
+   "word": "area,",
+   "start": 34.14,
+   "end": 34.52
+  },
+  {
+   "word": "times",
+   "start": 34.72,
+   "end": 35.04
+  },
+  {
+   "word": "a",
+   "start": 35.04,
+   "end": 35.24
+  },
+  {
+   "word": "lift",
+   "start": 35.24,
+   "end": 35.42
+  },
+  {
+   "word": "coefficient.",
+   "start": 35.42,
+   "end": 36.0
+  },
+  {
+   "word": "Double",
+   "start": 36.36,
+   "end": 36.56
+  },
+  {
+   "word": "the",
+   "start": 36.56,
+   "end": 36.76
+  },
+  {
+   "word": "speed",
+   "start": 36.76,
+   "end": 37.12
+  },
+  {
+   "word": "and",
+   "start": 37.12,
+   "end": 37.28
+  },
+  {
+   "word": "lift",
+   "start": 37.28,
+   "end": 37.48
+  },
+  {
+   "word": "quadruples",
+   "start": 37.48,
+   "end": 38.1
+  },
+  {
+   "word": "that",
+   "start": 38.46,
+   "end": 38.64
+  },
+  {
+   "word": "square",
+   "start": 38.64,
+   "end": 38.9
+  },
+  {
+   "word": "is",
+   "start": 38.9,
+   "end": 39.16
+  },
+  {
+   "word": "why",
+   "start": 39.16,
+   "end": 39.36
+  },
+  {
+   "word": "takeoff",
+   "start": 39.36,
+   "end": 39.8
+  },
+  {
+   "word": "speed",
+   "start": 39.8,
+   "end": 40.12
+  },
+  {
+   "word": "matters",
+   "start": 40.12,
+   "end": 40.54
+  },
+  {
+   "word": "so",
+   "start": 40.54,
+   "end": 40.86
+  },
+  {
+   "word": "much.",
+   "start": 40.86,
+   "end": 41.2
+  },
+  {
+   "word": "Tilt",
+   "start": 41.48,
+   "end": 41.7
+  },
+  {
+   "word": "the",
+   "start": 41.7,
+   "end": 41.88
+  },
+  {
+   "word": "wing",
+   "start": 41.88,
+   "end": 42.18
+  },
+  {
+   "word": "and",
+   "start": 42.18,
+   "end": 42.4
+  },
+  {
+   "word": "the",
+   "start": 42.4,
+   "end": 42.52
+  },
+  {
+   "word": "lift",
+   "start": 42.52,
+   "end": 42.72
+  },
+  {
+   "word": "coefficient",
+   "start": 42.72,
+   "end": 43.28
+  },
+  {
+   "word": "climbs",
+   "start": 43.28,
+   "end": 43.74
+  },
+  {
+   "word": "about",
+   "start": 43.74,
+   "end": 43.94
+  },
+  {
+   "word": "a",
+   "start": 43.94,
+   "end": 44.1
+  },
+  {
+   "word": "tenth",
+   "start": 44.1,
+   "end": 44.34
+  },
+  {
+   "word": "for",
+   "start": 44.34,
+   "end": 44.6
+  },
+  {
+   "word": "every",
+   "start": 44.6,
+   "end": 44.86
+  },
+  {
+   "word": "degree",
+   "start": 44.86,
+   "end": 45.1
+  },
+  {
+   "word": "of",
+   "start": 45.1,
+   "end": 45.32
+  },
+  {
+   "word": "angle",
+   "start": 45.32,
+   "end": 45.58
+  },
+  {
+   "word": "of",
+   "start": 45.58,
+   "end": 45.74
+  },
+  {
+   "word": "attack.",
+   "start": 45.74,
+   "end": 46.1
+  },
+  {
+   "word": "At",
+   "start": 46.38,
+   "end": 46.5
+  },
+  {
+   "word": "fourteen",
+   "start": 46.5,
+   "end": 46.86
+  },
+  {
+   "word": "degrees",
+   "start": 46.86,
+   "end": 47.18
+  },
+  {
+   "word": "this",
+   "start": 47.18,
+   "end": 47.54
+  },
+  {
+   "word": "wing",
+   "start": 47.54,
+   "end": 47.82
+  },
+  {
+   "word": "makes",
+   "start": 47.82,
+   "end": 48.06
+  },
+  {
+   "word": "twice",
+   "start": 48.06,
+   "end": 48.32
+  },
+  {
+   "word": "the",
+   "start": 48.32,
+   "end": 48.58
+  },
+  {
+   "word": "lift",
+   "start": 48.58,
+   "end": 48.78
+  },
+  {
+   "word": "it",
+   "start": 48.78,
+   "end": 48.9
+  },
+  {
+   "word": "made",
+   "start": 48.9,
+   "end": 49.08
+  },
+  {
+   "word": "at",
+   "start": 49.08,
+   "end": 49.24
+  },
+  {
+   "word": "six",
+   "start": 49.24,
+   "end": 49.52
+  },
+  {
+   "word": "same",
+   "start": 49.92,
+   "end": 50.24
+  },
+  {
+   "word": "speed,",
+   "start": 50.24,
+   "end": 50.72
+  },
+  {
+   "word": "same",
+   "start": 51.08,
+   "end": 51.34
+  },
+  {
+   "word": "wing,",
+   "start": 51.34,
+   "end": 51.7
+  },
+  {
+   "word": "just",
+   "start": 52.04,
+   "end": 52.18
+  },
+  {
+   "word": "a",
+   "start": 52.18,
+   "end": 52.34
+  },
+  {
+   "word": "steeper",
+   "start": 52.34,
+   "end": 52.7
+  },
+  {
+   "word": "bite",
+   "start": 52.7,
+   "end": 52.9
+  },
+  {
+   "word": "of",
+   "start": 52.9,
+   "end": 53.06
+  },
+  {
+   "word": "air.",
+   "start": 53.06,
+   "end": 53.36
+  },
+  {
+   "word": "Past",
+   "start": 53.68,
+   "end": 53.88
+  },
+  {
+   "word": "about",
+   "start": 53.88,
+   "end": 54.16
+  },
+  {
+   "word": "sixteen",
+   "start": 54.16,
+   "end": 54.54
+  },
+  {
+   "word": "degrees",
+   "start": 54.54,
+   "end": 54.92
+  },
+  {
+   "word": "the",
+   "start": 54.92,
+   "end": 55.26
+  },
+  {
+   "word": "air",
+   "start": 55.26,
+   "end": 55.56
+  },
+  {
+   "word": "can",
+   "start": 55.56,
+   "end": 55.7
+  },
+  {
+   "word": "no",
+   "start": 55.7,
+   "end": 55.88
+  },
+  {
+   "word": "longer",
+   "start": 55.88,
+   "end": 56.18
+  },
+  {
+   "word": "follow",
+   "start": 56.18,
+   "end": 56.52
+  },
+  {
+   "word": "the",
+   "start": 56.52,
+   "end": 56.72
+  },
+  {
+   "word": "curve.",
+   "start": 56.72,
+   "end": 57.02
+  },
+  {
+   "word": "It",
+   "start": 57.02,
+   "end": 57.44
+  },
+  {
+   "word": "breaks",
+   "start": 57.44,
+   "end": 57.66
+  },
+  {
+   "word": "away",
+   "start": 57.66,
+   "end": 57.98
+  },
+  {
+   "word": "from",
+   "start": 57.98,
+   "end": 58.24
+  },
+  {
+   "word": "the",
+   "start": 58.24,
+   "end": 58.36
+  },
+  {
+   "word": "top",
+   "start": 58.36,
+   "end": 58.62
+  },
+  {
+   "word": "of",
+   "start": 58.62,
+   "end": 58.72
+  },
+  {
+   "word": "the",
+   "start": 58.72,
+   "end": 58.82
+  },
+  {
+   "word": "wing,",
+   "start": 58.82,
+   "end": 59.08
+  },
+  {
+   "word": "lift",
+   "start": 59.4,
+   "end": 59.56
+  },
+  {
+   "word": "collapses",
+   "start": 59.56,
+   "end": 60.14
+  },
+  {
+   "word": "and",
+   "start": 60.14,
+   "end": 60.46
+  },
+  {
+   "word": "drag",
+   "start": 60.46,
+   "end": 60.78
+  },
+  {
+   "word": "surges",
+   "start": 60.78,
+   "end": 61.34
+  },
+  {
+   "word": "the",
+   "start": 61.72,
+   "end": 61.84
+  },
+  {
+   "word": "wing",
+   "start": 61.84,
+   "end": 62.08
+  },
+  {
+   "word": "stalls.",
+   "start": 62.08,
+   "end": 62.4
+  },
+  {
+   "word": "It",
+   "start": 63.02,
+   "end": 63.1
+  },
+  {
+   "word": "is",
+   "start": 63.1,
+   "end": 63.22
+  },
+  {
+   "word": "never",
+   "start": 63.22,
+   "end": 63.48
+  },
+  {
+   "word": "about",
+   "start": 63.48,
+   "end": 63.76
+  },
+  {
+   "word": "speed;",
+   "start": 63.76,
+   "end": 64.18
+  },
+  {
+   "word": "it",
+   "start": 64.58,
+   "end": 64.7
+  },
+  {
+   "word": "is",
+   "start": 64.7,
+   "end": 64.8
+  },
+  {
+   "word": "always",
+   "start": 64.8,
+   "end": 65.08
+  },
+  {
+   "word": "about",
+   "start": 65.08,
+   "end": 65.36
+  },
+  {
+   "word": "the",
+   "start": 65.36,
+   "end": 65.54
+  },
+  {
+   "word": "angle.",
+   "start": 65.54,
+   "end": 65.88
+  },
+  {
+   "word": "Landing",
+   "start": 66.2,
+   "end": 66.46
+  },
+  {
+   "word": "is",
+   "start": 66.46,
+   "end": 66.72
+  },
+  {
+   "word": "the",
+   "start": 66.72,
+   "end": 66.86
+  },
+  {
+   "word": "hard",
+   "start": 66.86,
+   "end": 67.1
+  },
+  {
+   "word": "part:",
+   "start": 67.1,
+   "end": 67.38
+  },
+  {
+   "word": "too",
+   "start": 67.66,
+   "end": 67.8
+  },
+  {
+   "word": "slow",
+   "start": 67.8,
+   "end": 68.14
+  },
+  {
+   "word": "and",
+   "start": 68.14,
+   "end": 68.44
+  },
+  {
+   "word": "the",
+   "start": 68.44,
+   "end": 68.54
+  },
+  {
+   "word": "wing",
+   "start": 68.54,
+   "end": 68.74
+  },
+  {
+   "word": "stalls.",
+   "start": 68.74,
+   "end": 69.08
+  },
+  {
+   "word": "Switch",
+   "start": 69.6,
+   "end": 69.78
+  },
+  {
+   "word": "to",
+   "start": 69.78,
+   "end": 70.02
+  },
+  {
+   "word": "Landing",
+   "start": 70.02,
+   "end": 70.26
+  },
+  {
+   "word": "below",
+   "start": 70.26,
+   "end": 70.58
+  },
+  {
+   "word": "and",
+   "start": 70.58,
+   "end": 70.86
+  },
+  {
+   "word": "watch",
+   "start": 70.86,
+   "end": 71.14
+  },
+  {
+   "word": "the",
+   "start": 71.14,
+   "end": 71.3
+  },
+  {
+   "word": "trailing",
+   "start": 71.3,
+   "end": 71.66
+  },
+  {
+   "word": "edge",
+   "start": 71.66,
+   "end": 71.92
+  },
+  {
+   "word": "fold",
+   "start": 71.92,
+   "end": 72.22
+  },
+  {
+   "word": "down",
+   "start": 72.22,
+   "end": 72.66
+  },
+  {
+   "word": "flaps",
+   "start": 73.04,
+   "end": 73.32
+  },
+  {
+   "word": "add",
+   "start": 73.32,
+   "end": 73.64
+  },
+  {
+   "word": "camber,",
+   "start": 73.64,
+   "end": 74.08
+  },
+  {
+   "word": "the",
+   "start": 74.34,
+   "end": 74.44
+  },
+  {
+   "word": "maximum",
+   "start": 74.44,
+   "end": 74.78
+  },
+  {
+   "word": "lift",
+   "start": 74.78,
+   "end": 75.14
+  },
+  {
+   "word": "coefficient",
+   "start": 75.14,
+   "end": 75.62
+  },
+  {
+   "word": "jumps",
+   "start": 75.62,
+   "end": 76.2
+  },
+  {
+   "word": "from",
+   "start": 76.2,
+   "end": 76.44
+  },
+  {
+   "word": "1.8",
+   "start": 76.44,
+   "end": 77.22
+  },
+  {
+   "word": "to",
+   "start": 77.22,
+   "end": 77.38
+  },
+  {
+   "word": "2.8,",
+   "start": 77.38,
+   "end": 78.1
+  },
+  {
+   "word": "and",
+   "start": 78.1,
+   "end": 78.44
+  },
+  {
+   "word": "the",
+   "start": 78.44,
+   "end": 78.56
+  },
+  {
+   "word": "stall",
+   "start": 78.56,
+   "end": 78.82
+  },
+  {
+   "word": "speed",
+   "start": 78.82,
+   "end": 79.16
+  },
+  {
+   "word": "falls",
+   "start": 79.16,
+   "end": 79.64
+  },
+  {
+   "word": "to",
+   "start": 79.64,
+   "end": 79.88
+  },
+  {
+   "word": "about",
+   "start": 79.88,
+   "end": 80.16
+  },
+  {
+   "word": "107",
+   "start": 80.16,
+   "end": 80.98
+  },
+  {
+   "word": "knots.",
+   "start": 80.98,
+   "end": 81.44
+  },
+  {
+   "word": "That",
+   "start": 81.44,
+   "end": 81.9
+  },
+  {
+   "word": "is",
+   "start": 81.9,
+   "end": 82.06
+  },
+  {
+   "word": "why",
+   "start": 82.06,
+   "end": 82.22
+  },
+  {
+   "word": "a",
+   "start": 82.22,
+   "end": 82.4
+  },
+  {
+   "word": "737",
+   "start": 82.4,
+   "end": 83.28
+  },
+  {
+   "word": "crosses",
+   "start": 83.28,
+   "end": 84.04
+  },
+  {
+   "word": "the",
+   "start": 84.04,
+   "end": 84.34
+  },
+  {
+   "word": "threshold",
+   "start": 84.34,
+   "end": 84.66
+  },
+  {
+   "word": "at",
+   "start": 84.66,
+   "end": 84.92
+  },
+  {
+   "word": "135",
+   "start": 84.92,
+   "end": 85.58
+  },
+  {
+   "word": "to",
+   "start": 85.58,
+   "end": 86.16
+  },
+  {
+   "word": "140.",
+   "start": 86.16,
+   "end": 86.84
+  },
+  {
+   "word": "At",
+   "start": 87.2,
+   "end": 87.32
+  },
+  {
+   "word": "145",
+   "start": 87.32,
+   "end": 88.22
+  },
+  {
+   "word": "knots,",
+   "start": 88.22,
+   "end": 88.52
+  },
+  {
+   "word": "with",
+   "start": 88.52,
+   "end": 88.8
+  },
+  {
+   "word": "takeoff",
+   "start": 88.8,
+   "end": 89.24
+  },
+  {
+   "word": "flaps",
+   "start": 89.24,
+   "end": 89.52
+  },
+  {
+   "word": "set,",
+   "start": 89.52,
+   "end": 89.86
+  },
+  {
+   "word": "the",
+   "start": 90.12,
+   "end": 90.18
+  },
+  {
+   "word": "pilot",
+   "start": 90.18,
+   "end": 90.46
+  },
+  {
+   "word": "rotates",
+   "start": 90.46,
+   "end": 90.92
+  },
+  {
+   "word": "and",
+   "start": 90.92,
+   "end": 91.46
+  },
+  {
+   "word": "the",
+   "start": 91.46,
+   "end": 91.56
+  },
+  {
+   "word": "wing",
+   "start": 91.56,
+   "end": 91.74
+  },
+  {
+   "word": "finally",
+   "start": 91.74,
+   "end": 92.14
+  },
+  {
+   "word": "lifts",
+   "start": 92.14,
+   "end": 92.48
+  },
+  {
+   "word": "79",
+   "start": 92.48,
+   "end": 93.1
+  },
+  {
+   "word": "tonnes",
+   "start": 93.1,
+   "end": 93.42
+  },
+  {
+   "word": "off",
+   "start": 93.42,
+   "end": 93.78
+  },
+  {
+   "word": "the",
+   "start": 93.78,
+   "end": 93.92
+  },
+  {
+   "word": "runway.",
+   "start": 93.92,
+   "end": 94.18
+  },
+  {
+   "word": "Hours",
+   "start": 94.6,
+   "end": 94.86
+  },
+  {
+   "word": "later,",
+   "start": 94.86,
+   "end": 95.14
+  },
+  {
+   "word": "at",
+   "start": 95.14,
+   "end": 95.38
+  },
+  {
+   "word": "35,000",
+   "start": 95.38,
+   "end": 96.28
+  },
+  {
+   "word": "feet,",
+   "start": 96.28,
+   "end": 96.56
+  },
+  {
+   "word": "the",
+   "start": 96.88,
+   "end": 96.94
+  },
+  {
+   "word": "same",
+   "start": 96.94,
+   "end": 97.16
+  },
+  {
+   "word": "wing",
+   "start": 97.16,
+   "end": 97.42
+  },
+  {
+   "word": "cruises",
+   "start": 97.42,
+   "end": 97.9
+  },
+  {
+   "word": "at",
+   "start": 97.9,
+   "end": 98.06
+  },
+  {
+   "word": "Mach",
+   "start": 98.06,
+   "end": 98.28
+  },
+  {
+   "word": "0.78",
+   "start": 98.28,
+   "end": 99.48
+  },
+  {
+   "word": "thin",
+   "start": 99.92,
+   "end": 100.26
+  },
+  {
+   "word": "air,",
+   "start": 100.26,
+   "end": 100.58
+  },
+  {
+   "word": "high",
+   "start": 100.7,
+   "end": 100.94
+  },
+  {
+   "word": "speed,",
+   "start": 100.94,
+   "end": 101.24
+  },
+  {
+   "word": "lift",
+   "start": 101.56,
+   "end": 101.74
+  },
+  {
+   "word": "all",
+   "start": 101.74,
+   "end": 101.98
+  },
+  {
+   "word": "but",
+   "start": 101.98,
+   "end": 102.14
+  },
+  {
+   "word": "equal",
+   "start": 102.14,
+   "end": 102.4
+  },
+  {
+   "word": "to",
+   "start": 102.4,
+   "end": 102.6
+  },
+  {
+   "word": "weight.",
+   "start": 102.6,
+   "end": 102.86
+  }
+ ],
+ "alignedWords": [
+  {
+   "word": "A",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": "79-tonne",
+   "start": 0.22,
+   "end": 0.98
+  },
+  {
+   "word": "airliner",
+   "start": 0.98,
+   "end": 1.54
+  },
+  {
+   "word": "hangs",
+   "start": 1.54,
+   "end": 1.88
+  },
+  {
+   "word": "in",
+   "start": 1.88,
+   "end": 2.12
+  },
+  {
+   "word": "thin",
+   "start": 2.12,
+   "end": 2.4
+  },
+  {
+   "word": "air",
+   "start": 2.4,
+   "end": 2.72
+  },
+  {
+   "word": "at",
+   "start": 2.72,
+   "end": 2.9
+  },
+  {
+   "word": "35,000",
+   "start": 2.9,
+   "end": 3.94
+  },
+  {
+   "word": "feet,",
+   "start": 3.94,
+   "end": 4.26
+  },
+  {
+   "word": "and",
+   "start": 4.6,
+   "end": 4.74
+  },
+  {
+   "word": "nothing",
+   "start": 4.74,
+   "end": 4.96
+  },
+  {
+   "word": "visible",
+   "start": 4.96,
+   "end": 5.3
+  },
+  {
+   "word": "holds",
+   "start": 5.3,
+   "end": 5.78
+  },
+  {
+   "word": "it",
+   "start": 5.78,
+   "end": 5.92
+  },
+  {
+   "word": "up.",
+   "start": 5.92,
+   "end": 6.1
+  },
+  {
+   "word": "Four",
+   "start": 6.3,
+   "end": 6.46
+  },
+  {
+   "word": "forces",
+   "start": 6.46,
+   "end": 6.86
+  },
+  {
+   "word": "share",
+   "start": 6.86,
+   "end": 7.22
+  },
+  {
+   "word": "the",
+   "start": 7.22,
+   "end": 7.38
+  },
+  {
+   "word": "job",
+   "start": 7.38,
+   "end": 7.72
+  },
+  {
+   "word": "in",
+   "start": 7.88,
+   "end": 7.88
+  },
+  {
+   "word": "balance",
+   "start": 7.88,
+   "end": 8.26
+  },
+  {
+   "word": "lift",
+   "start": 8.64,
+   "end": 8.94
+  },
+  {
+   "word": "all",
+   "start": 8.94,
+   "end": 9.28
+  },
+  {
+   "word": "but",
+   "start": 9.28,
+   "end": 9.42
+  },
+  {
+   "word": "equals",
+   "start": 9.42,
+   "end": 9.72
+  },
+  {
+   "word": "weight,",
+   "start": 9.72,
+   "end": 10.06
+  },
+  {
+   "word": "thrust",
+   "start": 10.44,
+   "end": 10.6
+  },
+  {
+   "word": "equals",
+   "start": 10.6,
+   "end": 11.06
+  },
+  {
+   "word": "drag",
+   "start": 11.06,
+   "end": 11.5
+  },
+  {
+   "word": "and",
+   "start": 11.84,
+   "end": 11.96
+  },
+  {
+   "word": "this",
+   "start": 11.96,
+   "end": 12.14
+  },
+  {
+   "word": "wing",
+   "start": 12.14,
+   "end": 12.38
+  },
+  {
+   "word": "section",
+   "start": 12.38,
+   "end": 12.76
+  },
+  {
+   "word": "is",
+   "start": 12.76,
+   "end": 13.06
+  },
+  {
+   "word": "where",
+   "start": 13.06,
+   "end": 13.2
+  },
+  {
+   "word": "the",
+   "start": 13.2,
+   "end": 13.32
+  },
+  {
+   "word": "first",
+   "start": 13.32,
+   "end": 13.54
+  },
+  {
+   "word": "half",
+   "start": 13.54,
+   "end": 13.84
+  },
+  {
+   "word": "of",
+   "start": 13.84,
+   "end": 13.96
+  },
+  {
+   "word": "that",
+   "start": 13.96,
+   "end": 14.14
+  },
+  {
+   "word": "deal",
+   "start": 14.14,
+   "end": 14.4
+  },
+  {
+   "word": "is",
+   "start": 14.4,
+   "end": 14.56
+  },
+  {
+   "word": "made.",
+   "start": 14.56,
+   "end": 14.92
+  },
+  {
+   "word": "Cut",
+   "start": 15.2,
+   "end": 15.36
+  },
+  {
+   "word": "the",
+   "start": 15.36,
+   "end": 15.48
+  },
+  {
+   "word": "wing",
+   "start": 15.48,
+   "end": 15.66
+  },
+  {
+   "word": "open",
+   "start": 15.66,
+   "end": 16.02
+  },
+  {
+   "word": "and",
+   "start": 16.02,
+   "end": 16.22
+  },
+  {
+   "word": "you",
+   "start": 16.22,
+   "end": 16.34
+  },
+  {
+   "word": "find",
+   "start": 16.34,
+   "end": 16.54
+  },
+  {
+   "word": "an",
+   "start": 16.54,
+   "end": 16.74
+  },
+  {
+   "word": "airfoil:",
+   "start": 16.74,
+   "end": 17.24
+  },
+  {
+   "word": "curved",
+   "start": 17.48,
+   "end": 17.74
+  },
+  {
+   "word": "on",
+   "start": 17.74,
+   "end": 17.96
+  },
+  {
+   "word": "top,",
+   "start": 17.96,
+   "end": 18.3
+  },
+  {
+   "word": "nearly",
+   "start": 18.3,
+   "end": 18.6
+  },
+  {
+   "word": "flat",
+   "start": 18.6,
+   "end": 18.98
+  },
+  {
+   "word": "below.",
+   "start": 18.98,
+   "end": 19.34
+  },
+  {
+   "word": "Air",
+   "start": 19.82,
+   "end": 19.98
+  },
+  {
+   "word": "racing",
+   "start": 19.98,
+   "end": 20.38
+  },
+  {
+   "word": "over",
+   "start": 20.38,
+   "end": 20.56
+  },
+  {
+   "word": "the",
+   "start": 20.56,
+   "end": 20.66
+  },
+  {
+   "word": "top",
+   "start": 20.66,
+   "end": 20.92
+  },
+  {
+   "word": "speeds",
+   "start": 20.92,
+   "end": 21.26
+  },
+  {
+   "word": "up",
+   "start": 21.26,
+   "end": 21.56
+  },
+  {
+   "word": "and",
+   "start": 21.56,
+   "end": 21.64
+  },
+  {
+   "word": "its",
+   "start": 21.64,
+   "end": 21.78
+  },
+  {
+   "word": "pressure",
+   "start": 21.78,
+   "end": 22.04
+  },
+  {
+   "word": "drops,",
+   "start": 22.04,
+   "end": 22.5
+  },
+  {
+   "word": "while",
+   "start": 22.82,
+   "end": 22.96
+  },
+  {
+   "word": "slower",
+   "start": 22.96,
+   "end": 23.34
+  },
+  {
+   "word": "air",
+   "start": 23.34,
+   "end": 23.62
+  },
+  {
+   "word": "below",
+   "start": 23.62,
+   "end": 23.88
+  },
+  {
+   "word": "pushes",
+   "start": 23.88,
+   "end": 24.26
+  },
+  {
+   "word": "up",
+   "start": 24.26,
+   "end": 24.56
+  },
+  {
+   "word": "the",
+   "start": 24.78,
+   "end": 24.88
+  },
+  {
+   "word": "wing",
+   "start": 24.88,
+   "end": 25.08
+  },
+  {
+   "word": "is",
+   "start": 25.08,
+   "end": 25.24
+  },
+  {
+   "word": "a",
+   "start": 25.24,
+   "end": 25.38
+  },
+  {
+   "word": "lever",
+   "start": 25.38,
+   "end": 25.56
+  },
+  {
+   "word": "that",
+   "start": 25.56,
+   "end": 25.8
+  },
+  {
+   "word": "bends",
+   "start": 25.8,
+   "end": 26.08
+  },
+  {
+   "word": "a",
+   "start": 26.08,
+   "end": 26.3
+  },
+  {
+   "word": "river",
+   "start": 26.3,
+   "end": 26.52
+  },
+  {
+   "word": "of",
+   "start": 26.52,
+   "end": 26.68
+  },
+  {
+   "word": "air",
+   "start": 26.68,
+   "end": 26.92
+  },
+  {
+   "word": "downward.",
+   "start": 26.92,
+   "end": 27.4
+  },
+  {
+   "word": "One",
+   "start": 27.4,
+   "end": 27.84
+  },
+  {
+   "word": "equation",
+   "start": 27.84,
+   "end": 28.2
+  },
+  {
+   "word": "runs",
+   "start": 28.2,
+   "end": 28.62
+  },
+  {
+   "word": "every",
+   "start": 28.62,
+   "end": 28.98
+  },
+  {
+   "word": "airplane",
+   "start": 28.98,
+   "end": 29.42
+  },
+  {
+   "word": "ever",
+   "start": 29.42,
+   "end": 29.66
+  },
+  {
+   "word": "built:",
+   "start": 29.66,
+   "end": 29.96
+  },
+  {
+   "word": "lift",
+   "start": 30.32,
+   "end": 30.44
+  },
+  {
+   "word": "equals",
+   "start": 30.44,
+   "end": 30.84
+  },
+  {
+   "word": "half",
+   "start": 30.84,
+   "end": 31.1
+  },
+  {
+   "word": "the",
+   "start": 31.1,
+   "end": 31.26
+  },
+  {
+   "word": "air",
+   "start": 31.26,
+   "end": 31.44
+  },
+  {
+   "word": "density,",
+   "start": 31.44,
+   "end": 31.86
+  },
+  {
+   "word": "times",
+   "start": 32.2,
+   "end": 32.5
+  },
+  {
+   "word": "speed",
+   "start": 32.5,
+   "end": 32.9
+  },
+  {
+   "word": "squared,",
+   "start": 32.9,
+   "end": 33.28
+  },
+  {
+   "word": "times",
+   "start": 33.56,
+   "end": 33.92
+  },
+  {
+   "word": "wing",
+   "start": 33.92,
+   "end": 34.14
+  },
+  {
+   "word": "area,",
+   "start": 34.14,
+   "end": 34.52
+  },
+  {
+   "word": "times",
+   "start": 34.72,
+   "end": 35.04
+  },
+  {
+   "word": "a",
+   "start": 35.04,
+   "end": 35.24
+  },
+  {
+   "word": "lift",
+   "start": 35.24,
+   "end": 35.42
+  },
+  {
+   "word": "coefficient.",
+   "start": 35.42,
+   "end": 36.0
+  },
+  {
+   "word": "Double",
+   "start": 36.36,
+   "end": 36.56
+  },
+  {
+   "word": "the",
+   "start": 36.56,
+   "end": 36.76
+  },
+  {
+   "word": "speed",
+   "start": 36.76,
+   "end": 37.12
+  },
+  {
+   "word": "and",
+   "start": 37.12,
+   "end": 37.28
+  },
+  {
+   "word": "lift",
+   "start": 37.28,
+   "end": 37.48
+  },
+  {
+   "word": "quadruples",
+   "start": 37.48,
+   "end": 38.1
+  },
+  {
+   "word": "that",
+   "start": 38.46,
+   "end": 38.64
+  },
+  {
+   "word": "square",
+   "start": 38.64,
+   "end": 38.9
+  },
+  {
+   "word": "is",
+   "start": 38.9,
+   "end": 39.16
+  },
+  {
+   "word": "why",
+   "start": 39.16,
+   "end": 39.36
+  },
+  {
+   "word": "takeoff",
+   "start": 39.36,
+   "end": 39.8
+  },
+  {
+   "word": "speed",
+   "start": 39.8,
+   "end": 40.12
+  },
+  {
+   "word": "matters",
+   "start": 40.12,
+   "end": 40.54
+  },
+  {
+   "word": "so",
+   "start": 40.54,
+   "end": 40.86
+  },
+  {
+   "word": "much.",
+   "start": 40.86,
+   "end": 41.2
+  },
+  {
+   "word": "Tilt",
+   "start": 41.48,
+   "end": 41.7
+  },
+  {
+   "word": "the",
+   "start": 41.7,
+   "end": 41.88
+  },
+  {
+   "word": "wing",
+   "start": 41.88,
+   "end": 42.18
+  },
+  {
+   "word": "and",
+   "start": 42.18,
+   "end": 42.4
+  },
+  {
+   "word": "the",
+   "start": 42.4,
+   "end": 42.52
+  },
+  {
+   "word": "lift",
+   "start": 42.52,
+   "end": 42.72
+  },
+  {
+   "word": "coefficient",
+   "start": 42.72,
+   "end": 43.28
+  },
+  {
+   "word": "climbs",
+   "start": 43.28,
+   "end": 43.74
+  },
+  {
+   "word": "about",
+   "start": 43.74,
+   "end": 43.94
+  },
+  {
+   "word": "a",
+   "start": 43.94,
+   "end": 44.1
+  },
+  {
+   "word": "tenth",
+   "start": 44.1,
+   "end": 44.34
+  },
+  {
+   "word": "for",
+   "start": 44.34,
+   "end": 44.6
+  },
+  {
+   "word": "every",
+   "start": 44.6,
+   "end": 44.86
+  },
+  {
+   "word": "degree",
+   "start": 44.86,
+   "end": 45.1
+  },
+  {
+   "word": "of",
+   "start": 45.1,
+   "end": 45.32
+  },
+  {
+   "word": "angle",
+   "start": 45.32,
+   "end": 45.58
+  },
+  {
+   "word": "of",
+   "start": 45.58,
+   "end": 45.74
+  },
+  {
+   "word": "attack.",
+   "start": 45.74,
+   "end": 46.1
+  },
+  {
+   "word": "At",
+   "start": 46.38,
+   "end": 46.5
+  },
+  {
+   "word": "fourteen",
+   "start": 46.5,
+   "end": 46.86
+  },
+  {
+   "word": "degrees",
+   "start": 46.86,
+   "end": 47.18
+  },
+  {
+   "word": "this",
+   "start": 47.18,
+   "end": 47.54
+  },
+  {
+   "word": "wing",
+   "start": 47.54,
+   "end": 47.82
+  },
+  {
+   "word": "makes",
+   "start": 47.82,
+   "end": 48.06
+  },
+  {
+   "word": "twice",
+   "start": 48.06,
+   "end": 48.32
+  },
+  {
+   "word": "the",
+   "start": 48.32,
+   "end": 48.58
+  },
+  {
+   "word": "lift",
+   "start": 48.58,
+   "end": 48.78
+  },
+  {
+   "word": "it",
+   "start": 48.78,
+   "end": 48.9
+  },
+  {
+   "word": "made",
+   "start": 48.9,
+   "end": 49.08
+  },
+  {
+   "word": "at",
+   "start": 49.08,
+   "end": 49.24
+  },
+  {
+   "word": "six",
+   "start": 49.24,
+   "end": 49.52
+  },
+  {
+   "word": "same",
+   "start": 49.92,
+   "end": 50.24
+  },
+  {
+   "word": "speed,",
+   "start": 50.24,
+   "end": 50.72
+  },
+  {
+   "word": "same",
+   "start": 51.08,
+   "end": 51.34
+  },
+  {
+   "word": "wing,",
+   "start": 51.34,
+   "end": 51.7
+  },
+  {
+   "word": "just",
+   "start": 52.04,
+   "end": 52.18
+  },
+  {
+   "word": "a",
+   "start": 52.18,
+   "end": 52.34
+  },
+  {
+   "word": "steeper",
+   "start": 52.34,
+   "end": 52.7
+  },
+  {
+   "word": "bite",
+   "start": 52.7,
+   "end": 52.9
+  },
+  {
+   "word": "of",
+   "start": 52.9,
+   "end": 53.06
+  },
+  {
+   "word": "air.",
+   "start": 53.06,
+   "end": 53.36
+  },
+  {
+   "word": "Past",
+   "start": 53.68,
+   "end": 53.88
+  },
+  {
+   "word": "about",
+   "start": 53.88,
+   "end": 54.16
+  },
+  {
+   "word": "sixteen",
+   "start": 54.16,
+   "end": 54.54
+  },
+  {
+   "word": "degrees",
+   "start": 54.54,
+   "end": 54.92
+  },
+  {
+   "word": "the",
+   "start": 54.92,
+   "end": 55.26
+  },
+  {
+   "word": "air",
+   "start": 55.26,
+   "end": 55.56
+  },
+  {
+   "word": "can",
+   "start": 55.56,
+   "end": 55.7
+  },
+  {
+   "word": "no",
+   "start": 55.7,
+   "end": 55.88
+  },
+  {
+   "word": "longer",
+   "start": 55.88,
+   "end": 56.18
+  },
+  {
+   "word": "follow",
+   "start": 56.18,
+   "end": 56.52
+  },
+  {
+   "word": "the",
+   "start": 56.52,
+   "end": 56.72
+  },
+  {
+   "word": "curve.",
+   "start": 56.72,
+   "end": 57.02
+  },
+  {
+   "word": "It",
+   "start": 57.02,
+   "end": 57.44
+  },
+  {
+   "word": "breaks",
+   "start": 57.44,
+   "end": 57.66
+  },
+  {
+   "word": "away",
+   "start": 57.66,
+   "end": 57.98
+  },
+  {
+   "word": "from",
+   "start": 57.98,
+   "end": 58.24
+  },
+  {
+   "word": "the",
+   "start": 58.24,
+   "end": 58.36
+  },
+  {
+   "word": "top",
+   "start": 58.36,
+   "end": 58.62
+  },
+  {
+   "word": "of",
+   "start": 58.62,
+   "end": 58.72
+  },
+  {
+   "word": "the",
+   "start": 58.72,
+   "end": 58.82
+  },
+  {
+   "word": "wing,",
+   "start": 58.82,
+   "end": 59.08
+  },
+  {
+   "word": "lift",
+   "start": 59.4,
+   "end": 59.56
+  },
+  {
+   "word": "collapses",
+   "start": 59.56,
+   "end": 60.14
+  },
+  {
+   "word": "and",
+   "start": 60.14,
+   "end": 60.46
+  },
+  {
+   "word": "drag",
+   "start": 60.46,
+   "end": 60.78
+  },
+  {
+   "word": "surges",
+   "start": 60.78,
+   "end": 61.34
+  },
+  {
+   "word": "the",
+   "start": 61.72,
+   "end": 61.84
+  },
+  {
+   "word": "wing",
+   "start": 61.84,
+   "end": 62.08
+  },
+  {
+   "word": "stalls.",
+   "start": 62.08,
+   "end": 62.4
+  },
+  {
+   "word": "It",
+   "start": 63.02,
+   "end": 63.1
+  },
+  {
+   "word": "is",
+   "start": 63.1,
+   "end": 63.22
+  },
+  {
+   "word": "never",
+   "start": 63.22,
+   "end": 63.48
+  },
+  {
+   "word": "about",
+   "start": 63.48,
+   "end": 63.76
+  },
+  {
+   "word": "speed;",
+   "start": 63.76,
+   "end": 64.18
+  },
+  {
+   "word": "it",
+   "start": 64.58,
+   "end": 64.7
+  },
+  {
+   "word": "is",
+   "start": 64.7,
+   "end": 64.8
+  },
+  {
+   "word": "always",
+   "start": 64.8,
+   "end": 65.08
+  },
+  {
+   "word": "about",
+   "start": 65.08,
+   "end": 65.36
+  },
+  {
+   "word": "the",
+   "start": 65.36,
+   "end": 65.54
+  },
+  {
+   "word": "angle.",
+   "start": 65.54,
+   "end": 65.88
+  },
+  {
+   "word": "Landing",
+   "start": 66.2,
+   "end": 66.46
+  },
+  {
+   "word": "is",
+   "start": 66.46,
+   "end": 66.72
+  },
+  {
+   "word": "the",
+   "start": 66.72,
+   "end": 66.86
+  },
+  {
+   "word": "hard",
+   "start": 66.86,
+   "end": 67.1
+  },
+  {
+   "word": "part:",
+   "start": 67.1,
+   "end": 67.38
+  },
+  {
+   "word": "too",
+   "start": 67.66,
+   "end": 67.8
+  },
+  {
+   "word": "slow",
+   "start": 67.8,
+   "end": 68.14
+  },
+  {
+   "word": "and",
+   "start": 68.14,
+   "end": 68.44
+  },
+  {
+   "word": "the",
+   "start": 68.44,
+   "end": 68.54
+  },
+  {
+   "word": "wing",
+   "start": 68.54,
+   "end": 68.74
+  },
+  {
+   "word": "stalls.",
+   "start": 68.74,
+   "end": 69.08
+  },
+  {
+   "word": "Switch",
+   "start": 69.6,
+   "end": 69.78
+  },
+  {
+   "word": "to",
+   "start": 69.78,
+   "end": 70.02
+  },
+  {
+   "word": "Landing",
+   "start": 70.02,
+   "end": 70.26
+  },
+  {
+   "word": "below",
+   "start": 70.26,
+   "end": 70.58
+  },
+  {
+   "word": "and",
+   "start": 70.58,
+   "end": 70.86
+  },
+  {
+   "word": "watch",
+   "start": 70.86,
+   "end": 71.14
+  },
+  {
+   "word": "the",
+   "start": 71.14,
+   "end": 71.3
+  },
+  {
+   "word": "trailing",
+   "start": 71.3,
+   "end": 71.66
+  },
+  {
+   "word": "edge",
+   "start": 71.66,
+   "end": 71.92
+  },
+  {
+   "word": "fold",
+   "start": 71.92,
+   "end": 72.22
+  },
+  {
+   "word": "down",
+   "start": 72.22,
+   "end": 72.66
+  },
+  {
+   "word": "flaps",
+   "start": 73.04,
+   "end": 73.32
+  },
+  {
+   "word": "add",
+   "start": 73.32,
+   "end": 73.64
+  },
+  {
+   "word": "camber,",
+   "start": 73.64,
+   "end": 74.08
+  },
+  {
+   "word": "the",
+   "start": 74.34,
+   "end": 74.44
+  },
+  {
+   "word": "maximum",
+   "start": 74.44,
+   "end": 74.78
+  },
+  {
+   "word": "lift",
+   "start": 74.78,
+   "end": 75.14
+  },
+  {
+   "word": "coefficient",
+   "start": 75.14,
+   "end": 75.62
+  },
+  {
+   "word": "jumps",
+   "start": 75.62,
+   "end": 76.2
+  },
+  {
+   "word": "from",
+   "start": 76.2,
+   "end": 76.44
+  },
+  {
+   "word": "1.8",
+   "start": 76.44,
+   "end": 77.22
+  },
+  {
+   "word": "to",
+   "start": 77.22,
+   "end": 77.38
+  },
+  {
+   "word": "2.8,",
+   "start": 77.38,
+   "end": 78.1
+  },
+  {
+   "word": "and",
+   "start": 78.1,
+   "end": 78.44
+  },
+  {
+   "word": "the",
+   "start": 78.44,
+   "end": 78.56
+  },
+  {
+   "word": "stall",
+   "start": 78.56,
+   "end": 78.82
+  },
+  {
+   "word": "speed",
+   "start": 78.82,
+   "end": 79.16
+  },
+  {
+   "word": "falls",
+   "start": 79.16,
+   "end": 79.64
+  },
+  {
+   "word": "to",
+   "start": 79.64,
+   "end": 79.88
+  },
+  {
+   "word": "about",
+   "start": 79.88,
+   "end": 80.16
+  },
+  {
+   "word": "107",
+   "start": 80.16,
+   "end": 80.98
+  },
+  {
+   "word": "knots.",
+   "start": 80.98,
+   "end": 81.44
+  },
+  {
+   "word": "That",
+   "start": 81.44,
+   "end": 81.9
+  },
+  {
+   "word": "is",
+   "start": 81.9,
+   "end": 82.06
+  },
+  {
+   "word": "why",
+   "start": 82.06,
+   "end": 82.22
+  },
+  {
+   "word": "a",
+   "start": 82.22,
+   "end": 82.4
+  },
+  {
+   "word": "737",
+   "start": 82.4,
+   "end": 83.28
+  },
+  {
+   "word": "crosses",
+   "start": 83.28,
+   "end": 84.04
+  },
+  {
+   "word": "the",
+   "start": 84.04,
+   "end": 84.34
+  },
+  {
+   "word": "threshold",
+   "start": 84.34,
+   "end": 84.66
+  },
+  {
+   "word": "at",
+   "start": 84.66,
+   "end": 84.92
+  },
+  {
+   "word": "135",
+   "start": 84.92,
+   "end": 85.58
+  },
+  {
+   "word": "to",
+   "start": 85.58,
+   "end": 86.16
+  },
+  {
+   "word": "140.",
+   "start": 86.16,
+   "end": 86.84
+  },
+  {
+   "word": "At",
+   "start": 87.2,
+   "end": 87.32
+  },
+  {
+   "word": "145",
+   "start": 87.32,
+   "end": 88.22
+  },
+  {
+   "word": "knots,",
+   "start": 88.22,
+   "end": 88.52
+  },
+  {
+   "word": "with",
+   "start": 88.52,
+   "end": 88.8
+  },
+  {
+   "word": "takeoff",
+   "start": 88.8,
+   "end": 89.24
+  },
+  {
+   "word": "flaps",
+   "start": 89.24,
+   "end": 89.52
+  },
+  {
+   "word": "set,",
+   "start": 89.52,
+   "end": 89.86
+  },
+  {
+   "word": "the",
+   "start": 90.12,
+   "end": 90.18
+  },
+  {
+   "word": "pilot",
+   "start": 90.18,
+   "end": 90.46
+  },
+  {
+   "word": "rotates",
+   "start": 90.46,
+   "end": 90.92
+  },
+  {
+   "word": "and",
+   "start": 90.92,
+   "end": 91.46
+  },
+  {
+   "word": "the",
+   "start": 91.46,
+   "end": 91.56
+  },
+  {
+   "word": "wing",
+   "start": 91.56,
+   "end": 91.74
+  },
+  {
+   "word": "finally",
+   "start": 91.74,
+   "end": 92.14
+  },
+  {
+   "word": "lifts",
+   "start": 92.14,
+   "end": 92.48
+  },
+  {
+   "word": "79",
+   "start": 92.48,
+   "end": 93.1
+  },
+  {
+   "word": "tonnes",
+   "start": 93.1,
+   "end": 93.42
+  },
+  {
+   "word": "off",
+   "start": 93.42,
+   "end": 93.78
+  },
+  {
+   "word": "the",
+   "start": 93.78,
+   "end": 93.92
+  },
+  {
+   "word": "runway.",
+   "start": 93.92,
+   "end": 94.18
+  },
+  {
+   "word": "Hours",
+   "start": 94.6,
+   "end": 94.86
+  },
+  {
+   "word": "later,",
+   "start": 94.86,
+   "end": 95.14
+  },
+  {
+   "word": "at",
+   "start": 95.14,
+   "end": 95.38
+  },
+  {
+   "word": "35,000",
+   "start": 95.38,
+   "end": 96.28
+  },
+  {
+   "word": "feet,",
+   "start": 96.28,
+   "end": 96.56
+  },
+  {
+   "word": "the",
+   "start": 96.88,
+   "end": 96.94
+  },
+  {
+   "word": "same",
+   "start": 96.94,
+   "end": 97.16
+  },
+  {
+   "word": "wing",
+   "start": 97.16,
+   "end": 97.42
+  },
+  {
+   "word": "cruises",
+   "start": 97.42,
+   "end": 97.9
+  },
+  {
+   "word": "at",
+   "start": 97.9,
+   "end": 98.06
+  },
+  {
+   "word": "Mach",
+   "start": 98.06,
+   "end": 98.28
+  },
+  {
+   "word": "0.78",
+   "start": 98.28,
+   "end": 99.48
+  },
+  {
+   "word": "thin",
+   "start": 99.92,
+   "end": 100.26
+  },
+  {
+   "word": "air,",
+   "start": 100.26,
+   "end": 100.58
+  },
+  {
+   "word": "high",
+   "start": 100.7,
+   "end": 100.94
+  },
+  {
+   "word": "speed,",
+   "start": 100.94,
+   "end": 101.24
+  },
+  {
+   "word": "lift",
+   "start": 101.56,
+   "end": 101.74
+  },
+  {
+   "word": "all",
+   "start": 101.74,
+   "end": 101.98
+  },
+  {
+   "word": "but",
+   "start": 101.98,
+   "end": 102.14
+  },
+  {
+   "word": "equal",
+   "start": 102.14,
+   "end": 102.4
+  },
+  {
+   "word": "to",
+   "start": 102.4,
+   "end": 102.6
+  },
+  {
+   "word": "weight.",
+   "start": 102.6,
+   "end": 102.86
+  }
+ ],
+ "chunks": [
+  {
+   "text": "A 79-tonne airliner",
+   "sentence": 1,
+   "startMs": 0,
+   "endMs": 1540
+  },
+  {
+   "text": "hangs in thin",
+   "sentence": 1,
+   "startMs": 1540,
+   "endMs": 2400
+  },
+  {
+   "text": "air at 35,000",
+   "sentence": 1,
+   "startMs": 2400,
+   "endMs": 3940
+  },
+  {
+   "text": "feet, and nothing",
+   "sentence": 1,
+   "startMs": 3940,
+   "endMs": 4960
+  },
+  {
+   "text": "visible holds",
+   "sentence": 1,
+   "startMs": 4960,
+   "endMs": 5780
+  },
+  {
+   "text": "it up. Four forces",
+   "sentence": 1,
+   "startMs": 5780,
+   "endMs": 6860
+  },
+  {
+   "text": "share the job",
+   "sentence": 1,
+   "startMs": 6860,
+   "endMs": 7720
+  },
+  {
+   "text": "in balance lift",
+   "sentence": 1,
+   "startMs": 7880,
+   "endMs": 8940
+  },
+  {
+   "text": "all but equals",
+   "sentence": 1,
+   "startMs": 8940,
+   "endMs": 9720
+  },
+  {
+   "text": "weight, thrust equals",
+   "sentence": 1,
+   "startMs": 9720,
+   "endMs": 11060
+  },
+  {
+   "text": "drag and this",
+   "sentence": 1,
+   "startMs": 11060,
+   "endMs": 12140
+  },
+  {
+   "text": "wing section",
+   "sentence": 1,
+   "startMs": 12140,
+   "endMs": 12760
+  },
+  {
+   "text": "is where the first",
+   "sentence": 1,
+   "startMs": 12760,
+   "endMs": 13540
+  },
+  {
+   "text": "half of that",
+   "sentence": 1,
+   "startMs": 13540,
+   "endMs": 14140
+  },
+  {
+   "text": "deal is made.",
+   "sentence": 1,
+   "startMs": 14140,
+   "endMs": 14920
+  },
+  {
+   "text": "Cut the wing",
+   "sentence": 2,
+   "startMs": 15200,
+   "endMs": 15660
+  },
+  {
+   "text": "open and you",
+   "sentence": 2,
+   "startMs": 15660,
+   "endMs": 16340
+  },
+  {
+   "text": "find an airfoil:",
+   "sentence": 2,
+   "startMs": 16340,
+   "endMs": 17240
+  },
+  {
+   "text": "curved on top,",
+   "sentence": 2,
+   "startMs": 17480,
+   "endMs": 18300
+  },
+  {
+   "text": "nearly flat below.",
+   "sentence": 2,
+   "startMs": 18300,
+   "endMs": 19340
+  },
+  {
+   "text": "Air racing over",
+   "sentence": 2,
+   "startMs": 19820,
+   "endMs": 20560
+  },
+  {
+   "text": "the top speeds",
+   "sentence": 2,
+   "startMs": 20560,
+   "endMs": 21260
+  },
+  {
+   "text": "up and its",
+   "sentence": 2,
+   "startMs": 21260,
+   "endMs": 21780
+  },
+  {
+   "text": "pressure drops,",
+   "sentence": 2,
+   "startMs": 21780,
+   "endMs": 22500
+  },
+  {
+   "text": "while slower air",
+   "sentence": 2,
+   "startMs": 22820,
+   "endMs": 23620
+  },
+  {
+   "text": "below pushes up",
+   "sentence": 2,
+   "startMs": 23620,
+   "endMs": 24560
+  },
+  {
+   "text": "the wing",
+   "sentence": 2,
+   "startMs": 24780,
+   "endMs": 25080
+  },
+  {
+   "text": "is a lever that",
+   "sentence": 2,
+   "startMs": 25080,
+   "endMs": 25800
+  },
+  {
+   "text": "bends a river",
+   "sentence": 2,
+   "startMs": 25800,
+   "endMs": 26520
+  },
+  {
+   "text": "of air downward.",
+   "sentence": 2,
+   "startMs": 26520,
+   "endMs": 27400
+  },
+  {
+   "text": "One equation runs",
+   "sentence": 3,
+   "startMs": 27400,
+   "endMs": 28620
+  },
+  {
+   "text": "every airplane ever",
+   "sentence": 3,
+   "startMs": 28620,
+   "endMs": 29660
+  },
+  {
+   "text": "built: lift equals",
+   "sentence": 3,
+   "startMs": 29660,
+   "endMs": 30840
+  },
+  {
+   "text": "half the air",
+   "sentence": 3,
+   "startMs": 30840,
+   "endMs": 31440
+  },
+  {
+   "text": "density, times speed",
+   "sentence": 3,
+   "startMs": 31440,
+   "endMs": 32900
+  },
+  {
+   "text": "squared, times wing",
+   "sentence": 3,
+   "startMs": 32900,
+   "endMs": 34140
+  },
+  {
+   "text": "area, times",
+   "sentence": 3,
+   "startMs": 34140,
+   "endMs": 35040
+  },
+  {
+   "text": "a lift coefficient.",
+   "sentence": 3,
+   "startMs": 35040,
+   "endMs": 36000
+  },
+  {
+   "text": "Double the speed",
+   "sentence": 3,
+   "startMs": 36360,
+   "endMs": 37120
+  },
+  {
+   "text": "and lift quadruples",
+   "sentence": 3,
+   "startMs": 37120,
+   "endMs": 38100
+  },
+  {
+   "text": "that square",
+   "sentence": 3,
+   "startMs": 38460,
+   "endMs": 38900
+  },
+  {
+   "text": "is why takeoff speed",
+   "sentence": 3,
+   "startMs": 38900,
+   "endMs": 40120
+  },
+  {
+   "text": "matters so much.",
+   "sentence": 3,
+   "startMs": 40120,
+   "endMs": 41200
+  },
+  {
+   "text": "Tilt the wing",
+   "sentence": 4,
+   "startMs": 41480,
+   "endMs": 42180
+  },
+  {
+   "text": "and the lift",
+   "sentence": 4,
+   "startMs": 42180,
+   "endMs": 42720
+  },
+  {
+   "text": "coefficient climbs about",
+   "sentence": 4,
+   "startMs": 42720,
+   "endMs": 43940
+  },
+  {
+   "text": "a tenth",
+   "sentence": 4,
+   "startMs": 43940,
+   "endMs": 44340
+  },
+  {
+   "text": "for every degree",
+   "sentence": 4,
+   "startMs": 44340,
+   "endMs": 45100
+  },
+  {
+   "text": "of angle of attack.",
+   "sentence": 4,
+   "startMs": 45100,
+   "endMs": 46100
+  },
+  {
+   "text": "At fourteen degrees",
+   "sentence": 4,
+   "startMs": 46380,
+   "endMs": 47180
+  },
+  {
+   "text": "this wing makes",
+   "sentence": 4,
+   "startMs": 47180,
+   "endMs": 48060
+  },
+  {
+   "text": "twice the lift",
+   "sentence": 4,
+   "startMs": 48060,
+   "endMs": 48780
+  },
+  {
+   "text": "it made at",
+   "sentence": 4,
+   "startMs": 48780,
+   "endMs": 49240
+  },
+  {
+   "text": "six same speed,",
+   "sentence": 4,
+   "startMs": 49240,
+   "endMs": 50720
+  },
+  {
+   "text": "same wing,",
+   "sentence": 4,
+   "startMs": 51080,
+   "endMs": 51700
+  },
+  {
+   "text": "just a steeper",
+   "sentence": 4,
+   "startMs": 52040,
+   "endMs": 52700
+  },
+  {
+   "text": "bite of air.",
+   "sentence": 4,
+   "startMs": 52700,
+   "endMs": 53360
+  },
+  {
+   "text": "Past about sixteen",
+   "sentence": 5,
+   "startMs": 53680,
+   "endMs": 54540
+  },
+  {
+   "text": "degrees the air",
+   "sentence": 5,
+   "startMs": 54540,
+   "endMs": 55560
+  },
+  {
+   "text": "can no longer",
+   "sentence": 5,
+   "startMs": 55560,
+   "endMs": 56180
+  },
+  {
+   "text": "follow the curve.",
+   "sentence": 5,
+   "startMs": 56180,
+   "endMs": 57020
+  },
+  {
+   "text": "It breaks away",
+   "sentence": 5,
+   "startMs": 57020,
+   "endMs": 57980
+  },
+  {
+   "text": "from the top",
+   "sentence": 5,
+   "startMs": 57980,
+   "endMs": 58620
+  },
+  {
+   "text": "of the wing,",
+   "sentence": 5,
+   "startMs": 58620,
+   "endMs": 59080
+  },
+  {
+   "text": "lift collapses",
+   "sentence": 5,
+   "startMs": 59400,
+   "endMs": 60140
+  },
+  {
+   "text": "and drag surges",
+   "sentence": 5,
+   "startMs": 60140,
+   "endMs": 61340
+  },
+  {
+   "text": "the wing stalls.",
+   "sentence": 5,
+   "startMs": 61720,
+   "endMs": 62400
+  },
+  {
+   "text": "It is never",
+   "sentence": 5,
+   "startMs": 63020,
+   "endMs": 63480
+  },
+  {
+   "text": "about speed;",
+   "sentence": 5,
+   "startMs": 63480,
+   "endMs": 64180
+  },
+  {
+   "text": "it is always about",
+   "sentence": 5,
+   "startMs": 64580,
+   "endMs": 65360
+  },
+  {
+   "text": "the angle.",
+   "sentence": 5,
+   "startMs": 65360,
+   "endMs": 65880
+  },
+  {
+   "text": "Landing is",
+   "sentence": 6,
+   "startMs": 66200,
+   "endMs": 66720
+  },
+  {
+   "text": "the hard part: too",
+   "sentence": 6,
+   "startMs": 66720,
+   "endMs": 67800
+  },
+  {
+   "text": "slow and",
+   "sentence": 6,
+   "startMs": 67800,
+   "endMs": 68440
+  },
+  {
+   "text": "the wing stalls.",
+   "sentence": 6,
+   "startMs": 68440,
+   "endMs": 69080
+  },
+  {
+   "text": "Switch to Landing",
+   "sentence": 6,
+   "startMs": 69600,
+   "endMs": 70260
+  },
+  {
+   "text": "below and watch",
+   "sentence": 6,
+   "startMs": 70260,
+   "endMs": 71140
+  },
+  {
+   "text": "the trailing edge",
+   "sentence": 6,
+   "startMs": 71140,
+   "endMs": 71920
+  },
+  {
+   "text": "fold down flaps",
+   "sentence": 6,
+   "startMs": 71920,
+   "endMs": 73320
+  },
+  {
+   "text": "add camber,",
+   "sentence": 6,
+   "startMs": 73320,
+   "endMs": 74080
+  },
+  {
+   "text": "the maximum lift",
+   "sentence": 6,
+   "startMs": 74340,
+   "endMs": 75140
+  },
+  {
+   "text": "coefficient jumps",
+   "sentence": 6,
+   "startMs": 75140,
+   "endMs": 76200
+  },
+  {
+   "text": "from 1.8 to 2.8,",
+   "sentence": 6,
+   "startMs": 76200,
+   "endMs": 78100
+  },
+  {
+   "text": "and the stall",
+   "sentence": 6,
+   "startMs": 78100,
+   "endMs": 78820
+  },
+  {
+   "text": "speed falls",
+   "sentence": 6,
+   "startMs": 78820,
+   "endMs": 79640
+  },
+  {
+   "text": "to about 107 knots.",
+   "sentence": 6,
+   "startMs": 79640,
+   "endMs": 81440
+  },
+  {
+   "text": "That is why",
+   "sentence": 6,
+   "startMs": 81440,
+   "endMs": 82220
+  },
+  {
+   "text": "a 737 crosses",
+   "sentence": 6,
+   "startMs": 82220,
+   "endMs": 84040
+  },
+  {
+   "text": "the threshold at",
+   "sentence": 6,
+   "startMs": 84040,
+   "endMs": 84920
+  },
+  {
+   "text": "135 to 140.",
+   "sentence": 6,
+   "startMs": 84920,
+   "endMs": 86840
+  },
+  {
+   "text": "At 145 knots,",
+   "sentence": 7,
+   "startMs": 87200,
+   "endMs": 88520
+  },
+  {
+   "text": "with takeoff flaps",
+   "sentence": 7,
+   "startMs": 88520,
+   "endMs": 89520
+  },
+  {
+   "text": "set, the pilot",
+   "sentence": 7,
+   "startMs": 89520,
+   "endMs": 90460
+  },
+  {
+   "text": "rotates and",
+   "sentence": 7,
+   "startMs": 90460,
+   "endMs": 91460
+  },
+  {
+   "text": "the wing finally lifts",
+   "sentence": 7,
+   "startMs": 91460,
+   "endMs": 92480
+  },
+  {
+   "text": "79 tonnes off",
+   "sentence": 7,
+   "startMs": 92480,
+   "endMs": 93780
+  },
+  {
+   "text": "the runway.",
+   "sentence": 7,
+   "startMs": 93780,
+   "endMs": 94180
+  },
+  {
+   "text": "Hours later,",
+   "sentence": 7,
+   "startMs": 94600,
+   "endMs": 95140
+  },
+  {
+   "text": "at 35,000 feet,",
+   "sentence": 7,
+   "startMs": 95140,
+   "endMs": 96560
+  },
+  {
+   "text": "the same wing",
+   "sentence": 7,
+   "startMs": 96880,
+   "endMs": 97420
+  },
+  {
+   "text": "cruises at Mach",
+   "sentence": 7,
+   "startMs": 97420,
+   "endMs": 98280
+  },
+  {
+   "text": "0.78 thin air,",
+   "sentence": 7,
+   "startMs": 98280,
+   "endMs": 100580
+  },
+  {
+   "text": "high speed,",
+   "sentence": 7,
+   "startMs": 100700,
+   "endMs": 101240
+  },
+  {
+   "text": "lift all but",
+   "sentence": 7,
+   "startMs": 101560,
+   "endMs": 102140
+  },
+  {
+   "text": "equal to weight.",
+   "sentence": 7,
+   "startMs": 102140,
+   "endMs": 102860
+  }
+ ],
+ "sentenceBounds": [
+  [
+   0.0,
+   14.92
+  ],
+  [
+   15.2,
+   27.4
+  ],
+  [
+   27.4,
+   41.2
+  ],
+  [
+   41.48,
+   53.36
+  ],
+  [
+   53.68,
+   65.88
+  ],
+  [
+   66.2,
+   86.84
+  ],
+  [
+   87.2,
+   102.86
+  ]
+ ],
+ "clipBounds": [
+  [
+   0.0,
+   14.92
+  ],
+  [
+   15.2,
+   27.4
+  ],
+  [
+   27.4,
+   41.2
+  ],
+  [
+   41.48,
+   53.36
+  ],
+  [
+   53.68,
+   65.88
+  ],
+  [
+   66.2,
+   86.84
+  ],
+  [
+   87.2,
+   102.86
+  ]
+ ],
+ "cutAt": 103.0,
+ "cutSentence": "Open Tune below and fly it yourself."
+}
