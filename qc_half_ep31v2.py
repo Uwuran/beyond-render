@@ -13,7 +13,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else "/tmp/ep31v2-qc-half.mp4"
-OUT = ".qc-ep31v2/half"
+OUT = sys.argv[2] if len(sys.argv) > 2 else ".qc-ep31v2/half"
 os.makedirs(OUT, exist_ok=True)
 os.makedirs(f"{OUT}/stills1fps", exist_ok=True)
 
