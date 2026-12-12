@@ -16,7 +16,10 @@ import numpy as np
 from scipy.io import wavfile
 
 FINAL = sys.argv[1]
-MIX = sys.argv[2] if len(sys.argv) > 2 else "public/sfx-ep33/mix-final.wav"
+# DEFAULT IS mix-orig.wav (the true caption reference). Comparing the final
+# against mix-final.wav measures the atempo itself plus the padding — NOT
+# caption drift (that mistake cost Ep33 render run 2).
+MIX = sys.argv[2] if len(sys.argv) > 2 else "public/sfx-ep33/mix-orig.wav"
 TOK = "src/tokens-ep33.json"
 
 toks = json.load(open(TOK))
@@ -24,7 +27,9 @@ SB = [(s[0], s[1]) for s in toks["sentenceBounds"]]
 WORDS = toks["alignedWords"]
 
 def wordAt(w, sent=None):
-    cands = [x for x in WORDS if x["word"].strip(".,?!").lower() == w.lower()]
+    def norm(s):
+        return s.strip(".,?!'\"").lower().replace("'s", "")
+    cands = [x for x in WORDS if norm(x["word"]) == w.lower()]
     if sent is not None:
         cands = [x for x in cands if SB[sent][0] - 0.1 <= x["start"] <= SB[sent][1] + 0.1]
     assert cands, f"word {w!r} not found"

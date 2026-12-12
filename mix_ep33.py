@@ -23,11 +23,20 @@ from scipy.io import wavfile
 VR = "public/voice-ep33"
 D = "public/sfx-ep33"
 TOK = "src/tokens-ep33.json"
-# v3: render run 1 (48963282641) stretched the audio by R=1.0126 (residual
-# lag slope 0.00485 s/s on top of the 1.00766 pre-compensation; max lag
-# 0.363 s). New factor = 1.00766 * 1.00485 = 1.01255. Rate-only fix; the
-# ~0.03 s constant offset stays and is inside the 0.05 s gate.
-ATEMPO = 1.01255
+# v4: the drift mechanism is now PROVEN, not a rate guess. Every .ts chunk
+# carries audio exactly 2,176 samples (0.045333 s) longer than its video
+# (2,048 encoder-delay samples + AAC-frame boundary pad); 8 chunks concat
+# to 8 x 0.045333 = 0.363 s of audio lag at the end. The atempo factor must
+# therefore cancel padding/DUR, NOT copy Ep32's 1.00766 (same 0.363 s
+# padding over a 54 s video = 0.67%, but over Ep33's 72 s it is only
+# 0.50% — 1.00766 OVER-corrects, run 1 true caption drift -0.149 s).
+# Fit from run 1 (final vs mix-ORIG, the true caption reference):
+# pad rate c = 0.363/72 = 0.005037 -> ATEMPO = 1/(1-c) = 1.00506.
+# Expected residual: stepwise +-0.023 s around zero, max ~0.045 s
+# (the within-chunk swing is fixed by the 2,048-sample chunk constant;
+# a single-chunk render or a combine-side audio trim would remove it
+# entirely — noted for a future pipeline decision, NOT changed here).
+ATEMPO = 1.00506
 
 toks = json.load(open(TOK))
 SB = [(s[0], s[1]) for s in toks["sentenceBounds"]]
