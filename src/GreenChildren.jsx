@@ -30,7 +30,7 @@ import TOKENS from './tokens-ep33.json';
 // LOOP-BACK: B12 returns to the p01 field (p12, same pit/house, empty).
 const SB = TOKENS.sentenceBounds; // [[start,end] x14] seconds
 const F = (sec) => Math.round(sec * 30);
-export const EP33_FRAMES = 2156; // (lastEnd 70.06 + 1.8) * 30 = 2155.8 → 2156; VO 70.27 s, natural Charon pace ~133 wpm
+export const EP33_FRAMES = 1875; // (lastEnd 60.70 + 1.8) * 30 = 1875; ElevenLabs Jay VO 61.04 s, pace ~153 wpm (Charon take was 2156 frames — superseded 2026-12-12)
 const TOTAL = EP33_FRAMES;
 const FONT = "'Montserrat', Arial, Helvetica, sans-serif";
 const SERIF = "'SourceSerif', Georgia, serif";

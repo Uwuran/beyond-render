@@ -1,1558 +1,1558 @@
 {
- "totalSec": 70.06,
+ "totalSec": 60.7,
  "transcript": "In a medieval field, harvesters found two children. Their skin was green. Woolpit, Suffolk named for its wolf traps. A brother and sister. Strange clothes. A language no one knew. They were taken to Sir Richard de Calne's manor. For days, they refused all food. Then broad beans arrived and they ate with joy. Beans were all they would eat. The boy was sickly. He died soon after. The girl survived. She learned to eat, and to speak and the green slowly left her skin. Then she spoke of home: a land where the sun never shone St Martin's Land. Two medieval chroniclers wrote it down, independently Newburgh and Coggeshall. Historians see another answer: Fornham St Martin, two miles away and chlorosis, where iron deficiency turns skin green. Food gave her color back. The green was never magic. It was starvation. But why did they wander into that field? What do you think they were?",
  "words": [
   {
    "word": "In",
    "start": 0.0,
-   "end": 0.14
+   "end": 0.16
   },
   {
    "word": "a",
-   "start": 0.14,
-   "end": 0.22
+   "start": 0.16,
+   "end": 0.24
   },
   {
    "word": "medieval",
-   "start": 0.22,
-   "end": 0.66
+   "start": 0.24,
+   "end": 0.58
   },
   {
    "word": "field,",
-   "start": 0.66,
-   "end": 1.3
+   "start": 0.58,
+   "end": 1.14
   },
   {
    "word": "harvesters",
-   "start": 1.7,
-   "end": 2.26
+   "start": 1.54,
+   "end": 1.94
   },
   {
    "word": "found",
-   "start": 2.26,
-   "end": 2.54
+   "start": 1.94,
+   "end": 2.22
   },
   {
    "word": "two",
-   "start": 2.54,
-   "end": 2.94
+   "start": 2.22,
+   "end": 2.62
   },
   {
    "word": "children.",
-   "start": 2.94,
-   "end": 3.44
+   "start": 2.62,
+   "end": 3.1
   },
   {
    "word": "Their",
-   "start": 4.24,
-   "end": 4.34
+   "start": 3.76,
+   "end": 3.84
   },
   {
    "word": "skin",
-   "start": 4.34,
+   "start": 3.84,
+   "end": 4.14
+  },
+  {
+   "word": "was",
+   "start": 4.14,
+   "end": 4.4
+  },
+  {
+   "word": "green.",
+   "start": 4.4,
    "end": 4.76
   },
   {
-   "word": "was",
-   "start": 4.76,
-   "end": 5.36
-  },
-  {
-   "word": "green.",
-   "start": 5.36,
-   "end": 5.82
-  },
-  {
    "word": "Woolpit,",
-   "start": 6.5,
-   "end": 6.94
+   "start": 5.7,
+   "end": 5.98
   },
   {
    "word": "Suffolk",
-   "start": 7.52,
-   "end": 7.8
+   "start": 6.46,
+   "end": 6.9
   },
   {
    "word": "named",
-   "start": 8.46,
-   "end": 8.74
+   "start": 7.46,
+   "end": 7.6
   },
   {
    "word": "for",
-   "start": 8.74,
-   "end": 9.02
+   "start": 7.6,
+   "end": 7.86
   },
   {
    "word": "its",
-   "start": 9.02,
-   "end": 9.26
+   "start": 7.86,
+   "end": 8.04
   },
   {
    "word": "wolf",
-   "start": 9.26,
-   "end": 9.52
+   "start": 8.04,
+   "end": 8.26
   },
   {
    "word": "traps.",
-   "start": 9.52,
-   "end": 9.88
+   "start": 8.26,
+   "end": 8.52
   },
   {
    "word": "A",
-   "start": 10.38,
-   "end": 10.46
+   "start": 9.3,
+   "end": 9.38
   },
   {
    "word": "brother",
-   "start": 10.46,
-   "end": 10.78
+   "start": 9.38,
+   "end": 9.64
   },
   {
    "word": "and",
-   "start": 10.78,
-   "end": 11.18
+   "start": 9.64,
+   "end": 9.9
   },
   {
    "word": "sister.",
-   "start": 11.18,
-   "end": 11.64
+   "start": 9.9,
+   "end": 10.32
   },
   {
    "word": "Strange",
-   "start": 12.28,
-   "end": 12.74
+   "start": 10.92,
+   "end": 11.34
   },
   {
    "word": "clothes.",
-   "start": 12.74,
-   "end": 13.1
+   "start": 11.34,
+   "end": 11.64
   },
   {
    "word": "A",
-   "start": 13.76,
-   "end": 13.84
+   "start": 12.38,
+   "end": 12.46
   },
   {
    "word": "language",
-   "start": 13.84,
-   "end": 14.34
+   "start": 12.46,
+   "end": 12.8
   },
   {
    "word": "no",
-   "start": 14.34,
-   "end": 14.76
+   "start": 12.8,
+   "end": 13.16
   },
   {
    "word": "one",
-   "start": 14.76,
-   "end": 15.0
+   "start": 13.16,
+   "end": 13.32
   },
   {
    "word": "knew.",
-   "start": 15.0,
-   "end": 15.3
+   "start": 13.32,
+   "end": 13.62
   },
   {
    "word": "They",
-   "start": 15.72,
-   "end": 15.84
+   "start": 14.28,
+   "end": 14.42
   },
   {
    "word": "were",
-   "start": 15.84,
-   "end": 15.98
+   "start": 14.42,
+   "end": 14.52
   },
   {
    "word": "taken",
-   "start": 15.98,
-   "end": 16.3
+   "start": 14.52,
+   "end": 14.8
   },
   {
    "word": "to",
-   "start": 16.3,
-   "end": 16.6
+   "start": 14.8,
+   "end": 15.02
   },
   {
    "word": "Sir",
-   "start": 16.6,
-   "end": 16.8
+   "start": 15.02,
+   "end": 15.2
   },
   {
    "word": "Richard",
-   "start": 16.8,
-   "end": 17.1
+   "start": 15.2,
+   "end": 15.44
   },
   {
    "word": "de",
-   "start": 17.1,
-   "end": 17.38
+   "start": 15.44,
+   "end": 16.1
   },
   {
    "word": "Calne's",
-   "start": 17.38,
-   "end": 17.98
+   "start": 15.44,
+   "end": 16.1
   },
   {
    "word": "manor.",
-   "start": 17.98,
-   "end": 18.2
+   "start": 16.1,
+   "end": 16.36
   },
   {
    "word": "For",
-   "start": 18.68,
-   "end": 18.76
+   "start": 16.98,
+   "end": 17.06
   },
   {
    "word": "days,",
-   "start": 18.76,
-   "end": 19.2
+   "start": 17.06,
+   "end": 17.38
   },
   {
    "word": "they",
-   "start": 19.58,
-   "end": 19.76
+   "start": 17.38,
+   "end": 17.72
   },
   {
    "word": "refused",
-   "start": 19.76,
-   "end": 20.26
+   "start": 17.72,
+   "end": 18.04
   },
   {
    "word": "all",
-   "start": 20.26,
-   "end": 20.8
+   "start": 18.04,
+   "end": 18.5
   },
   {
    "word": "food.",
-   "start": 20.8,
-   "end": 21.26
+   "start": 18.5,
+   "end": 18.88
   },
   {
    "word": "Then",
-   "start": 21.7,
-   "end": 22.04
+   "start": 19.52,
+   "end": 19.74
   },
   {
    "word": "broad",
-   "start": 22.28,
-   "end": 22.6
+   "start": 19.74,
+   "end": 20.1
   },
   {
    "word": "beans",
-   "start": 22.6,
-   "end": 22.86
+   "start": 20.1,
+   "end": 20.32
   },
   {
    "word": "arrived",
-   "start": 22.86,
-   "end": 23.26
+   "start": 20.32,
+   "end": 20.7
   },
   {
    "word": "and",
-   "start": 23.26,
-   "end": 23.88
+   "start": 20.7,
+   "end": 21.24
   },
   {
    "word": "they",
-   "start": 23.88,
-   "end": 24.12
+   "start": 21.24,
+   "end": 21.36
   },
   {
    "word": "ate",
-   "start": 24.12,
-   "end": 24.44
+   "start": 21.36,
+   "end": 21.6
   },
   {
    "word": "with",
-   "start": 24.44,
-   "end": 24.76
+   "start": 21.6,
+   "end": 21.84
   },
   {
    "word": "joy.",
-   "start": 24.76,
-   "end": 25.16
+   "start": 21.84,
+   "end": 22.2
   },
   {
    "word": "Beans",
-   "start": 25.8,
-   "end": 26.2
+   "start": 22.9,
+   "end": 23.18
   },
   {
    "word": "were",
-   "start": 26.2,
-   "end": 26.48
+   "start": 23.18,
+   "end": 23.32
   },
   {
    "word": "all",
-   "start": 26.48,
-   "end": 26.92
+   "start": 23.32,
+   "end": 23.62
   },
   {
    "word": "they",
-   "start": 26.92,
-   "end": 27.16
+   "start": 23.62,
+   "end": 23.78
   },
   {
    "word": "would",
-   "start": 27.16,
-   "end": 27.32
+   "start": 23.78,
+   "end": 23.94
   },
   {
    "word": "eat.",
-   "start": 27.32,
-   "end": 27.54
+   "start": 23.94,
+   "end": 24.1
   },
   {
    "word": "The",
-   "start": 27.98,
-   "end": 28.06
+   "start": 24.74,
+   "end": 24.86
   },
   {
    "word": "boy",
-   "start": 28.06,
-   "end": 28.42
+   "start": 24.86,
+   "end": 25.08
   },
   {
    "word": "was",
-   "start": 28.42,
-   "end": 28.7
+   "start": 25.08,
+   "end": 25.3
   },
   {
    "word": "sickly.",
-   "start": 28.7,
-   "end": 29.22
+   "start": 25.3,
+   "end": 25.74
   },
   {
    "word": "He",
-   "start": 29.66,
-   "end": 29.98
+   "start": 26.24,
+   "end": 26.32
   },
   {
    "word": "died",
-   "start": 29.98,
-   "end": 30.22
+   "start": 26.32,
+   "end": 26.54
   },
   {
    "word": "soon",
-   "start": 30.22,
-   "end": 30.6
+   "start": 26.54,
+   "end": 26.88
   },
   {
    "word": "after.",
-   "start": 30.6,
-   "end": 30.96
+   "start": 26.88,
+   "end": 27.24
   },
   {
    "word": "The",
-   "start": 31.66,
-   "end": 31.88
+   "start": 27.24,
+   "end": 27.88
   },
   {
    "word": "girl",
-   "start": 31.88,
-   "end": 32.08
+   "start": 27.88,
+   "end": 28.12
   },
   {
    "word": "survived.",
-   "start": 32.08,
-   "end": 32.74
+   "start": 28.12,
+   "end": 28.8
   },
   {
    "word": "She",
-   "start": 33.16,
-   "end": 33.28
+   "start": 29.28,
+   "end": 29.38
   },
   {
    "word": "learned",
-   "start": 33.28,
-   "end": 33.64
+   "start": 29.38,
+   "end": 29.56
   },
   {
    "word": "to",
-   "start": 33.64,
-   "end": 33.98
+   "start": 29.56,
+   "end": 29.74
   },
   {
    "word": "eat,",
-   "start": 33.98,
-   "end": 34.3
+   "start": 29.74,
+   "end": 29.94
   },
   {
    "word": "and",
-   "start": 34.3,
-   "end": 35.0
+   "start": 29.94,
+   "end": 30.36
   },
   {
    "word": "to",
-   "start": 35.0,
-   "end": 35.2
+   "start": 30.36,
+   "end": 30.5
   },
   {
    "word": "speak",
-   "start": 35.2,
-   "end": 35.58
+   "start": 30.5,
+   "end": 30.74
   },
   {
    "word": "and",
-   "start": 36.28,
-   "end": 36.36
+   "start": 30.74,
+   "end": 31.34
   },
   {
    "word": "the",
-   "start": 36.36,
-   "end": 36.46
+   "start": 31.34,
+   "end": 31.44
   },
   {
    "word": "green",
-   "start": 36.46,
-   "end": 36.76
+   "start": 31.44,
+   "end": 31.7
   },
   {
    "word": "slowly",
-   "start": 36.76,
-   "end": 37.52
+   "start": 31.7,
+   "end": 32.2
   },
   {
    "word": "left",
-   "start": 37.52,
-   "end": 37.94
+   "start": 32.2,
+   "end": 32.56
   },
   {
    "word": "her",
-   "start": 37.94,
-   "end": 38.26
+   "start": 32.56,
+   "end": 32.76
   },
   {
    "word": "skin.",
-   "start": 38.26,
-   "end": 38.58
+   "start": 32.76,
+   "end": 33.06
   },
   {
    "word": "Then",
-   "start": 38.98,
-   "end": 39.14
+   "start": 33.78,
+   "end": 33.9
   },
   {
    "word": "she",
-   "start": 39.14,
-   "end": 39.46
+   "start": 33.9,
+   "end": 34.06
   },
   {
    "word": "spoke",
-   "start": 39.46,
-   "end": 39.72
+   "start": 34.06,
+   "end": 34.3
   },
   {
    "word": "of",
-   "start": 39.72,
-   "end": 39.98
+   "start": 34.3,
+   "end": 34.54
   },
   {
    "word": "home:",
-   "start": 39.98,
-   "end": 40.3
+   "start": 34.54,
+   "end": 34.88
   },
   {
    "word": "a",
-   "start": 40.92,
-   "end": 41.04
+   "start": 35.34,
+   "end": 35.42
   },
   {
    "word": "land",
-   "start": 41.04,
-   "end": 41.3
+   "start": 35.42,
+   "end": 35.66
   },
   {
    "word": "where",
-   "start": 41.3,
-   "end": 41.56
+   "start": 35.66,
+   "end": 35.88
   },
   {
    "word": "the",
-   "start": 41.56,
-   "end": 41.7
+   "start": 35.88,
+   "end": 36.0
   },
   {
    "word": "sun",
-   "start": 41.7,
-   "end": 42.02
+   "start": 36.0,
+   "end": 36.28
   },
   {
    "word": "never",
-   "start": 42.02,
-   "end": 42.5
+   "start": 36.28,
+   "end": 36.66
   },
   {
    "word": "shone",
-   "start": 42.5,
-   "end": 43.02
+   "start": 36.66,
+   "end": 37.02
   },
   {
    "word": "St",
-   "start": 43.6,
-   "end": 43.7
+   "start": 37.6,
+   "end": 37.7
   },
   {
    "word": "Martin's",
-   "start": 43.84,
-   "end": 44.26
+   "start": 37.86,
+   "end": 38.28
   },
   {
    "word": "Land.",
-   "start": 44.26,
-   "end": 44.52
+   "start": 38.28,
+   "end": 38.5
   },
   {
    "word": "Two",
-   "start": 44.94,
-   "end": 45.14
+   "start": 39.12,
+   "end": 39.26
   },
   {
    "word": "medieval",
-   "start": 45.14,
-   "end": 45.64
+   "start": 39.26,
+   "end": 39.56
   },
   {
    "word": "chroniclers",
-   "start": 45.64,
-   "end": 46.58
+   "start": 39.56,
+   "end": 40.14
   },
   {
    "word": "wrote",
-   "start": 46.58,
-   "end": 46.78
+   "start": 40.14,
+   "end": 40.36
   },
   {
    "word": "it",
-   "start": 46.78,
-   "end": 46.9
+   "start": 40.36,
+   "end": 40.54
   },
   {
    "word": "down,",
-   "start": 46.9,
-   "end": 47.2
+   "start": 40.54,
+   "end": 40.8
   },
   {
    "word": "independently",
-   "start": 47.52,
-   "end": 48.16
+   "start": 40.8,
+   "end": 41.68
   },
   {
    "word": "Newburgh",
-   "start": 48.66,
-   "end": 49.0
+   "start": 42.26,
+   "end": 42.52
   },
   {
    "word": "and",
-   "start": 49.0,
-   "end": 49.4
+   "start": 42.52,
+   "end": 42.84
   },
   {
    "word": "Coggeshall.",
-   "start": 49.4,
-   "end": 49.94
+   "start": 42.84,
+   "end": 43.56
   },
   {
    "word": "Historians",
-   "start": 50.34,
-   "end": 50.98
+   "start": 44.0,
+   "end": 44.52
   },
   {
    "word": "see",
-   "start": 50.98,
-   "end": 51.28
+   "start": 44.52,
+   "end": 44.76
   },
   {
    "word": "another",
-   "start": 51.28,
-   "end": 51.72
+   "start": 44.76,
+   "end": 45.06
   },
   {
    "word": "answer:",
-   "start": 51.72,
-   "end": 52.22
+   "start": 45.06,
+   "end": 45.48
   },
   {
    "word": "Fornham",
-   "start": 52.88,
-   "end": 53.2
+   "start": 46.08,
+   "end": 46.3
   },
   {
    "word": "St",
-   "start": 53.2,
-   "end": 53.48
+   "start": 46.3,
+   "end": 46.54
   },
   {
    "word": "Martin,",
-   "start": 53.68,
-   "end": 53.96
+   "start": 46.7,
+   "end": 47.0
   },
   {
    "word": "two",
-   "start": 54.28,
-   "end": 54.46
+   "start": 47.2,
+   "end": 47.42
   },
   {
    "word": "miles",
-   "start": 54.46,
-   "end": 54.7
+   "start": 47.42,
+   "end": 47.66
   },
   {
    "word": "away",
-   "start": 54.7,
-   "end": 55.12
+   "start": 47.66,
+   "end": 48.04
   },
   {
    "word": "and",
-   "start": 55.68,
-   "end": 55.98
+   "start": 48.62,
+   "end": 48.7
   },
   {
    "word": "chlorosis,",
-   "start": 55.98,
-   "end": 56.72
+   "start": 48.7,
+   "end": 49.3
   },
   {
    "word": "where",
-   "start": 57.04,
-   "end": 57.3
+   "start": 49.3,
+   "end": 49.74
   },
   {
    "word": "iron",
-   "start": 57.3,
-   "end": 57.68
+   "start": 49.74,
+   "end": 50.04
   },
   {
    "word": "deficiency",
-   "start": 57.68,
-   "end": 58.32
+   "start": 50.04,
+   "end": 50.6
   },
   {
    "word": "turns",
-   "start": 58.32,
-   "end": 58.8
+   "start": 50.6,
+   "end": 50.94
   },
   {
    "word": "skin",
-   "start": 58.8,
-   "end": 59.22
+   "start": 50.94,
+   "end": 51.34
   },
   {
    "word": "green.",
-   "start": 59.22,
-   "end": 59.72
+   "start": 51.34,
+   "end": 51.72
   },
   {
    "word": "Food",
-   "start": 60.32,
-   "end": 60.54
+   "start": 52.3,
+   "end": 52.7
   },
   {
    "word": "gave",
-   "start": 60.54,
-   "end": 60.9
+   "start": 52.7,
+   "end": 52.94
   },
   {
    "word": "her",
-   "start": 60.9,
-   "end": 61.2
+   "start": 52.94,
+   "end": 53.16
   },
   {
    "word": "color",
-   "start": 61.2,
-   "end": 61.6
+   "start": 53.16,
+   "end": 53.42
   },
   {
    "word": "back.",
-   "start": 61.6,
-   "end": 61.9
+   "start": 53.42,
+   "end": 53.66
   },
   {
    "word": "The",
-   "start": 62.48,
-   "end": 62.62
+   "start": 54.2,
+   "end": 54.28
   },
   {
    "word": "green",
-   "start": 62.62,
-   "end": 62.86
+   "start": 54.28,
+   "end": 54.52
   },
   {
    "word": "was",
-   "start": 62.86,
-   "end": 63.12
+   "start": 54.52,
+   "end": 54.76
   },
   {
    "word": "never",
-   "start": 63.12,
-   "end": 63.42
+   "start": 54.76,
+   "end": 54.98
   },
   {
    "word": "magic.",
-   "start": 63.42,
-   "end": 63.9
+   "start": 54.98,
+   "end": 55.4
   },
   {
    "word": "It",
-   "start": 64.44,
-   "end": 64.54
+   "start": 55.88,
+   "end": 55.96
   },
   {
    "word": "was",
-   "start": 64.54,
-   "end": 64.68
+   "start": 55.96,
+   "end": 56.06
   },
   {
    "word": "starvation.",
-   "start": 64.68,
-   "end": 65.52
+   "start": 56.06,
+   "end": 56.68
   },
   {
    "word": "But",
-   "start": 65.96,
-   "end": 66.2
+   "start": 57.18,
+   "end": 57.36
   },
   {
    "word": "why",
-   "start": 66.2,
-   "end": 66.72
+   "start": 57.36,
+   "end": 57.7
   },
   {
    "word": "did",
-   "start": 66.72,
-   "end": 66.92
+   "start": 57.7,
+   "end": 57.82
   },
   {
    "word": "they",
-   "start": 66.92,
-   "end": 67.1
+   "start": 57.82,
+   "end": 57.96
   },
   {
    "word": "wander",
-   "start": 67.1,
-   "end": 67.56
+   "start": 57.96,
+   "end": 58.3
   },
   {
    "word": "into",
-   "start": 67.56,
-   "end": 67.86
+   "start": 58.3,
+   "end": 58.56
   },
   {
    "word": "that",
-   "start": 67.86,
-   "end": 68.04
+   "start": 58.56,
+   "end": 58.74
   },
   {
    "word": "field?",
-   "start": 68.04,
-   "end": 68.4
+   "start": 58.74,
+   "end": 59.14
   },
   {
    "word": "What",
-   "start": 69.06,
-   "end": 69.3
+   "start": 59.74,
+   "end": 59.88
   },
   {
    "word": "do",
-   "start": 69.3,
-   "end": 69.38
+   "start": 59.88,
+   "end": 60.0
   },
   {
    "word": "you",
-   "start": 69.38,
-   "end": 69.46
+   "start": 60.0,
+   "end": 60.08
   },
   {
    "word": "think",
-   "start": 69.46,
-   "end": 69.64
+   "start": 60.08,
+   "end": 60.26
   },
   {
    "word": "they",
-   "start": 69.64,
-   "end": 69.8
+   "start": 60.26,
+   "end": 60.44
   },
   {
    "word": "were?",
-   "start": 69.8,
-   "end": 70.06
+   "start": 60.44,
+   "end": 60.7
   }
  ],
  "alignedWords": [
   {
    "word": "In",
    "start": 0.0,
-   "end": 0.14
+   "end": 0.16
   },
   {
    "word": "a",
-   "start": 0.14,
-   "end": 0.22
+   "start": 0.16,
+   "end": 0.24
   },
   {
    "word": "medieval",
-   "start": 0.22,
-   "end": 0.66
+   "start": 0.24,
+   "end": 0.58
   },
   {
    "word": "field,",
-   "start": 0.66,
-   "end": 1.3
+   "start": 0.58,
+   "end": 1.14
   },
   {
    "word": "harvesters",
-   "start": 1.7,
-   "end": 2.26
+   "start": 1.54,
+   "end": 1.94
   },
   {
    "word": "found",
-   "start": 2.26,
-   "end": 2.54
+   "start": 1.94,
+   "end": 2.22
   },
   {
    "word": "two",
-   "start": 2.54,
-   "end": 2.94
+   "start": 2.22,
+   "end": 2.62
   },
   {
    "word": "children.",
-   "start": 2.94,
-   "end": 3.44
+   "start": 2.62,
+   "end": 3.1
   },
   {
    "word": "Their",
-   "start": 4.24,
-   "end": 4.34
+   "start": 3.76,
+   "end": 3.84
   },
   {
    "word": "skin",
-   "start": 4.34,
+   "start": 3.84,
+   "end": 4.14
+  },
+  {
+   "word": "was",
+   "start": 4.14,
+   "end": 4.4
+  },
+  {
+   "word": "green.",
+   "start": 4.4,
    "end": 4.76
   },
   {
-   "word": "was",
-   "start": 4.76,
-   "end": 5.36
-  },
-  {
-   "word": "green.",
-   "start": 5.36,
-   "end": 5.82
-  },
-  {
    "word": "Woolpit,",
-   "start": 6.5,
-   "end": 6.94
+   "start": 5.7,
+   "end": 5.98
   },
   {
    "word": "Suffolk",
-   "start": 7.52,
-   "end": 7.8
+   "start": 6.46,
+   "end": 6.9
   },
   {
    "word": "named",
-   "start": 8.46,
-   "end": 8.74
+   "start": 7.46,
+   "end": 7.6
   },
   {
    "word": "for",
-   "start": 8.74,
-   "end": 9.02
+   "start": 7.6,
+   "end": 7.86
   },
   {
    "word": "its",
-   "start": 9.02,
-   "end": 9.26
+   "start": 7.86,
+   "end": 8.04
   },
   {
    "word": "wolf",
-   "start": 9.26,
-   "end": 9.52
+   "start": 8.04,
+   "end": 8.26
   },
   {
    "word": "traps.",
-   "start": 9.52,
-   "end": 9.88
+   "start": 8.26,
+   "end": 8.52
   },
   {
    "word": "A",
-   "start": 10.38,
-   "end": 10.46
+   "start": 9.3,
+   "end": 9.38
   },
   {
    "word": "brother",
-   "start": 10.46,
-   "end": 10.78
+   "start": 9.38,
+   "end": 9.64
   },
   {
    "word": "and",
-   "start": 10.78,
-   "end": 11.18
+   "start": 9.64,
+   "end": 9.9
   },
   {
    "word": "sister.",
-   "start": 11.18,
-   "end": 11.64
+   "start": 9.9,
+   "end": 10.32
   },
   {
    "word": "Strange",
-   "start": 12.28,
-   "end": 12.74
+   "start": 10.92,
+   "end": 11.34
   },
   {
    "word": "clothes.",
-   "start": 12.74,
-   "end": 13.1
+   "start": 11.34,
+   "end": 11.64
   },
   {
    "word": "A",
-   "start": 13.76,
-   "end": 13.84
+   "start": 12.38,
+   "end": 12.46
   },
   {
    "word": "language",
-   "start": 13.84,
-   "end": 14.34
+   "start": 12.46,
+   "end": 12.8
   },
   {
    "word": "no",
-   "start": 14.34,
-   "end": 14.76
+   "start": 12.8,
+   "end": 13.16
   },
   {
    "word": "one",
-   "start": 14.76,
-   "end": 15.0
+   "start": 13.16,
+   "end": 13.32
   },
   {
    "word": "knew.",
-   "start": 15.0,
-   "end": 15.3
+   "start": 13.32,
+   "end": 13.62
   },
   {
    "word": "They",
-   "start": 15.72,
-   "end": 15.84
+   "start": 14.28,
+   "end": 14.42
   },
   {
    "word": "were",
-   "start": 15.84,
-   "end": 15.98
+   "start": 14.42,
+   "end": 14.52
   },
   {
    "word": "taken",
-   "start": 15.98,
-   "end": 16.3
+   "start": 14.52,
+   "end": 14.8
   },
   {
    "word": "to",
-   "start": 16.3,
-   "end": 16.6
+   "start": 14.8,
+   "end": 15.02
   },
   {
    "word": "Sir",
-   "start": 16.6,
-   "end": 16.8
+   "start": 15.02,
+   "end": 15.2
   },
   {
    "word": "Richard",
-   "start": 16.8,
-   "end": 17.1
+   "start": 15.2,
+   "end": 15.44
   },
   {
    "word": "de",
-   "start": 17.1,
-   "end": 17.38
+   "start": 15.44,
+   "end": 16.1
   },
   {
    "word": "Calne's",
-   "start": 17.38,
-   "end": 17.98
+   "start": 15.44,
+   "end": 16.1
   },
   {
    "word": "manor.",
-   "start": 17.98,
-   "end": 18.2
+   "start": 16.1,
+   "end": 16.36
   },
   {
    "word": "For",
-   "start": 18.68,
-   "end": 18.76
+   "start": 16.98,
+   "end": 17.06
   },
   {
    "word": "days,",
-   "start": 18.76,
-   "end": 19.2
+   "start": 17.06,
+   "end": 17.38
   },
   {
    "word": "they",
-   "start": 19.58,
-   "end": 19.76
+   "start": 17.38,
+   "end": 17.72
   },
   {
    "word": "refused",
-   "start": 19.76,
-   "end": 20.26
+   "start": 17.72,
+   "end": 18.04
   },
   {
    "word": "all",
-   "start": 20.26,
-   "end": 20.8
+   "start": 18.04,
+   "end": 18.5
   },
   {
    "word": "food.",
-   "start": 20.8,
-   "end": 21.26
+   "start": 18.5,
+   "end": 18.88
   },
   {
    "word": "Then",
-   "start": 21.7,
-   "end": 22.04
+   "start": 19.52,
+   "end": 19.74
   },
   {
    "word": "broad",
-   "start": 22.28,
-   "end": 22.6
+   "start": 19.74,
+   "end": 20.1
   },
   {
    "word": "beans",
-   "start": 22.6,
-   "end": 22.86
+   "start": 20.1,
+   "end": 20.32
   },
   {
    "word": "arrived",
-   "start": 22.86,
-   "end": 23.26
+   "start": 20.32,
+   "end": 20.7
   },
   {
    "word": "and",
-   "start": 23.26,
-   "end": 23.88
+   "start": 20.7,
+   "end": 21.24
   },
   {
    "word": "they",
-   "start": 23.88,
-   "end": 24.12
+   "start": 21.24,
+   "end": 21.36
   },
   {
    "word": "ate",
-   "start": 24.12,
-   "end": 24.44
+   "start": 21.36,
+   "end": 21.6
   },
   {
    "word": "with",
-   "start": 24.44,
-   "end": 24.76
+   "start": 21.6,
+   "end": 21.84
   },
   {
    "word": "joy.",
-   "start": 24.76,
-   "end": 25.16
+   "start": 21.84,
+   "end": 22.2
   },
   {
    "word": "Beans",
-   "start": 25.8,
-   "end": 26.2
+   "start": 22.9,
+   "end": 23.18
   },
   {
    "word": "were",
-   "start": 26.2,
-   "end": 26.48
+   "start": 23.18,
+   "end": 23.32
   },
   {
    "word": "all",
-   "start": 26.48,
-   "end": 26.92
+   "start": 23.32,
+   "end": 23.62
   },
   {
    "word": "they",
-   "start": 26.92,
-   "end": 27.16
+   "start": 23.62,
+   "end": 23.78
   },
   {
    "word": "would",
-   "start": 27.16,
-   "end": 27.32
+   "start": 23.78,
+   "end": 23.94
   },
   {
    "word": "eat.",
-   "start": 27.32,
-   "end": 27.54
+   "start": 23.94,
+   "end": 24.1
   },
   {
    "word": "The",
-   "start": 27.98,
-   "end": 28.06
+   "start": 24.74,
+   "end": 24.86
   },
   {
    "word": "boy",
-   "start": 28.06,
-   "end": 28.42
+   "start": 24.86,
+   "end": 25.08
   },
   {
    "word": "was",
-   "start": 28.42,
-   "end": 28.7
+   "start": 25.08,
+   "end": 25.3
   },
   {
    "word": "sickly.",
-   "start": 28.7,
-   "end": 29.22
+   "start": 25.3,
+   "end": 25.74
   },
   {
    "word": "He",
-   "start": 29.66,
-   "end": 29.98
+   "start": 26.24,
+   "end": 26.32
   },
   {
    "word": "died",
-   "start": 29.98,
-   "end": 30.22
+   "start": 26.32,
+   "end": 26.54
   },
   {
    "word": "soon",
-   "start": 30.22,
-   "end": 30.6
+   "start": 26.54,
+   "end": 26.88
   },
   {
    "word": "after.",
-   "start": 30.6,
-   "end": 30.96
+   "start": 26.88,
+   "end": 27.24
   },
   {
    "word": "The",
-   "start": 31.66,
-   "end": 31.88
+   "start": 27.24,
+   "end": 27.88
   },
   {
    "word": "girl",
-   "start": 31.88,
-   "end": 32.08
+   "start": 27.88,
+   "end": 28.12
   },
   {
    "word": "survived.",
-   "start": 32.08,
-   "end": 32.74
+   "start": 28.12,
+   "end": 28.8
   },
   {
    "word": "She",
-   "start": 33.16,
-   "end": 33.28
+   "start": 29.28,
+   "end": 29.38
   },
   {
    "word": "learned",
-   "start": 33.28,
-   "end": 33.64
+   "start": 29.38,
+   "end": 29.56
   },
   {
    "word": "to",
-   "start": 33.64,
-   "end": 33.98
+   "start": 29.56,
+   "end": 29.74
   },
   {
    "word": "eat,",
-   "start": 33.98,
-   "end": 34.3
+   "start": 29.74,
+   "end": 29.94
   },
   {
    "word": "and",
-   "start": 34.3,
-   "end": 35.0
+   "start": 29.94,
+   "end": 30.36
   },
   {
    "word": "to",
-   "start": 35.0,
-   "end": 35.2
+   "start": 30.36,
+   "end": 30.5
   },
   {
    "word": "speak",
-   "start": 35.2,
-   "end": 35.58
+   "start": 30.5,
+   "end": 30.74
   },
   {
    "word": "and",
-   "start": 36.28,
-   "end": 36.36
+   "start": 30.74,
+   "end": 31.34
   },
   {
    "word": "the",
-   "start": 36.36,
-   "end": 36.46
+   "start": 31.34,
+   "end": 31.44
   },
   {
    "word": "green",
-   "start": 36.46,
-   "end": 36.76
+   "start": 31.44,
+   "end": 31.7
   },
   {
    "word": "slowly",
-   "start": 36.76,
-   "end": 37.52
+   "start": 31.7,
+   "end": 32.2
   },
   {
    "word": "left",
-   "start": 37.52,
-   "end": 37.94
+   "start": 32.2,
+   "end": 32.56
   },
   {
    "word": "her",
-   "start": 37.94,
-   "end": 38.26
+   "start": 32.56,
+   "end": 32.76
   },
   {
    "word": "skin.",
-   "start": 38.26,
-   "end": 38.58
+   "start": 32.76,
+   "end": 33.06
   },
   {
    "word": "Then",
-   "start": 38.98,
-   "end": 39.14
+   "start": 33.78,
+   "end": 33.9
   },
   {
    "word": "she",
-   "start": 39.14,
-   "end": 39.46
+   "start": 33.9,
+   "end": 34.06
   },
   {
    "word": "spoke",
-   "start": 39.46,
-   "end": 39.72
+   "start": 34.06,
+   "end": 34.3
   },
   {
    "word": "of",
-   "start": 39.72,
-   "end": 39.98
+   "start": 34.3,
+   "end": 34.54
   },
   {
    "word": "home:",
-   "start": 39.98,
-   "end": 40.3
+   "start": 34.54,
+   "end": 34.88
   },
   {
    "word": "a",
-   "start": 40.92,
-   "end": 41.04
+   "start": 35.34,
+   "end": 35.42
   },
   {
    "word": "land",
-   "start": 41.04,
-   "end": 41.3
+   "start": 35.42,
+   "end": 35.66
   },
   {
    "word": "where",
-   "start": 41.3,
-   "end": 41.56
+   "start": 35.66,
+   "end": 35.88
   },
   {
    "word": "the",
-   "start": 41.56,
-   "end": 41.7
+   "start": 35.88,
+   "end": 36.0
   },
   {
    "word": "sun",
-   "start": 41.7,
-   "end": 42.02
+   "start": 36.0,
+   "end": 36.28
   },
   {
    "word": "never",
-   "start": 42.02,
-   "end": 42.5
+   "start": 36.28,
+   "end": 36.66
   },
   {
    "word": "shone",
-   "start": 42.5,
-   "end": 43.02
+   "start": 36.66,
+   "end": 37.02
   },
   {
    "word": "St",
-   "start": 43.6,
-   "end": 43.7
+   "start": 37.6,
+   "end": 37.7
   },
   {
    "word": "Martin's",
-   "start": 43.84,
-   "end": 44.26
+   "start": 37.86,
+   "end": 38.28
   },
   {
    "word": "Land.",
-   "start": 44.26,
-   "end": 44.52
+   "start": 38.28,
+   "end": 38.5
   },
   {
    "word": "Two",
-   "start": 44.94,
-   "end": 45.14
+   "start": 39.12,
+   "end": 39.26
   },
   {
    "word": "medieval",
-   "start": 45.14,
-   "end": 45.64
+   "start": 39.26,
+   "end": 39.56
   },
   {
    "word": "chroniclers",
-   "start": 45.64,
-   "end": 46.58
+   "start": 39.56,
+   "end": 40.14
   },
   {
    "word": "wrote",
-   "start": 46.58,
-   "end": 46.78
+   "start": 40.14,
+   "end": 40.36
   },
   {
    "word": "it",
-   "start": 46.78,
-   "end": 46.9
+   "start": 40.36,
+   "end": 40.54
   },
   {
    "word": "down,",
-   "start": 46.9,
-   "end": 47.2
+   "start": 40.54,
+   "end": 40.8
   },
   {
    "word": "independently",
-   "start": 47.52,
-   "end": 48.16
+   "start": 40.8,
+   "end": 41.68
   },
   {
    "word": "Newburgh",
-   "start": 48.66,
-   "end": 49.0
+   "start": 42.26,
+   "end": 42.52
   },
   {
    "word": "and",
-   "start": 49.0,
-   "end": 49.4
+   "start": 42.52,
+   "end": 42.84
   },
   {
    "word": "Coggeshall.",
-   "start": 49.4,
-   "end": 49.94
+   "start": 42.84,
+   "end": 43.56
   },
   {
    "word": "Historians",
-   "start": 50.34,
-   "end": 50.98
+   "start": 44.0,
+   "end": 44.52
   },
   {
    "word": "see",
-   "start": 50.98,
-   "end": 51.28
+   "start": 44.52,
+   "end": 44.76
   },
   {
    "word": "another",
-   "start": 51.28,
-   "end": 51.72
+   "start": 44.76,
+   "end": 45.06
   },
   {
    "word": "answer:",
-   "start": 51.72,
-   "end": 52.22
+   "start": 45.06,
+   "end": 45.48
   },
   {
    "word": "Fornham",
-   "start": 52.88,
-   "end": 53.2
+   "start": 46.08,
+   "end": 46.3
   },
   {
    "word": "St",
-   "start": 53.2,
-   "end": 53.48
+   "start": 46.3,
+   "end": 46.54
   },
   {
    "word": "Martin,",
-   "start": 53.68,
-   "end": 53.96
+   "start": 46.7,
+   "end": 47.0
   },
   {
    "word": "two",
-   "start": 54.28,
-   "end": 54.46
+   "start": 47.2,
+   "end": 47.42
   },
   {
    "word": "miles",
-   "start": 54.46,
-   "end": 54.7
+   "start": 47.42,
+   "end": 47.66
   },
   {
    "word": "away",
-   "start": 54.7,
-   "end": 55.12
+   "start": 47.66,
+   "end": 48.04
   },
   {
    "word": "and",
-   "start": 55.68,
-   "end": 55.98
+   "start": 48.62,
+   "end": 48.7
   },
   {
    "word": "chlorosis,",
-   "start": 55.98,
-   "end": 56.72
+   "start": 48.7,
+   "end": 49.3
   },
   {
    "word": "where",
-   "start": 57.04,
-   "end": 57.3
+   "start": 49.3,
+   "end": 49.74
   },
   {
    "word": "iron",
-   "start": 57.3,
-   "end": 57.68
+   "start": 49.74,
+   "end": 50.04
   },
   {
    "word": "deficiency",
-   "start": 57.68,
-   "end": 58.32
+   "start": 50.04,
+   "end": 50.6
   },
   {
    "word": "turns",
-   "start": 58.32,
-   "end": 58.8
+   "start": 50.6,
+   "end": 50.94
   },
   {
    "word": "skin",
-   "start": 58.8,
-   "end": 59.22
+   "start": 50.94,
+   "end": 51.34
   },
   {
    "word": "green.",
-   "start": 59.22,
-   "end": 59.72
+   "start": 51.34,
+   "end": 51.72
   },
   {
    "word": "Food",
-   "start": 60.32,
-   "end": 60.54
+   "start": 52.3,
+   "end": 52.7
   },
   {
    "word": "gave",
-   "start": 60.54,
-   "end": 60.9
+   "start": 52.7,
+   "end": 52.94
   },
   {
    "word": "her",
-   "start": 60.9,
-   "end": 61.2
+   "start": 52.94,
+   "end": 53.16
   },
   {
    "word": "color",
-   "start": 61.2,
-   "end": 61.6
+   "start": 53.16,
+   "end": 53.42
   },
   {
    "word": "back.",
-   "start": 61.6,
-   "end": 61.9
+   "start": 53.42,
+   "end": 53.66
   },
   {
    "word": "The",
-   "start": 62.48,
-   "end": 62.62
+   "start": 54.2,
+   "end": 54.28
   },
   {
    "word": "green",
-   "start": 62.62,
-   "end": 62.86
+   "start": 54.28,
+   "end": 54.52
   },
   {
    "word": "was",
-   "start": 62.86,
-   "end": 63.12
+   "start": 54.52,
+   "end": 54.76
   },
   {
    "word": "never",
-   "start": 63.12,
-   "end": 63.42
+   "start": 54.76,
+   "end": 54.98
   },
   {
    "word": "magic.",
-   "start": 63.42,
-   "end": 63.9
+   "start": 54.98,
+   "end": 55.4
   },
   {
    "word": "It",
-   "start": 64.44,
-   "end": 64.54
+   "start": 55.88,
+   "end": 55.96
   },
   {
    "word": "was",
-   "start": 64.54,
-   "end": 64.68
+   "start": 55.96,
+   "end": 56.06
   },
   {
    "word": "starvation.",
-   "start": 64.68,
-   "end": 65.52
+   "start": 56.06,
+   "end": 56.68
   },
   {
    "word": "But",
-   "start": 65.96,
-   "end": 66.2
+   "start": 57.18,
+   "end": 57.36
   },
   {
    "word": "why",
-   "start": 66.2,
-   "end": 66.72
+   "start": 57.36,
+   "end": 57.7
   },
   {
    "word": "did",
-   "start": 66.72,
-   "end": 66.92
+   "start": 57.7,
+   "end": 57.82
   },
   {
    "word": "they",
-   "start": 66.92,
-   "end": 67.1
+   "start": 57.82,
+   "end": 57.96
   },
   {
    "word": "wander",
-   "start": 67.1,
-   "end": 67.56
+   "start": 57.96,
+   "end": 58.3
   },
   {
    "word": "into",
-   "start": 67.56,
-   "end": 67.86
+   "start": 58.3,
+   "end": 58.56
   },
   {
    "word": "that",
-   "start": 67.86,
-   "end": 68.04
+   "start": 58.56,
+   "end": 58.74
   },
   {
    "word": "field?",
-   "start": 68.04,
-   "end": 68.4
+   "start": 58.74,
+   "end": 59.14
   },
   {
    "word": "What",
-   "start": 69.06,
-   "end": 69.3
+   "start": 59.74,
+   "end": 59.88
   },
   {
    "word": "do",
-   "start": 69.3,
-   "end": 69.38
+   "start": 59.88,
+   "end": 60.0
   },
   {
    "word": "you",
-   "start": 69.38,
-   "end": 69.46
+   "start": 60.0,
+   "end": 60.08
   },
   {
    "word": "think",
-   "start": 69.46,
-   "end": 69.64
+   "start": 60.08,
+   "end": 60.26
   },
   {
    "word": "they",
-   "start": 69.64,
-   "end": 69.8
+   "start": 60.26,
+   "end": 60.44
   },
   {
    "word": "were?",
-   "start": 69.8,
-   "end": 70.06
+   "start": 60.44,
+   "end": 60.7
   }
  ],
  "chunks": [
@@ -1560,455 +1560,455 @@
    "text": "In a medieval",
    "sentence": 1,
    "startMs": 0,
-   "endMs": 660
+   "endMs": 580
   },
   {
    "text": "field,",
    "sentence": 1,
-   "startMs": 660,
-   "endMs": 1300
+   "startMs": 580,
+   "endMs": 1140
   },
   {
    "text": "harvesters found",
    "sentence": 1,
-   "startMs": 1700,
-   "endMs": 2540
+   "startMs": 1540,
+   "endMs": 2220
   },
   {
    "text": "two children.",
    "sentence": 1,
-   "startMs": 2540,
-   "endMs": 3440
+   "startMs": 2220,
+   "endMs": 3100
   },
   {
    "text": "Their skin was",
    "sentence": 1,
-   "startMs": 4240,
-   "endMs": 5360
+   "startMs": 3760,
+   "endMs": 4400
   },
   {
    "text": "green.",
    "sentence": 1,
-   "startMs": 5360,
-   "endMs": 5820
+   "startMs": 4400,
+   "endMs": 4760
   },
   {
    "text": "Woolpit,",
    "sentence": 2,
-   "startMs": 6500,
-   "endMs": 6940
+   "startMs": 5700,
+   "endMs": 5980
   },
   {
    "text": "Suffolk named",
    "sentence": 2,
-   "startMs": 7520,
-   "endMs": 8740
+   "startMs": 6460,
+   "endMs": 7600
   },
   {
    "text": "for its wolf",
    "sentence": 2,
-   "startMs": 8740,
-   "endMs": 9520
+   "startMs": 7600,
+   "endMs": 8260
   },
   {
    "text": "traps.",
    "sentence": 2,
-   "startMs": 9520,
-   "endMs": 9880
+   "startMs": 8260,
+   "endMs": 8520
   },
   {
    "text": "A brother and",
    "sentence": 3,
-   "startMs": 10380,
-   "endMs": 11180
+   "startMs": 9300,
+   "endMs": 9900
   },
   {
    "text": "sister.",
    "sentence": 3,
-   "startMs": 11180,
-   "endMs": 11640
+   "startMs": 9900,
+   "endMs": 10320
   },
   {
    "text": "Strange clothes.",
    "sentence": 3,
-   "startMs": 12280,
-   "endMs": 13100
+   "startMs": 10920,
+   "endMs": 11640
   },
   {
    "text": "A language no",
    "sentence": 3,
-   "startMs": 13760,
-   "endMs": 14760
+   "startMs": 12380,
+   "endMs": 13160
   },
   {
    "text": "one knew.",
    "sentence": 3,
-   "startMs": 14760,
-   "endMs": 15300
+   "startMs": 13160,
+   "endMs": 13620
   },
   {
    "text": "They were taken",
    "sentence": 4,
-   "startMs": 15720,
-   "endMs": 16300
+   "startMs": 14280,
+   "endMs": 14800
   },
   {
    "text": "to Sir Richard",
    "sentence": 4,
-   "startMs": 16300,
-   "endMs": 17100
+   "startMs": 14800,
+   "endMs": 15440
   },
   {
    "text": "de Calne's manor.",
    "sentence": 4,
-   "startMs": 17100,
-   "endMs": 18200
+   "startMs": 15440,
+   "endMs": 16360
   },
   {
    "text": "For days,",
    "sentence": 5,
-   "startMs": 18680,
-   "endMs": 19200
+   "startMs": 16980,
+   "endMs": 17380
   },
   {
    "text": "they refused all",
    "sentence": 5,
-   "startMs": 19580,
-   "endMs": 20800
+   "startMs": 17380,
+   "endMs": 18500
   },
   {
    "text": "food.",
    "sentence": 5,
-   "startMs": 20800,
-   "endMs": 21260
+   "startMs": 18500,
+   "endMs": 18880
   },
   {
    "text": "Then broad beans",
    "sentence": 6,
-   "startMs": 21700,
-   "endMs": 22860
+   "startMs": 19520,
+   "endMs": 20320
   },
   {
    "text": "arrived and they",
    "sentence": 6,
-   "startMs": 22860,
-   "endMs": 24120
+   "startMs": 20320,
+   "endMs": 21360
   },
   {
    "text": "ate with joy.",
    "sentence": 6,
-   "startMs": 24120,
-   "endMs": 25160
+   "startMs": 21360,
+   "endMs": 22200
   },
   {
    "text": "Beans were all",
    "sentence": 7,
-   "startMs": 25800,
-   "endMs": 26920
+   "startMs": 22900,
+   "endMs": 23620
   },
   {
    "text": "they would eat.",
    "sentence": 7,
-   "startMs": 26920,
-   "endMs": 27540
+   "startMs": 23620,
+   "endMs": 24100
   },
   {
    "text": "The boy was",
    "sentence": 8,
-   "startMs": 27980,
-   "endMs": 28700
+   "startMs": 24740,
+   "endMs": 25300
   },
   {
    "text": "sickly.",
    "sentence": 8,
-   "startMs": 28700,
-   "endMs": 29220
+   "startMs": 25300,
+   "endMs": 25740
   },
   {
    "text": "He died soon",
    "sentence": 8,
-   "startMs": 29660,
-   "endMs": 30600
+   "startMs": 26240,
+   "endMs": 26880
   },
   {
    "text": "after.",
    "sentence": 8,
-   "startMs": 30600,
-   "endMs": 30960
+   "startMs": 26880,
+   "endMs": 27240
   },
   {
    "text": "The girl survived.",
    "sentence": 8,
-   "startMs": 31660,
-   "endMs": 32740
+   "startMs": 27240,
+   "endMs": 28800
   },
   {
    "text": "She learned to",
    "sentence": 9,
-   "startMs": 33160,
-   "endMs": 33980
+   "startMs": 29280,
+   "endMs": 29740
   },
   {
    "text": "eat,",
    "sentence": 9,
-   "startMs": 33980,
-   "endMs": 34300
+   "startMs": 29740,
+   "endMs": 29940
   },
   {
    "text": "and to speak",
    "sentence": 9,
-   "startMs": 34300,
-   "endMs": 35580
+   "startMs": 29940,
+   "endMs": 30740
   },
   {
    "text": "and the green",
    "sentence": 9,
-   "startMs": 36280,
-   "endMs": 36760
+   "startMs": 30740,
+   "endMs": 31700
   },
   {
    "text": "slowly left her",
    "sentence": 9,
-   "startMs": 36760,
-   "endMs": 38260
+   "startMs": 31700,
+   "endMs": 32760
   },
   {
    "text": "skin.",
    "sentence": 9,
-   "startMs": 38260,
-   "endMs": 38580
+   "startMs": 32760,
+   "endMs": 33060
   },
   {
    "text": "Then she spoke",
    "sentence": 10,
-   "startMs": 38980,
-   "endMs": 39720
+   "startMs": 33780,
+   "endMs": 34300
   },
   {
    "text": "of home:",
    "sentence": 10,
-   "startMs": 39720,
-   "endMs": 40300
+   "startMs": 34300,
+   "endMs": 34880
   },
   {
    "text": "a land where",
    "sentence": 10,
-   "startMs": 40920,
-   "endMs": 41560
+   "startMs": 35340,
+   "endMs": 35880
   },
   {
    "text": "the sun never",
    "sentence": 10,
-   "startMs": 41560,
-   "endMs": 42500
+   "startMs": 35880,
+   "endMs": 36660
   },
   {
    "text": "shone St",
    "sentence": 10,
-   "startMs": 42500,
-   "endMs": 43700
+   "startMs": 36660,
+   "endMs": 37700
   },
   {
    "text": "Martin's Land.",
    "sentence": 10,
-   "startMs": 43840,
-   "endMs": 44520
+   "startMs": 37860,
+   "endMs": 38500
   },
   {
    "text": "Two medieval",
    "sentence": 11,
-   "startMs": 44940,
-   "endMs": 45640
+   "startMs": 39120,
+   "endMs": 39560
   },
   {
    "text": "chroniclers wrote",
    "sentence": 11,
-   "startMs": 45640,
-   "endMs": 46780
+   "startMs": 39560,
+   "endMs": 40360
   },
   {
    "text": "it down,",
    "sentence": 11,
-   "startMs": 46780,
-   "endMs": 47200
+   "startMs": 40360,
+   "endMs": 40800
   },
   {
    "text": "independently Newburgh",
    "sentence": 11,
-   "startMs": 47520,
-   "endMs": 49000
+   "startMs": 40800,
+   "endMs": 42520
   },
   {
    "text": "and Coggeshall.",
    "sentence": 11,
-   "startMs": 49000,
-   "endMs": 49940
+   "startMs": 42520,
+   "endMs": 43560
   },
   {
    "text": "Historians see",
    "sentence": 12,
-   "startMs": 50340,
-   "endMs": 51280
+   "startMs": 44000,
+   "endMs": 44760
   },
   {
    "text": "another answer:",
    "sentence": 12,
-   "startMs": 51280,
-   "endMs": 52220
+   "startMs": 44760,
+   "endMs": 45480
   },
   {
    "text": "Fornham St Martin,",
    "sentence": 12,
-   "startMs": 52880,
-   "endMs": 53960
+   "startMs": 46080,
+   "endMs": 47000
   },
   {
    "text": "two miles away",
    "sentence": 12,
-   "startMs": 54280,
-   "endMs": 55120
+   "startMs": 47200,
+   "endMs": 48040
   },
   {
    "text": "and chlorosis,",
    "sentence": 12,
-   "startMs": 55680,
-   "endMs": 56720
+   "startMs": 48620,
+   "endMs": 49300
   },
   {
    "text": "where iron",
    "sentence": 12,
-   "startMs": 57040,
-   "endMs": 57680
+   "startMs": 49300,
+   "endMs": 50040
   },
   {
    "text": "deficiency turns",
    "sentence": 12,
-   "startMs": 57680,
-   "endMs": 58800
+   "startMs": 50040,
+   "endMs": 50940
   },
   {
    "text": "skin green.",
    "sentence": 12,
-   "startMs": 58800,
-   "endMs": 59720
+   "startMs": 50940,
+   "endMs": 51720
   },
   {
    "text": "Food gave her",
    "sentence": 13,
-   "startMs": 60320,
-   "endMs": 61200
+   "startMs": 52300,
+   "endMs": 53160
   },
   {
    "text": "color back.",
    "sentence": 13,
-   "startMs": 61200,
-   "endMs": 61900
+   "startMs": 53160,
+   "endMs": 53660
   },
   {
    "text": "The green was",
    "sentence": 13,
-   "startMs": 62480,
-   "endMs": 63120
+   "startMs": 54200,
+   "endMs": 54760
   },
   {
    "text": "never magic.",
    "sentence": 13,
-   "startMs": 63120,
-   "endMs": 63900
+   "startMs": 54760,
+   "endMs": 55400
   },
   {
    "text": "It was starvation.",
    "sentence": 13,
-   "startMs": 64440,
-   "endMs": 65520
+   "startMs": 55880,
+   "endMs": 56680
   },
   {
    "text": "But why did",
    "sentence": 14,
-   "startMs": 65960,
-   "endMs": 66920
+   "startMs": 57180,
+   "endMs": 57820
   },
   {
    "text": "they wander into",
    "sentence": 14,
-   "startMs": 66920,
-   "endMs": 67860
+   "startMs": 57820,
+   "endMs": 58560
   },
   {
    "text": "that field?",
    "sentence": 14,
-   "startMs": 67860,
-   "endMs": 68400
+   "startMs": 58560,
+   "endMs": 59140
   },
   {
    "text": "What do you",
    "sentence": 14,
-   "startMs": 69060,
-   "endMs": 69460
+   "startMs": 59740,
+   "endMs": 60080
   },
   {
    "text": "think they were?",
    "sentence": 14,
-   "startMs": 69460,
-   "endMs": 70060
+   "startMs": 60080,
+   "endMs": 60700
   }
  ],
  "sentenceBounds": [
   [
    0.0,
-   5.82
+   4.76
   ],
   [
-   6.5,
-   9.88
+   5.7,
+   8.52
   ],
   [
-   10.38,
-   15.3
+   9.3,
+   13.62
   ],
   [
-   15.72,
-   18.2
+   14.28,
+   16.36
   ],
   [
-   18.68,
-   21.26
+   16.98,
+   18.88
   ],
   [
-   21.7,
-   25.16
+   19.52,
+   22.2
   ],
   [
-   25.8,
-   27.54
+   22.9,
+   24.1
   ],
   [
-   27.98,
-   32.74
+   24.74,
+   28.8
   ],
   [
-   33.16,
-   38.58
+   29.28,
+   33.06
   ],
   [
-   38.98,
-   44.52
+   33.78,
+   38.5
   ],
   [
-   44.94,
-   49.94
+   39.12,
+   43.56
   ],
   [
-   50.34,
-   59.72
+   44.0,
+   51.72
   ],
   [
-   60.32,
-   65.52
+   52.3,
+   56.68
   ],
   [
-   65.96,
-   70.06
+   57.18,
+   60.7
   ]
  ]
 }

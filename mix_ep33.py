@@ -20,23 +20,14 @@ import json, os, subprocess, sys
 import numpy as np
 from scipy.io import wavfile
 
-VR = "public/voice-ep33"
+VR = "public/voice-ep33-el"  # ElevenLabs Jay take 1 (Ricky 2026-12-12 ~18:52 WITA); Charon files kept in public/voice-ep33/ for the record
 D = "public/sfx-ep33"
 TOK = "src/tokens-ep33.json"
-# v4: the drift mechanism is now PROVEN, not a rate guess. Every .ts chunk
-# carries audio exactly 2,176 samples (0.045333 s) longer than its video
-# (2,048 encoder-delay samples + AAC-frame boundary pad); 8 chunks concat
-# to 8 x 0.045333 = 0.363 s of audio lag at the end. The atempo factor must
-# therefore cancel padding/DUR, NOT copy Ep32's 1.00766 (same 0.363 s
-# padding over a 54 s video = 0.67%, but over Ep33's 72 s it is only
-# 0.50% — 1.00766 OVER-corrects, run 1 true caption drift -0.149 s).
-# Fit from run 1 (final vs mix-ORIG, the true caption reference):
-# pad rate c = 0.363/72 = 0.005037 -> ATEMPO = 1/(1-c) = 1.00506.
-# Expected residual: stepwise +-0.023 s around zero, max ~0.045 s
-# (the within-chunk swing is fixed by the 2,048-sample chunk constant;
-# a single-chunk render or a combine-side audio trim would remove it
-# entirely — noted for a future pipeline decision, NOT changed here).
-ATEMPO = 1.00506
+# v5 (ElevenLabs VO): same mechanism, new duration. DUR = 62.5 s
+# (FRAMES 1875); padding total still 8 x 0.045333 = 0.363 s, so the pad
+# rate is c = 0.363/62.5 = 0.00581 -> ATEMPO = 1/(1-c) = 1.00584.
+# Expected residual: stepwise +-0.023 s around zero, max ~0.045 s.
+ATEMPO = 1.00584
 
 toks = json.load(open(TOK))
 SB = [(s[0], s[1]) for s in toks["sentenceBounds"]]

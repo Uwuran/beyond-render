@@ -1,5 +1,5 @@
 // Entry point Ep33 Green Children ONLY — vertical 1080x1920.
-// FRAMES = 2156 from GreenChildren.jsx: (lastEnd 70.06 + 1.8) * 30.
+// FRAMES = 1875 from GreenChildren.jsx: (lastEnd 60.70 + 1.8) * 30.
 import {registerRoot} from 'remotion';
 import React from 'react';
 import {Composition} from 'remotion';
