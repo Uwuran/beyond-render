@@ -398,10 +398,13 @@ const BeatB5 = ({frame}) => {
   const dur = C6 - start;
   const flutF = fOf(WFLUTTER, 59) - start;
   const fedF = fOf(WFED, 119) - start;
-  // RS1 steps at S9 start +40f/+85f (beat-local 25/70)
+  // RS1 steps at S9 start +40f/+85f (beat-local 25/70). Origin 55% 50%
+  // centres the 2.6x hold on the deck + the converging wind arrows
+  // (the diagram's densest point) — origin 50% 60% left the hold on
+  // mostly blank cream (local QC 2026-12-12, frame 43s).
   const punchStep = f < 25 ? 1.0 : f < 70 ? 1.6 : 2.6;
   return (
-    <Stage frame={f} dur={dur} from={1.18} to={1.18} origin="50% 60%"
+    <Stage frame={f} dur={dur} from={1.18} to={1.18} origin="55% 50%"
       scaleFn={() => punchStep * punch(f, flutF, 8)}
       scene={<Bg src="bgimg-ep30/plate-mechanism.jpg" />}>
       <WindStreaks frame={f} count={12} speed={0.9} />
